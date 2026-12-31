@@ -1,0 +1,1251 @@
+show_id,title,genre,network,country,language,status,content_rating,release_date,seasons,episodes,runtime_min,rating,vote_count,popularity_score,budget_per_ep_m,views_millions
+MB-10001,Broken Odyssey,Thriller,Hulu,USA,English,Returning Series,TV-14,2017-10-27,1,16,87.0,6.8,3249,215.69,2.6,133.08
+MB-10002,Frozen Frontier,Comedy, SHOWTIME,USA,English,Ended,TV-PG,2021-06-12,4,72,37.0,8.8,5351,294.45,2.34,164.15
+MB-10003,Savage Harbor,Documentary,Amazon Prime,UK,English,Returning Series,TV-PG,2019-07-31,4,64,18.0,8.6,11470,269.81,2.66,124.06
+MB-10004,Broken Drift,Romance,BBC,France,French,Returning Series,TV-G,2012-04-19,1,13,24.0,,8210,239.47,4.13,116.96
+MB-10005,Lost Kingdom,documentary ,Netflix,USA,English,Returning Series,TV-MA,2018-04-04,5,60,57.0,6.5,10878,230.54,,115.09
+MB-10006,Dark Circuit,Comedy,AMC,South Korea,Korean,In Production,TV-14,2013-12-08,4,72,65.0,6.3,958,216.4,4.05,114.22
+MB-10007,Hollow Odyssey,Comedy,HBO,,English,Ended,TV-MA,2014-07-23,2,34,36.0,7.0,20564,256.63,3.59,121.48
+MB-10008,Hollow Odyssey 51,Comedy,Netflix,USA,English,Ended,TV-PG,2023-08-02,5,55,,7.4,8142,230.43,0.86,122.94
+MB-10009,Crimson Mirage,Drama,AMC,USA,English,Ended,TV-MA,2012-08-22,1,19,56.0,5.6,288888,306.33,10.55,175.86
+MB-10010,Infinite Vanguard,Romance,HBO,USA,English,Ended,TV-14,2020-03-09,1,17,43.0,7.8,4709,239.6,8.35,136.03
+MB-10011,Hidden Echoes,Sci-Fi,Apple TV+,USA,English,Ended,TV-MA,2017-02-19,1,17,42.0,8.5,12744,281.95,,155.0
+MB-10012,Eternal Odyssey,Comedy,HBO,USA,English,Ended,TV-PG,2015-09-11,2,12,49.0,7.8,425452,340.93,1.37,164.61
+MB-10013,Shadow Frontier,animation ,FX,USA,English,Ended,TV-PG,2022-01-21,1,7,58.0,6.7,10633,251.41,,113.57
+MB-10014,Shattered Vanguard,Sci-Fi,FX,UK,English,Ended,,2014-03-18,6,60,52.0,6.5,7371,274.24,1.11,128.17
+MB-10015,Savage Chronicles,Drama,BBC,USA,English,Ended,TV-MA,2022-12-12,1,16,37.0,7.6,2035,202.47,7.81,93.76
+MB-10016,Lost Kingdom 55,Drama,Hulu,USA,English,Canceled,R,2016-10-11,1,7,44.0,7.2,68842,274.64,2.16,146.09
+MB-10017,Last Kingdom,Action,Apple TV+,USA,English,Ended,TV-MA,2011-08-10,2,14,74.0,7.7,1599,221.36,9.35,127.32
+MB-10018,Last Mirage,Documentary,HBO,UK,English,Returning Series,TV-MA,2023-05-26,1,6,50.0,7.9,14735,301.48,1.69,147.78
+MB-10019,Golden Syndicate,Comedy,HBO,,English,Canceled,TV-MA,2024-05-29,3,24,58.0,8.3,4176,276.64,2.78,151.16
+MB-10020,Electric Odyssey,Romance,Amazon Prime,UK,English,Returning Series,TV-MA,2019-07-11,1,18,54.0,6.2,6216,250.96,7.29,149.16
+MB-10021,Hollow Code,Animation,Amazon Prime,USA,English,Ended,TV-14,2022-03-30,8,128,50.0,7.5,1104,204.22,2.4,137.89
+MB-10022,Broken Circuit,Animation,Disney+,USA,English,Ended,TV-MA,2012-06-30,3,48,48.0,7.0,53124,269.68,3.63,151.6
+MB-10023,Savage Harbor 67,Comedy,Amazon Prime,France,French,Returning Series,TV-14,2015-09-27,1,10,59.0,7.2,5492,228.97,6.46,122.54
+MB-10024,Velvet Odyssey,Drama,BBC,USA,English,Returning Series,TV-14,2015-12-02,1,14,56.0,8.1,1479,216.84,2.04,130.74
+MB-10025,Electric Code,Animation,HBO,USA,English,Ended,TV-PG,2022-12-02,1,16,50.0,8.2,46806,314.36,1.24,182.28
+MB-10026,Infinite Chronicles,Comedy,AMC,USA,English,Ended,TV-14,2015-12-15,6,78,36.0,8.6,4001,248.85,1.08,113.7
+MB-10027,Silent Vanguard,Action,Disney+,Australia,English,Returning Series,TV-14,2022-04-26,3,51,51.0,7.7,12945,261.16,4.52,158.41
+MB-10028,Electric Pulse,Documentary,AMC,South Korea,Korean,Ended,TV-MA,2015-03-11,2,26,45.0,7.2,26317,281.22,3.94,141.61
+MB-10029,Frozen Line,Drama,BBC,South Korea,Korean,Returning Series,TV-PG,2020-02-29,1,10,42.0,7.1,15735,234.19,6.32,120.27
+MB-10030,Hollow Code 95,Documentary,Showtime,Australia,English,Ended,TV-MA,2013-07-19,5,70,84.0,5.7,374,175.87,2.48,91.98
+MB-10031,Savage City,romance ,Apple TV+,USA,English,Ended,TV-MA,2019-06-12,1,19,24.0,8.6,21450,266.27,1.1,149.46
+MB-10032,Eternal Code,Crime,Amazon Prime,Australia,English,Canceled,TV-MA,2011-05-15,3,51,59.0,7.0,7038,239.05,0.58,115.24
+MB-10033,Broken Chronicles,Sci-Fi, BBC,USA,English,Ended,TV-14,2022-06-05,3,36,34.0,7.8,5112,238.52,22.37,127.32
+MB-10034,Velvet Echoes,Animation,AMC,South Korea,Korean,Returning Series,TV-MA,2010-06-29,1,14,48.0,7.9,6956,244.49,4.34,140.02
+MB-10035,Infinite Horizon,Thriller,Apple TV+,,English,Ended,TV-14,2026-11-25,2,38,82.0,6.1,851,198.04,3.31,110.04
+MB-10036,Frozen Chronicles,Crime,BBC,USA,English,Ended,TV-MA,2024-03-10,1,16,33.0,6.4,10605,246.96,3.65,134.9
+MB-10037,Midnight Signal,Animation,Apple TV+,France,French,Canceled,TV-14,2019-10-14,1,13,36.0,8.8,1200,229.94,1.1,125.99
+MB-10038,Neon Drift,Crime,Disney+,USA,English,Ended,TV-14,2025-05-20,7,63,46.0,7.6,5431,251.56,1.72,144.33
+MB-10039,Eternal Frontier,Comedy,Disney+,Australia,English,Ended,TV-MA,2023-09-05,3,54,34.0,6.7,10085,233.31,10.18,137.77
+MB-10040,Electric Mirage,Drama,Showtime,USA,English,Canceled,TV-14,2012-05-31,4,76,58.0,7.2,36448,285.69,4.76,162.12
+MB-10041,Shadow Pulse,Comedy,AMC,South Korea,Korean,Returning Series,TV-14,2022-08-03,2,12,39.0,,2572,237.86,1.76,137.07
+MB-10042,Broken City,thriller ,Netflix,France,French,Returning Series,TV-14,2016-05-19,1,6,55.0,8.2,61835,289.73,1.27,166.25
+MB-10043,Velvet Mirage,Thriller,Showtime,USA,English,Ended,TV-MA,2024-06-22,3,21,27.0,5.9,30503,244.74,2.09,138.29
+MB-10044,Savage Mirage,Action,FX,Germany,German,Ended,TV-14,2024-08-10,2,22,21.0,8.9,4442,254.36,2.41,173.28
+MB-10045,Shattered Code,Sci-Fi,Netflix,South Korea,Korean,Returning Series,TV-MA,2026-02-22,1,8,43.0,8.2,1716,260.53,12.61,156.46
+MB-10046,Last Legacy,Documentary,FX,Japan,Japanese,Ended,TV-MA,2017-08-17,2,36,24.0,7.2,1073,211.07,2.63,115.52
+MB-10047,Lost Drift,Romance,BBC,USA,English,Ended,TV-MA,2013-04-07,2,36,67.0,6.2,11854,226.08,1.31,109.4
+MB-10048,Shadow Horizon,Comedy,Showtime,UK,English,Returning Series,TV-14,2012-02-12,3,24,25.0,8.3,2887,256.81,2.88,137.33
+MB-10049,Shattered Echoes,Crime,Apple TV+,Japan,Japanese,Ended,TV-MA,2012-10-19,1,17,31.0,7.8,43438,278.75,3.61,144.86
+MB-10050,Shattered Protocol,Crime,BBC,UK,English,Ended,TV-14,2026-10-10,5,35,52.0,5.9,3130,219.94,1.23,122.81
+MB-10051,Velvet Odyssey 77,Thriller,Disney+,USA,English,Ended,TV-MA,2019-12-01,1,17,38.0,7.1,2296,215.42,3.98,109.84
+MB-10052,Frozen Chronicles 70,Drama,Disney+,USA,English,Ended,TV-PG,2015-12-14,1,11,25.0,9.6,11238,302.3,7.0,179.14
+MB-10053,Golden Odyssey,Documentary,AMC,India,Hindi,Returning Series,TV-MA,2017-08-07,1,6,,7.3,3101,223.46,,105.78
+MB-10054,Neon Chronicles,Fantasy,Hulu,USA,English,Canceled,TV-14,2012-12-03,4,44,32.0,6.6,8201,262.39,1.72,118.29
+MB-10055,Dark Empire,Crime,Hulu,Japan,Japanese,Ended,,2019-08-27,1,17,43.0,6.3,32221,246.71,2.07,128.3
+MB-10056,Silent Horizon,Romance,FX,Australia,English,Ended,TV-14,2017-03-14,2,38,43.0,9.0,9548,268.56,0.94,137.74
+MB-10057,Lost Horizon,Fantasy,AMC,USA,English,Returning Series,TV-MA,2023-07-01,1,7,56.0,8.1,9598,283.25,2.74,136.66
+MB-10058,Savage Drift,Sci-Fi,BBC,USA,English,Ended,TV-14,2010-05-11,3,51,52.0,8.6,10799,272.89,3.73,140.96
+MB-10059,Frozen Chronicles 84,Action,Disney+,Japan,Japanese,Returning Series,R,2025-10-04,3,30,34.0,7.5,757,243.42,,122.9
+MB-10060,Neon Kingdom,Thriller,FX,USA,English,Canceled,R,2011-01-10,1,12,41.0,8.5,14025,269.84,11.68,147.05
+MB-10061,Velvet Empire,Fantasy,Disney+,South Korea,Korean,Returning Series,TV-MA,2017-01-22,6,42,43.0,6.5,10137,247.89,5.23,123.6
+MB-10062,Shadow Empire,Drama,Amazon Prime,Japan,Japanese,Ended,TV-PG,2015-10-06,1,19,56.0,7.5,28284,303.08,0.86,152.42
+MB-10063,Neon Kingdom 56,Sci-Fi,Hulu,South Korea,Korean,In Production,TV-MA,2022-02-21,1,17,30.0,7.6,18923,245.76,0.87,133.33
+MB-10064,Velvet City,Animation,BBC,USA,English,Ended,TV-MA,2021-02-17,2,28,74.0,8.6,6107,235.55,1.51,143.97
+MB-10065,Shadow Protocol,Comedy,Disney+,Japan,Japanese,Canceled,TV-14,2013-04-30,3,48,35.0,7.6,34384,267.28,9.04,160.72
+MB-10066,Midnight Frontier,Documentary,Hulu,South Korea,Korean,Returning Series,TV-14,2018-04-20,1,18,46.0,6.7,5379,247.23,5.6,133.13
+MB-10067,Wild Signal,Sci-Fi,Showtime,USA,English,Returning Series,TV-14,2019-01-15,2,16,30.0,7.4,11453,232.88,9.36,129.7
+MB-10068,Golden Frontier,Fantasy,Disney+,South Korea,Korean,Canceled,TV-PG,2017-11-05,1,9,28.0,5.7,5242,231.52,3.03,119.09
+MB-10069,Wild Harbor,Animation,BBC,India,Hindi,Returning Series,TV-MA,2010-05-15,2,12,34.0,5.1,15467,242.74,2.59,130.31
+MB-10070,Silent Signal,Comedy,Apple TV+,,Japanese,Ended,TV-14,2013-01-05,3,36,32.0,8.1,4783,279.93,1.25,154.95
+MB-10071,Shattered Kingdom,Documentary,FX,UK,English,Ended,TV-MA,2018-07-09,8,96,40.0,6.9,81355,302.0,3.84,172.51
+MB-10072,Last Legacy 91,Comedy,Showtime,USA,English,Returning Series,TV-MA,2014-05-28,2,12,32.0,7.1,136531,303.5,2.62,135.21
+MB-10073,Golden Frontier 66,Action,BBC,USA,English,Returning Series,TV-MA,2019-03-23,3,45,,8.1,27543,301.61,2.55,157.21
+MB-10074,Crimson Empire,Action,FX,USA,English,Ended,R,2012-10-07,2,12,35.0,8.6,70110,312.12,9.32,170.32
+MB-10075,Dark Odyssey,Animation,BBC,USA,English,Returning Series,TV-14,2022-06-09,1,17,33.0,7.8,939,209.92,2.75,117.55
+MB-10076,Wild Drift,Drama,Hulu,Australia,English,Returning Series,TV-MA,2013-03-10,1,15,40.0,9.1,1108,218.23,,114.23
+MB-10077,Savage Frontier,Comedy,Apple TV+,USA,English,Ended,TV-14,2020-12-25,9,153,60.0,7.8,5166,238.96,0.99,115.34
+MB-10078,Savage Mirage 33,Crime,Disney+,Canada,English,Ended,R,2024-02-24,1,7,49.0,7.6,8585,253.64,19.72,146.61
+MB-10079,Electric City,Action,Apple TV+,USA,English,Ended,TV-Y7,2016-01-23,4,72,45.0,7.5,6140,249.63,2.31,125.75
+MB-10080,Silent Horizon 10,Thriller,Showtime,USA,English,Ended,TV-14,2012-05-11,1,13,26.0,6.1,813,161.81,4.93,70.06
+MB-10081,Velvet Pulse,Drama,AMC,USA,English,Ended,TV-MA,2010-02-05,4,72,30.0,8.2,40629,286.13,5.51,163.64
+MB-10082,Frozen Chronicles 71,Sci-Fi,HBO,USA,English,Ended,,2016-02-06,1,15,28.0,5.0,165360,276.71,2.12,145.03
+MB-10083,Electric Line,Animation,Netflix,Canada,English,Ended,TV-PG,2011-12-15,7,105,64.0,6.7,48697,282.89,5.33,146.01
+MB-10084,Dark Line,Drama,BBC,France,French,Ended,TV-G,2024-11-30,3,18,53.0,7.3,37039,301.36,5.53,146.54
+MB-10085,Electric Chronicles,Sci-Fi,Hulu,India,Hindi,Returning Series,TV-PG,2026-06-16,1,15,34.0,6.5,11121,248.49,1.82,129.96
+MB-10086,Frozen Chronicles 45,Romance,Apple TV+,USA,English,Ended,TV-14,2026-08-02,3,36,38.0,,2489,209.92,1.84,129.75
+MB-10087,Electric Code 25,Drama,BBC,,Spanish,In Production,TV-MA,2025-08-07,2,34,34.0,9.0,8969,244.56,,117.68
+MB-10088,Midnight Drift,Crime,FX,USA,English,Canceled,TV-14,2019-12-04,1,15,34.0,8.3,154481,324.97,2.77,152.37
+MB-10089,Shadow Syndicate,Comedy,BBC,Germany,German,Returning Series,TV-MA,2015-07-02,1,7,52.0,6.6,4950,219.3,7.97,110.95
+MB-10090,Hidden Circuit,Animation,Showtime,UK,English,In Production,TV-MA,2017-07-21,3,54,42.0,6.9,4286,246.34,4.91,131.23
+MB-10091,Broken City 13,Crime,AMC,USA,English,Canceled,TV-14,2014-05-18,3,18,75.0,6.1,38186,284.07,2.86,140.18
+MB-10092,Midnight Circuit,Animation,FX,USA,English,Ended,TV-14,2024-03-18,1,10,64.0,8.0,41905,264.42,4.59,150.7
+MB-10093,Hidden Line,Comedy,FX,USA,English,Returning Series,TV-G,2017-05-19,5,45,64.0,7.1,2472,234.15,0.72,139.73
+MB-10094,Infinite Drift,Thriller,AMC,USA,English,Ended,TV-PG,2016-07-06,1,19,55.0,5.4,5619,239.6,1.95,127.37
+MB-10095,Infinite Legacy,Documentary,Netflix,Germany,German,Returning Series,TV-G,2021-09-01,1,8,40.0,7.4,4013,253.44,3.67,142.97
+MB-10096,Velvet Circuit,Comedy,Apple TV+,Canada,English,Returning Series,TV-PG,2016-04-27,2,34,54.0,7.7,8934,224.71,6.56,127.48
+MB-10097,Golden Odyssey 27,Comedy,HBO,France,French,Ended,TV-PG,2016-01-14,1,9,41.0,8.2,37993,275.41,3.46,148.65
+MB-10098,Hollow Odyssey 45,Drama,BBC,USA,English,Ended,TV-MA,2013-11-05,1,15,,7.2,2629,208.94,,100.1
+MB-10099,Hollow Legacy,Fantasy,HBO,South Korea,Korean,In Production,,2011-02-20,2,14,52.0,6.9,37255,280.11,,134.41
+MB-10100,Broken Kingdom,Crime,BBC,USA,English,Ended,TV-MA,2010-08-23,1,11,50.0,9.2,9342,281.16,2.13,137.91
+MB-10101,Savage Line,Action,Disney+,UK,English,Ended,,2016-10-24,1,14,48.0,7.3,210380,267.75,2.72,140.61
+MB-10102,Crimson Chronicles,Crime,Netflix,USA,English,Ended,TV-MA,2026-10-31,3,45,70.0,8.0,12662,261.52,4.0,144.47
+MB-10103,Hollow Signal,Thriller,HBO,USA,English,Returning Series,TV-PG,2014-05-29,2,36,26.0,6.8,7075,253.17,2.19,116.94
+MB-10104,Hollow City,Thriller,BBC,South Korea,Korean,Canceled,TV-PG,2020-11-03,4,68,72.0,8.0,18117,274.7,8.77,148.49
+MB-10105,Shattered Empire,Sci-Fi,Netflix,USA,English,Returning Series,TV-Y7,2015-07-01,2,26,43.0,5.9,5054,226.5,1.38,109.12
+MB-10106,Dark Echoes,Action,Hulu,UK,English,Ended,R,2015-02-13,2,20,26.0,6.9,656,194.1,3.75,95.21
+MB-10107,Infinite Harbor,comedy ,FX,South Korea,Korean,Ended,TV-G,2012-10-03,1,9,35.0,6.2,5786,214.46,5.03,107.6
+MB-10108,Silent Odyssey,Animation,FX,USA,English,Ended,TV-MA,2019-07-13,4,76,23.0,6.7,5660,235.69,2.41,112.71
+MB-10109,Infinite Pulse,Documentary,HBO,France,French,Returning Series,TV-G,2021-02-21,1,14,55.0,8.5,872,224.68,2.06,133.89
+MB-10110,Frozen Frontier 31,Sci-Fi,FX,UK,English,Canceled,TV-PG,2015-12-04,1,18,31.0,,7316,249.79,2.85,130.49
+MB-10111,Shadow Horizon 58,Action,AMC,Canada,English,Returning Series,TV-G,2018-11-27,4,48,48.0,8.0,449,216.41,5.3,131.17
+MB-10112,Broken Syndicate,Drama,Disney+,South Korea,Korean,Ended,TV-MA,2018-01-20,3,36,62.0,8.7,4980,258.93,2.12,137.3
+MB-10113,Shadow Kingdom,Fantasy,Netflix,Japan,Japanese,Returning Series,TV-MA,2014-08-01,2,34,37.0,7.3,11396,272.16,1.42,139.5
+MB-10114,Velvet Frontier,Romance,BBC,Japan,Japanese,Ended,TV-Y7,2021-09-12,1,16,42.0,8.2,9282,257.22,6.72,162.83
+MB-10115,Velvet Protocol,Romance,FX,India,Hindi,Returning Series,TV-MA,2019-05-15,1,8,28.0,7.8,4557,223.58,3.97,104.53
+MB-10116,Electric Chronicles 20,Comedy,Netflix,South Korea,Korean,Returning Series,TV-MA,2011-02-11,2,26,41.0,,7189,255.8,6.08,152.72
+MB-10117,Midnight Drift 16,Drama,Netflix,USA,English,Returning Series,TV-14,2018-05-02,3,24,82.0,8.0,2704,240.15,5.11,151.92
+MB-10118,Frozen Horizon,Comedy,Disney+,USA,English,Returning Series,TV-MA,2016-08-02,2,32,57.0,9.0,8227,277.73,13.82,161.17
+MB-10119,Electric Empire,Drama,BBC,South Korea,Korean,In Production,TV-MA,2023-06-18,1,6,42.0,6.7,8790,224.9,6.56,117.34
+MB-10120,Velvet Echoes 31,Drama,Apple TV+,USA,English,Ended,R,2015-03-10,1,17,37.0,6.4,2298,242.99,1.81,145.67
+MB-10121,Eternal Circuit,Drama,Apple TV+,USA,English,Ended,TV-G,2026-03-03,2,38,45.0,6.3,11787,255.0,,129.79
+MB-10122,Neon Frontier,Fantasy, AMAZON PRIME,USA,English,Ended,TV-Y7,2020-05-26,3,18,48.0,8.2,11685,262.67,2.03,134.33
+MB-10123,Midnight Syndicate,Drama,Netflix,UK,English,Returning Series,TV-MA,2012-03-18,1,14,40.0,8.4,6421,244.58,2.19,130.6
+MB-10124,Neon Legacy,Drama,Netflix,USA,English,Returning Series,TV-MA,2016-10-27,1,7,53.0,6.8,240257,320.77,,157.9
+MB-10125,Silent Echoes,Animation,Netflix,South Korea,Korean,Returning Series,TV-14,2024-12-12,1,11,33.0,5.3,6654,205.53,2.46,97.03
+MB-10126,Wild Frontier,Action,AMC,Canada,English,Returning Series,TV-14,2014-04-22,1,10,33.0,6.7,5481,269.29,4.4,154.6
+MB-10127,Infinite Chronicles 77,Documentary,FX,Canada,English,Ended,TV-MA,2021-12-02,2,26,51.0,7.8,4486,235.76,2.87,120.21
+MB-10128,Broken Kingdom 28,Action,Apple TV+,USA,English,Returning Series,TV-PG,2023-04-01,1,18,30.0,7.2,2081,249.75,1.39,133.63
+MB-10129,Infinite Drift 49,Animation,Netflix,UK,English,Returning Series,R,2021-09-17,3,36,56.0,7.5,21168,266.52,1.03,125.11
+MB-10130,Savage Line 17,Action,Apple TV+,South Korea,Korean,Ended,TV-14,2011-07-13,3,33,46.0,,3100,250.02,13.17,133.28
+MB-10131,Neon Vanguard,Thriller,Showtime,UK,English,Ended,TV-14,2016-05-01,7,49,20.0,8.3,3659,236.27,3.77,117.35
+MB-10132,Infinite Mirage,Crime,Amazon Prime,South Korea,Korean,Ended,TV-14,2015-11-21,6,108,48.0,7.6,3814,239.92,1.69,116.6
+MB-10133,Golden Circuit,Sci-Fi,Apple TV+,USA,English,Ended,TV-MA,2015-10-26,1,10,22.0,7.9,2041,244.06,4.15,132.22
+MB-10134,Midnight Vanguard,Sci-Fi,BBC,Australia,English,Returning Series,TV-MA,2024-11-12,1,12,56.0,7.5,698,217.82,13.91,133.2
+MB-10135,Dark Mirage,Thriller,Disney+,USA,English,Canceled,TV-14,2010-02-04,1,7,43.0,7.8,4238,260.45,4.64,145.89
+MB-10136,Savage Legacy,Drama,Apple TV+,Canada,English,Returning Series,TV-14,2019-02-12,3,30,72.0,7.7,27520,269.1,0.43,150.3
+MB-10137,Silent Code,Documentary,Apple TV+,South Korea,Korean,Ended,TV-14,2026-08-12,1,13,61.0,6.4,10676,245.04,,127.91
+MB-10138,Shattered Protocol 88,Comedy,Apple TV+,USA,English,Returning Series,TV-G,2024-10-21,1,18,31.0,7.7,72028,312.45,0.82,159.67
+MB-10139,Dark Horizon,Drama,FX,Spain,Spanish,Returning Series,TV-MA,2020-04-04,1,10,18.0,8.1,23187,267.55,2.6,154.19
+MB-10140,Midnight Empire,Comedy,BBC,USA,English,Ended,TV-MA,2026-11-17,1,13,35.0,8.4,16874,284.59,1.36,146.51
+MB-10141,Midnight Horizon,Animation,Netflix,Spain,Spanish,Canceled,TV-MA,2016-10-21,3,54,29.0,7.7,113064,298.56,1.79,167.47
+MB-10142,Frozen Drift,Comedy,Netflix,South Korea,Korean,Ended,TV-MA,2020-05-04,3,33,72.0,6.4,7073,239.44,3.67,141.78
+MB-10143,Crimson Legacy,Crime,Apple TV+,USA,English,Ended,TV-14,2019-03-13,2,20,46.0,6.5,8851,242.86,0.7,118.69
+MB-10144,Lost Drift 72,Animation,Showtime,USA,English,Ended,TV-PG,2010-10-20,5,30,59.0,6.9,7974,232.69,2.82,117.08
+MB-10145,Hollow Line,Drama,Netflix,Spain,Spanish,Ended,TV-G,2010-09-08,1,18,42.0,7.5,70354,286.99,,145.1
+MB-10146,Velvet City 12,Documentary,Netflix,USA,English,Canceled,TV-14,2025-03-03,1,7,43.0,7.2,8132,250.64,1.66,116.78
+MB-10147,Shadow Line,Comedy,AMC,India,Hindi,Ended,TV-14,2012-12-08,1,9,46.0,6.2,3270,218.53,1.14,111.31
+MB-10148,Wild Signal 24,Comedy,Apple TV+,Spain,Spanish,Ended,TV-MA,2016-01-01,3,21,61.0,6.2,18449,274.8,2.73,157.88
+MB-10149,Silent Horizon 55,Crime,Amazon Prime,Japan,Japanese,Ended,TV-14,2020-07-17,2,30,50.0,5.3,2584,220.18,2.37,102.43
+MB-10150,Dark Code,Romance,Amazon Prime,USA,English,Ended,TV-MA,2019-09-26,1,11,31.0,4.3,17100,231.39,1.98,132.93
+MB-10151,Midnight Mirage,Comedy,AMC,Japan,Japanese,Ended,TV-G,2018-09-12,7,105,69.0,7.2,14463,247.38,1.31,127.72
+MB-10152,Infinite Mirage 95,Action,BBC,France,French,Ended,TV-14,2026-07-24,1,14,42.0,,6216,258.87,4.32,170.36
+MB-10153,Midnight Signal 94,Comedy,AMC,USA,English,Returning Series,TV-MA,2023-04-24,1,6,40.0,9.0,17892,313.87,4.56,160.06
+MB-10154,Shadow Legacy,Thriller,Amazon Prime,USA,English,Ended,TV-MA,2025-12-05,2,20,18.0,6.4,1009,186.17,1.42,101.25
+MB-10155,Shadow Vanguard,action ,BBC,USA,English,Returning Series,TV-MA,2021-02-21,6,36,55.0,7.4,10180,256.62,1.57,126.76
+MB-10156,Eternal Legacy,Action,Hulu,USA,English,Ended,TV-Y7,2026-07-24,3,18,47.0,5.9,4239,226.56,3.31,111.4
+MB-10157,Wild Line,Action,Disney+,Spain,Spanish,Returning Series,TV-MA,2020-03-04,7,84,47.0,6.1,445596,302.66,1.53,170.56
+MB-10158,Electric Echoes,Drama,Disney+,UK,English,Canceled,TV-MA,2019-03-01,1,9,40.0,6.2,10078,225.29,3.4,125.67
+MB-10159,Dark Protocol,Crime,HBO,South Korea,Korean,Ended,TV-MA,2023-10-15,2,14,38.0,,3516,220.4,8.39,132.83
+MB-10160,Golden Frontier 96,Crime,AMC,USA,English,Ended,TV-PG,2024-09-10,4,44,41.0,7.1,1177,204.29,2.88,97.44
+MB-10161,Wild Echoes,Crime,Netflix,USA,English,In Production,TV-14,2011-02-26,2,24,52.0,7.5,50391,274.25,1.28,153.77
+MB-10162,Last Kingdom 74,Drama,Amazon Prime,USA,English,Returning Series,TV-14,2025-05-26,1,19,55.0,7.9,4964,267.9,3.95,132.6
+MB-10163,Shattered Harbor,Sci-Fi,FX,India,Hindi,Returning Series,TV-MA,2021-09-07,9,135,43.0,7.0,2676,225.93,2.65,106.62
+MB-10164,Lost Harbor,Sci-Fi,Netflix,South Korea,Korean,Ended,TV-MA,2025-03-07,1,11,59.0,7.3,12976,250.22,2.7,137.36
+MB-10165,Crimson Vanguard,Drama,Showtime,USA,English,Ended,TV-G,2022-02-07,2,24,45.0,6.3,20123,255.58,4.19,136.65
+MB-10166,Infinite City,Comedy,Apple TV+,Spain,Spanish,Returning Series,TV-MA,2025-09-04,5,35,39.0,6.0,19683,260.0,4.87,135.64
+MB-10167,Silent Odyssey 34,Sci-Fi,Disney+,USA,English,Canceled,TV-MA,2014-08-27,5,55,,5.9,8330,228.13,3.08,128.97
+MB-10168,Frozen Frontier 38,Crime,BBC,USA,English,Ended,TV-14,2013-03-05,8,112,27.0,7.9,10126,274.34,2.88,157.64
+MB-10169,Last Kingdom 73,Comedy,AMC,USA,English,Returning Series,TV-MA,2013-04-23,5,30,49.0,7.0,11213,232.78,12.74,143.39
+MB-10170,Hollow Code 27,Animation,Apple TV+,Australia,English,Returning Series,TV-MA,2014-04-07,1,18,24.0,5.5,12977,254.05,,116.54
+MB-10171,Silent Line,Thriller,Hulu,Japan,Japanese,Ended,TV-PG,2013-08-13,6,78,32.0,7.2,14689,258.97,5.38,156.16
+MB-10172,Eternal Signal,Documentary,Showtime,South Korea,Korean,Ended,TV-14,2017-06-20,2,34,18.0,6.1,37505,262.06,3.29,158.81
+MB-10173,Silent Horizon 8,Thriller,Amazon Prime,USA,English,Ended,TV-MA,2013-05-08,3,27,44.0,8.9,8769,259.83,1.49,139.23
+MB-10174,Shattered Harbor 16,Thriller,FX,USA,English,Ended,TV-MA,2012-09-04,1,17,69.0,6.8,2582,204.6,6.61,92.45
+MB-10175,Hollow Echoes,Action,Disney+,South Korea,Korean,Returning Series,TV-PG,2018-11-10,4,44,44.0,7.9,6621,228.17,3.32,109.77
+MB-10176,Hidden Empire,Romance,Showtime,USA,English,Ended,TV-MA,2023-06-02,2,36,55.0,8.3,23279,269.15,2.01,140.48
+MB-10177,Hollow Harbor,Thriller,Amazon Prime,Germany,German,Ended,TV-MA,2012-04-17,4,52,79.0,6.4,664,202.61,2.53,134.54
+MB-10178,Silent Echoes 29,Thriller,Amazon Prime,Spain,Spanish,Returning Series,TV-14,2018-08-25,1,14,52.0,7.4,670,191.54,1.53,108.6
+MB-10179,Midnight Circuit 77,Action,FX,UK,English,Returning Series,TV-14,2021-02-24,1,8,35.0,7.8,29307,255.51,6.3,130.97
+MB-10180,Midnight Circuit 50,Crime,FX,Spain,Spanish,Returning Series,R,2021-12-07,2,38,37.0,7.4,68062,275.47,4.85,137.94
+MB-10181,Dark Frontier,Drama, HBO,Australia,English,Returning Series,TV-MA,2011-10-12,1,8,46.0,7.6,1378,215.55,3.41,103.92
+MB-10182,Crimson Line,Thriller,BBC,UK,English,Ended,,2022-05-30,3,18,37.0,6.0,9327,231.35,2.92,132.6
+MB-10183,Silent Echoes 24,Thriller,Disney+,South Korea,Korean,Returning Series,TV-14,2010-06-16,1,12,38.0,7.8,4632,243.6,1.87,131.92
+MB-10184,Golden Horizon,Romance,AMC,Germany,German,Ended,TV-14,2014-01-03,2,34,60.0,6.8,5624,252.52,0.68,159.23
+MB-10185,Silent Drift,Thriller,BBC,USA,English,Ended,TV-MA,2015-05-27,1,18,60.0,7.6,12428,279.64,1.12,156.18
+MB-10186,Wild Horizon,Thriller,Showtime,India,Hindi,Ended,TV-14,2024-06-05,1,17,23.0,8.2,1326,257.91,1.79,150.62
+MB-10187,Golden Vanguard,Fantasy,Showtime,USA,English,Returning Series,TV-MA,2013-03-31,2,26,35.0,7.9,1720,204.54,1.61,112.84
+MB-10188,Eternal Drift,Thriller,AMC,South Korea,Korean,Returning Series,TV-G,2023-03-27,1,18,40.0,7.6,5315,232.77,,114.45
+MB-10189,Velvet Empire 42,Drama,AMC,Spain,Spanish,Ended,TV-PG,2026-09-20,1,12,54.0,7.9,6611,263.62,5.3,131.85
+MB-10190,Electric Harbor,Comedy,Hulu,South Korea,Korean,Canceled,TV-14,2026-03-27,1,12,62.0,8.0,1675,222.82,2.75,107.84
+MB-10191,Shattered Protocol 71,Drama,HBO,UK,English,Canceled,R,2015-02-15,1,8,84.0,8.7,24477,299.21,,171.67
+MB-10192,Broken Pulse,Drama,FX,South Korea,Korean,Ended,R,2011-08-15,2,34,39.0,7.3,4516,242.19,1.74,126.27
+MB-10193,Shattered Horizon,Sci-Fi,FX,USA,English,Returning Series,TV-MA,2013-10-03,1,10,40.0,7.5,4489,265.06,2.73,153.21
+MB-10194,Savage Horizon,Documentary,HBO,USA,English,Ended,TV-MA,2023-01-01,1,8,54.0,8.2,12037,283.17,2.9,153.66
+MB-10195,Neon Line,Crime,Hulu,USA,English,In Production,TV-14,2013-04-30,3,33,36.0,6.8,6765,256.27,6.45,132.21
+MB-10196,Broken Code,Drama,AMC,South Korea,Korean,Ended,TV-MA,2020-12-01,2,28,44.0,6.0,26173,248.93,3.24,115.98
+MB-10197,Wild City,Action,Disney+,UK,English,Ended,TV-14,2016-04-28,2,18,40.0,7.8,2193,230.62,3.3,130.8
+MB-10198,Crimson Chronicles 51,Drama,Apple TV+,USA,English,Ended,TV-MA,2022-12-20,1,11,18.0,7.1,1146,207.43,0.94,112.02
+MB-10199,Frozen City,Romance,Apple TV+,India,Hindi,Ended,R,2020-03-31,6,60,48.0,6.2,5252,206.01,1.6,122.13
+MB-10200,Wild Vanguard,Drama,Showtime,,English,Returning Series,TV-14,2019-11-26,2,28,43.0,7.8,8816,279.2,,140.46
+MB-10201,Golden Circuit 91,Action,Showtime,UK,English,Returning Series,TV-PG,2023-03-24,1,15,64.0,8.7,1426,246.32,0.7,144.34
+MB-10202,Infinite Protocol,Comedy,Hulu,USA,English,Ended,TV-14,2026-02-24,5,75,46.0,5.8,1161,191.47,7.69,123.25
+MB-10203,Neon Empire,Action,AMC,USA,English,Returning Series,TV-MA,2016-03-01,3,21,28.0,8.3,10459,285.76,4.26,156.76
+MB-10204,Crimson Syndicate,Sci-Fi,HBO,Japan,Japanese,Canceled,TV-G,2018-12-11,2,20,42.0,4.9,2805,192.26,1.78,110.64
+MB-10205,Shattered Horizon 72,Documentary,Showtime,UK,English,Canceled,TV-MA,2020-08-02,5,75,,6.9,1060,180.63,1.68,108.85
+MB-10206,Crimson Pulse,Comedy,HBO,USA,English,Returning Series,TV-MA,2023-12-03,1,9,29.0,9.0,31303,309.44,11.33,189.03
+MB-10207,Savage Protocol,Romance,HBO,France,French,Ended,TV-MA,2018-02-25,4,24,55.0,7.0,3346,210.91,8.07,120.37
+MB-10208,Wild Echoes 59,Thriller,Netflix,Canada,English,Ended,TV-14,2016-05-02,3,30,43.0,7.4,40528,276.84,2.76,155.18
+MB-10209,Electric Line 73,Documentary,Showtime,Japan,Japanese,Canceled,TV-MA,2024-04-25,1,15,59.0,8.0,8433,261.81,3.3,141.38
+MB-10210,Shattered Frontier,Animation,Apple TV+,India,Hindi,Returning Series,TV-MA,2026-02-13,1,15,18.0,5.7,12242,243.61,1.91,117.43
+MB-10211,Infinite Syndicate,Fantasy,Amazon Prime,Germany,German,Returning Series,TV-MA,2019-08-16,1,7,,7.4,6026,258.2,3.3,123.89
+MB-10212,Velvet Mirage 3,Comedy,Netflix,,English,Canceled,TV-MA,2011-10-02,6,90,39.0,7.4,197,192.7,1.87,124.12
+MB-10213,Frozen Horizon 29,Comedy,Apple TV+,South Korea,Korean,Ended,TV-MA,2014-11-26,1,8,59.0,9.1,1650,250.81,,128.06
+MB-10214,Shattered Legacy,Comedy,FX,South Korea,Korean,Returning Series,TV-14,2017-10-30,1,16,55.0,6.1,6795,220.17,10.67,126.33
+MB-10215,Velvet Chronicles,Comedy,Showtime,USA,English,Ended,TV-MA,2021-11-25,3,39,55.0,6.9,13502,258.41,2.81,141.98
+MB-10216,Lost City,Action,BBC,USA,English,Ended,TV-MA,2021-04-30,3,21,68.0,6.4,661,171.13,1.44,107.22
+MB-10217,Dark Odyssey 60,Fantasy, AMC,USA,English,Returning Series,TV-14,2023-11-14,1,10,41.0,6.3,7517,259.68,1.15,129.58
+MB-10218,Eternal Harbor,Fantasy,Hulu,South Korea,Korean,Ended,TV-PG,2010-07-05,4,68,65.0,8.4,1684,213.49,3.28,111.78
+MB-10219,Velvet Syndicate,Thriller,Showtime,Spain,Spanish,In Production,TV-MA,2017-11-15,2,24,31.0,7.3,11254,250.32,1.76,139.08
+MB-10220,Golden Frontier 13,Action,Amazon Prime,Spain,Spanish,Ended,TV-MA,2021-11-09,4,60,,6.8,7886,223.33,3.57,117.39
+MB-10221,Hidden Line 43,Animation,Showtime,USA,English,Canceled,TV-MA,2026-09-11,1,16,57.0,6.8,22946,251.38,0.97,118.75
+MB-10222,Crimson Drift,Romance,BBC,USA,English,Returning Series,R,2012-05-29,1,6,25.0,6.8,36082,270.69,4.87,165.47
+MB-10223,Wild Harbor 28,Comedy,Showtime,UK,English,Returning Series,TV-MA,2024-11-13,2,38,54.0,6.8,15407,247.24,,122.16
+MB-10224,Infinite Vanguard 26,Thriller,HBO,UK,English,Canceled,TV-MA,2010-02-17,1,10,47.0,6.1,27026,274.05,3.1,129.7
+MB-10225,Golden Signal,Animation,Netflix,Germany,German,Ended,TV-14,2013-05-01,2,34,61.0,7.1,4962,241.78,2.37,127.2
+MB-10226,Wild Pulse,Comedy,Hulu,India,Hindi,Ended,TV-MA,2024-04-28,1,12,45.0,7.0,421833,310.2,10.0,175.62
+MB-10227,Shattered Mirage,Sci-Fi,AMC,Germany,German,Ended,TV-MA,2023-04-22,3,42,47.0,6.6,1471,208.5,3.39,87.62
+MB-10228,Wild Horizon 87,Fantasy,HBO,India,Hindi,Ended,TV-MA,2026-06-14,5,55,53.0,7.4,3871,255.8,11.73,151.35
+MB-10229,Broken Chronicles 59,Fantasy,Hulu,France,French,Canceled,TV-14,2020-03-01,4,68,37.0,7.5,28621,288.35,4.45,141.32
+MB-10230,Hidden Horizon,Romance,HBO,UK,English,Returning Series,TV-14,2020-06-01,7,49,36.0,6.8,23244,245.49,8.15,134.04
+MB-10231,Electric Mirage 32,Documentary, AMC,USA,English,Ended,TV-14,2019-01-17,5,90,53.0,,16032,250.47,2.6,126.2
+MB-10232,Midnight Line,Comedy,Amazon Prime,USA,English,Ended,TV-PG,2018-08-27,2,16,46.0,9.4,20857,298.94,3.83,186.63
+MB-10233,Crimson Line 91,Comedy,Netflix,USA,English,Returning Series,TV-MA,2018-09-10,1,18,40.0,9.3,438,226.42,7.05,131.28
+MB-10234,Neon Echoes,Thriller,Hulu,USA,English,Returning Series,TV-Y7,2014-12-12,5,30,45.0,6.3,74983,261.89,5.66,128.25
+MB-10235,Electric Legacy,Action,Hulu,USA,English,Ended,TV-PG,2024-06-07,6,36,68.0,6.4,6091,244.9,4.36,125.79
+MB-10236,Neon Echoes 46,Thriller,HBO,France,French,Returning Series,TV-PG,2016-01-12,8,56,40.0,6.3,46363,255.63,2.39,135.01
+MB-10237,Crimson Vanguard 4,Action,Netflix,USA,English,Returning Series,TV-PG,2020-05-01,3,39,39.0,8.3,470,229.94,2.69,130.51
+MB-10238,Hollow Kingdom,sci-fi ,AMC,France,French,Returning Series,TV-MA,2021-04-26,1,9,,6.9,11605,259.21,6.66,142.61
+MB-10239,Electric Echoes 82,Crime,Netflix,Spain,Spanish,Ended,TV-MA,2019-02-04,6,84,45.0,7.5,3682,220.83,7.71,121.86
+MB-10240,Broken Frontier,Comedy,FX,South Korea,Korean,Returning Series,TV-14,2020-05-04,6,102,55.0,9.2,18051,278.88,,136.57
+MB-10241,Neon Vanguard 68,comedy ,Showtime,Japan,Japanese,Ended,TV-MA,2010-10-29,3,18,58.0,7.3,12631,249.39,1.78,130.04
+MB-10242,Shattered Code 82,Drama,FX,USA,English,Ended,,2015-05-06,4,52,48.0,8.0,13527,269.62,1.6,152.61
+MB-10243,Midnight Circuit 50,Drama,Amazon Prime,South Korea,Korean,Returning Series,TV-MA,2017-08-01,2,32,59.0,7.8,1840,225.87,5.37,117.0
+MB-10244,Hollow Harbor 78,Animation,HBO,USA,English,Returning Series,TV-MA,2016-09-01,6,66,56.0,6.7,7482,223.78,1.57,128.87
+MB-10245,Last Vanguard,Sci-Fi,AMC,France,French,Ended,TV-Y7,2025-05-10,1,18,,8.3,6297,236.15,5.32,131.55
+MB-10246,Silent Chronicles,Comedy,Netflix,USA,English,Canceled,TV-14,2025-03-04,4,60,60.0,6.5,16211,260.72,4.4,134.21
+MB-10247,Electric Harbor 24,Documentary,BBC,USA,English,Ended,TV-14,2022-01-14,1,6,68.0,8.6,32371,294.42,2.05,172.62
+MB-10248,Lost Signal,Thriller,Apple TV+,Japan,Japanese,Returning Series,TV-MA,2015-12-17,1,13,44.0,6.7,10003,247.78,8.98,110.74
+MB-10249,Shadow Empire 94,Drama,FX,South Korea,Korean,In Production,TV-14,2010-11-11,1,11,27.0,6.8,1357,215.51,1.08,109.28
+MB-10250,Savage Legacy 6,Comedy,Amazon Prime,UK,English,Returning Series,TV-G,2022-10-09,2,14,55.0,6.3,9420,231.03,9.6,137.65
+MB-10251,Silent Code 91,Drama,FX,South Korea,Korean,Canceled,,2024-12-13,1,19,57.0,6.4,313485,307.36,3.76,179.47
+MB-10252,Dark Harbor,Action,AMC,USA,English,Returning Series,TV-14,2018-04-13,6,54,68.0,6.9,81179,324.36,0.7,194.09
+MB-10253,Crimson Kingdom,Comedy,Amazon Prime,Japan,Japanese,Returning Series,TV-14,2023-12-25,2,14,64.0,5.0,150,167.93,9.16,91.17
+MB-10254,Shattered Horizon 7,Drama,Disney+,USA,English,Returning Series,TV-MA,2025-09-27,5,45,73.0,7.1,8854,244.47,5.93,136.81
+MB-10255,Savage Line 68,Drama,Netflix,USA,English,Returning Series,TV-14,2019-03-31,1,17,55.0,6.8,29881,259.24,2.23,146.87
+MB-10256,Broken Mirage,Action,Apple TV+,USA,English,Ended,R,2013-07-18,1,14,49.0,8.1,6278,211.7,1.53,134.87
+MB-10257,Shattered Mirage 89,Drama,Amazon Prime,USA,English,Returning Series,TV-14,2010-05-19,3,51,27.0,7.7,4255,258.84,1.0,143.34
+MB-10258,Lost Circuit,Animation,HBO,USA,English,Ended,TV-14,2022-10-20,3,36,50.0,6.6,5576,246.27,16.29,141.74
+MB-10259,Midnight Mirage 58,Drama,BBC,UK,English,In Production,TV-14,2019-07-07,2,14,38.0,6.9,17554,250.56,1.57,138.97
+MB-10260,Velvet Syndicate 64,Action,BBC,USA,English,Ended,TV-14,2012-08-07,4,44,49.0,7.1,1623,196.79,1.24,116.12
+MB-10261,Shadow Odyssey,Sci-Fi,Netflix,USA,English,Ended,,2010-12-04,4,32,47.0,8.7,42794,279.03,3.62,140.64
+MB-10262,Hollow Horizon,Sci-Fi,HBO,UK,English,Canceled,TV-PG,2026-05-25,2,26,53.0,6.5,7492,245.26,0.95,125.92
+MB-10263,Shattered Vanguard 33,Drama,Netflix,USA,English,Ended,TV-MA,2015-06-02,7,63,45.0,6.6,2188,216.3,1.51,110.86
+MB-10264,Dark Circuit 85,Documentary,AMC,Japan,Japanese,Ended,TV-MA,2015-07-14,3,57,59.0,6.2,39108,275.11,6.03,128.13
+MB-10265,Shattered Chronicles,Romance,Disney+,France,French,Returning Series,TV-14,2020-08-20,3,33,18.0,5.9,932,195.19,4.16,85.72
+MB-10266,Velvet Code,Drama,Netflix,UK,English,Ended,TV-MA,2016-03-01,1,10,49.0,7.6,3725,253.72,2.29,131.89
+MB-10267,Frozen Syndicate,Drama,HBO,Germany,German,Ended,TV-14,2025-06-10,1,19,63.0,7.5,3640,243.14,3.04,128.75
+MB-10268,Lost Legacy,Romance,Showtime,USA,English,Returning Series,TV-PG,2021-07-08,1,13,72.0,8.5,163002,330.46,2.2,175.47
+MB-10269,Broken Horizon,Thriller,Amazon Prime,USA,English,Ended,TV-14,2016-01-20,3,24,56.0,8.3,3106,213.0,2.88,127.42
+MB-10270,Savage Chronicles 18,Drama,AMC,Japan,Japanese,Ended,TV-MA,2014-07-06,3,36,70.0,9.6,397,204.44,1.76,123.06
+MB-10271,Savage Syndicate,Comedy,Apple TV+,Spain,Spanish,Ended,TV-PG,2024-07-18,1,9,48.0,7.2,3588,228.28,2.0,121.24
+MB-10272,Lost City 37,Action,HBO,India,Hindi,Ended,TV-PG,2020-01-04,2,32,46.0,7.1,15333,274.87,1.96,134.01
+MB-10273,Dark Code 73,Crime,Disney+,USA,English,Ended,TV-MA,2025-07-13,1,14,53.0,6.1,24288,283.17,1.81,156.25
+MB-10274,Midnight Frontier 38,Action,Netflix,Spain,Spanish,Ended,TV-14,2015-11-02,1,16,46.0,8.0,196252,312.91,6.24,163.59
+MB-10275,Electric Drift,Fantasy,FX,USA,English,Returning Series,TV-14,2010-05-10,6,114,35.0,7.4,58085,277.08,5.15,141.68
+MB-10276,Lost Legacy 78,Thriller,Disney+,USA,English,Returning Series,TV-PG,2025-03-16,2,32,39.0,7.9,10542,232.21,1.56,125.96
+MB-10277,Eternal Drift 90,Comedy,Apple TV+,USA,English,Ended,TV-MA,2014-01-18,1,10,30.0,6.2,2326,226.9,1.3,111.91
+MB-10278,Last Chronicles,Thriller,HBO,Australia,English,Ended,TV-MA,2024-04-19,2,16,53.0,7.6,78719,285.87,2.69,145.07
+MB-10279,Velvet City 46,Sci-Fi, HULU,USA,English,Canceled,TV-14,2022-01-02,1,13,46.0,7.5,4837,287.09,13.58,144.94
+MB-10280,Dark Circuit 84,Comedy,Amazon Prime,Canada,English,Returning Series,TV-MA,2013-12-02,3,36,41.0,7.4,3225,223.13,1.46,119.16
+MB-10281,Infinite Drift 21,Drama,BBC,South Korea,Korean,Ended,TV-14,2022-10-20,7,70,38.0,6.7,4519,263.47,2.68,146.53
+MB-10282,Shattered Empire 53,Sci-Fi,Hulu,Japan,Japanese,Returning Series,TV-PG,2011-05-19,2,34,53.0,8.4,1404,242.49,3.2,139.21
+MB-10283,Velvet Syndicate 9,Crime,FX,Japan,Japanese,Ended,TV-MA,2016-08-20,2,36,57.0,9.2,4226,245.26,,156.53
+MB-10284,Golden Echoes,Drama,AMC,India,Hindi,Canceled,TV-14,2016-01-12,1,11,30.0,6.2,5847,234.01,2.18,138.45
+MB-10285,Hollow Protocol,Sci-Fi,Hulu,USA,English,Canceled,R,2021-02-08,2,30,28.0,8.0,22537,287.98,6.74,177.07
+MB-10286,Lost Empire,Action,HBO,USA,English,Canceled,TV-14,2019-01-15,1,19,59.0,4.6,4706,204.04,4.13,112.33
+MB-10287,Frozen Vanguard,Action,Showtime,South Korea,Korean,Ended,TV-14,2020-05-09,1,6,27.0,7.9,1374,237.44,5.43,137.07
+MB-10288,Last Line,Documentary,BBC,USA,English,Ended,TV-14,2018-01-20,4,44,54.0,5.5,858,199.84,4.54,100.58
+MB-10289,Crimson Circuit,Documentary,Apple TV+,USA,English,Ended,TV-MA,2022-07-06,2,32,69.0,6.8,10866,257.83,5.62,146.34
+MB-10290,Shadow Syndicate 11,Crime,Amazon Prime,USA,English,Ended,TV-MA,2012-09-15,2,24,69.0,,8970,236.78,9.11,116.98
+MB-10291,Shadow Pulse 58,Drama,FX,USA,English,Ended,TV-14,2022-02-26,1,17,56.0,,3729,215.61,7.63,100.68
+MB-10292,Broken Vanguard,Thriller,Showtime,USA,English,Returning Series,TV-14,2010-11-06,4,48,56.0,8.1,4211,246.27,15.29,153.44
+MB-10293,Eternal Pulse,Action,AMC,USA,English,Ended,TV-MA,2011-06-15,1,6,78.0,5.5,13959,240.43,7.04,109.7
+MB-10294,Crimson Circuit 95,Comedy,Netflix,Germany,German,Canceled,TV-MA,2022-03-28,2,24,18.0,7.0,56770,252.9,1.88,140.07
+MB-10295,Electric Mirage 41,Drama,Apple TV+,USA,English,Ended,TV-G,2012-09-04,4,44,39.0,6.8,2718,226.48,5.44,111.75
+MB-10296,Neon Frontier 77,Comedy,FX,Australia,English,Ended,TV-MA,2023-01-10,2,34,58.0,8.8,9177,268.39,4.94,160.7
+MB-10297,Wild Odyssey,Thriller,Disney+,France,French,Canceled,TV-PG,2012-03-30,6,48,,7.7,30995,259.1,11.52,154.85
+MB-10298,Eternal Line,Sci-Fi,FX,USA,English,Returning Series,TV-14,2012-06-25,1,8,63.0,6.2,2734,211.85,1.53,120.28
+MB-10299,Broken Legacy,Drama,FX,Japan,Japanese,Ended,TV-14,2025-10-08,3,21,45.0,6.9,7928,239.73,4.44,143.53
+MB-10300,Hollow Empire,Animation,Netflix,South Korea,Korean,Returning Series,TV-MA,2012-12-31,8,104,48.0,8.8,7683,295.6,1.86,159.51
+MB-10301,Broken Kingdom 52,Romance,BBC,Japan,Japanese,Ended,TV-MA,2025-06-13,2,38,42.0,8.0,1292,228.27,4.3,153.53
+MB-10302,Shadow Echoes,Comedy,HBO,USA,English,Ended,TV-14,2015-11-21,3,42,39.0,6.4,10259,258.59,2.58,144.52
+MB-10303,Electric Horizon,Romance,Apple TV+,USA,English,Returning Series,TV-14,2023-06-27,1,17,38.0,7.0,8469,245.03,4.2,120.46
+MB-10304,Neon Protocol,Drama,Disney+,USA,English,Ended,,2025-11-20,3,51,50.0,7.1,17626,233.08,1.12,127.02
+MB-10305,Neon Chronicles 47,Romance,Hulu,South Korea,Korean,Returning Series,TV-14,2011-12-22,5,70,35.0,6.8,1538,223.79,5.23,119.28
+MB-10306,Frozen Vanguard 72,Fantasy,Hulu,Australia,English,Ended,TV-14,2015-08-04,3,42,59.0,5.7,8217,220.78,3.47,113.45
+MB-10307,Velvet Line,Drama,Apple TV+,Japan,Japanese,Returning Series,TV-MA,2019-09-18,6,54,55.0,6.7,56074,272.19,3.34,122.7
+MB-10308,Velvet Vanguard,Documentary,BBC,Japan,Japanese,Returning Series,TV-14,2024-08-21,2,38,61.0,8.6,148524,301.76,11.77,166.23
+MB-10309,Infinite Signal,Fantasy,AMC,Australia,English,Ended,TV-MA,2013-03-02,2,34,30.0,6.9,48639,278.15,2.3,129.24
+MB-10310,Neon Horizon,Romance,AMC,Japan,Japanese,Ended,TV-14,2013-02-27,1,18,22.0,7.2,1559,234.72,3.82,96.92
+MB-10311,Eternal Mirage,Fantasy,AMC,USA,English,Ended,TV-MA,2016-03-25,3,57,46.0,7.4,15237,276.16,3.22,142.34
+MB-10312,Crimson Odyssey,Thriller,FX,India,Hindi,Returning Series,TV-14,2013-06-17,5,50,87.0,9.4,4120,286.42,,148.02
+MB-10313,Crimson Pulse 10,Drama,Showtime,USA,English,Returning Series,TV-MA,2014-07-08,3,24,64.0,7.3,12058,282.68,,138.77
+MB-10314,Infinite Drift 72,Animation,Hulu,USA,English,Returning Series,,2012-03-13,1,18,38.0,8.3,2749,211.46,3.14,82.82
+MB-10315,Savage Line 77,action ,HBO,UK,English,Ended,TV-14,2024-01-08,2,24,52.0,6.7,736,181.34,2.02,91.49
+MB-10316,Lost Drift 72,Action, APPLE TV+,France,French,Ended,TV-Y7,2023-06-23,3,57,56.0,7.1,5002,211.4,11.13,114.35
+MB-10317,Midnight Pulse,Sci-Fi,Apple TV+,USA,English,Returning Series,TV-14,2012-06-11,6,90,27.0,7.3,22284,277.29,2.42,139.07
+MB-10318,Last Mirage 75,Action,BBC,UK,English,Ended,TV-PG,2019-01-29,1,9,65.0,6.6,12127,238.06,0.98,131.58
+MB-10319,Shadow Legacy 79,Drama,BBC,USA,English,Returning Series,TV-MA,2020-12-05,1,10,44.0,7.1,14245,250.02,1.79,150.52
+MB-10320,Hidden Vanguard,Crime,FX,USA,English,Ended,TV-MA,2020-08-12,2,28,45.0,8.1,10970,261.41,1.26,148.13
+MB-10321,Midnight City,Drama,Apple TV+,USA,English,Ended,TV-MA,2026-08-22,1,11,46.0,6.5,14276,255.93,0.85,146.99
+MB-10322,Electric Circuit,Crime,Amazon Prime,Japan,Japanese,Returning Series,TV-14,2020-11-05,8,72,62.0,7.3,17006,240.67,2.33,143.51
+MB-10323,Crimson Kingdom 92,Animation,Apple TV+,India,Hindi,Returning Series,TV-14,2021-08-14,2,16,35.0,8.0,5516,232.2,2.86,116.26
+MB-10324,Neon Frontier 73,Thriller,Hulu,USA,English,Returning Series,TV-PG,2010-07-23,2,30,22.0,6.5,9100,242.11,6.86,133.72
+MB-10325,Hidden Horizon 72,Thriller,Disney+,USA,English,Ended,TV-14,2011-05-05,1,6,51.0,8.3,93019,323.51,4.67,182.42
+MB-10326,Electric Empire 94,Comedy,Netflix,USA,English,Canceled,TV-14,2020-06-20,2,14,18.0,7.4,9886,254.0,4.52,131.27
+MB-10327,Eternal Code 77,fantasy ,Showtime,USA,English,Canceled,TV-MA,2025-05-09,9,54,42.0,7.1,8601,236.4,1.61,118.19
+MB-10328,Shadow Chronicles,Crime,HBO,UK,English,Canceled,TV-MA,2016-09-30,2,32,63.0,5.4,9358,197.17,5.58,111.29
+MB-10329,Crimson Code,Sci-Fi,AMC,Japan,Japanese,Returning Series,TV-PG,2020-11-16,1,6,54.0,6.9,5973,253.6,7.96,117.04
+MB-10330,Frozen Circuit,Drama,Hulu,South Korea,Korean,Returning Series,TV-MA,2013-07-21,1,11,61.0,7.7,4405,232.39,3.96,114.62
+MB-10331,Silent Pulse,Comedy,Amazon Prime,USA,English,Returning Series,TV-MA,2017-09-19,8,56,55.0,9.0,10852,258.05,4.04,135.12
+MB-10332,Shattered Circuit,Thriller,Disney+,UK,English,Ended,TV-Y7,2022-09-15,9,126,80.0,7.8,3992,217.13,1.24,126.51
+MB-10333,Savage Horizon 28,Romance,Amazon Prime,USA,English,Ended,R,2021-02-26,1,6,38.0,8.4,6610,237.55,6.28,134.72
+MB-10334,Last Harbor,Crime,HBO,USA,English,Returning Series,TV-14,2011-12-07,2,12,52.0,6.2,2679,202.07,10.45,121.92
+MB-10335,Shadow Horizon 13,Comedy,HBO,France,French,Ended,TV-MA,2024-11-12,1,11,40.0,7.2,9426,247.54,3.77,121.93
+MB-10336,Infinite Empire,Animation,HBO,Spain,Spanish,Ended,TV-PG,2025-09-05,2,30,59.0,8.5,18359,260.59,1.98,131.06
+MB-10337,Silent Drift 54,Sci-Fi,Apple TV+,Germany,German,Canceled,TV-MA,2018-01-26,1,7,45.0,6.5,6023,237.45,2.68,132.64
+MB-10338,Silent Kingdom,Animation,BBC,Germany,German,Ended,TV-14,2015-10-06,4,48,70.0,8.2,487,206.13,2.24,107.77
+MB-10339,Infinite Pulse 82,Comedy,Netflix,South Korea,Korean,Returning Series,TV-MA,2018-12-26,6,102,39.0,,18518,306.21,2.33,154.55
+MB-10340,Savage Legacy 95,Action,Hulu,Germany,German,Returning Series,TV-Y7,2023-07-22,1,14,66.0,7.6,9588,230.66,4.73,104.32
+MB-10341,Infinite City 44,Romance,AMC,USA,English,Ended,TV-Y7,2017-08-26,2,32,54.0,7.0,2017,223.4,3.65,125.02
+MB-10342,Silent City,Comedy,Netflix,USA,English,Canceled,TV-14,2010-07-06,1,10,46.0,6.4,23923,260.9,6.07,155.1
+MB-10343,Dark Line 73,Crime,Hulu,USA,English,Ended,TV-MA,2011-03-25,1,19,54.0,9.0,1144,219.32,3.89,113.34
+MB-10344,Velvet Vanguard 12,Fantasy,Netflix,USA,English,Canceled,TV-14,2023-09-23,1,8,50.0,7.9,35016,284.57,1.64,164.02
+MB-10345,Hidden Circuit 6,Drama,BBC,USA,English,Returning Series,TV-MA,2023-04-24,1,14,51.0,7.6,7478,263.3,2.12,140.57
+MB-10346,Last Drift,Drama,Apple TV+,USA,English,Ended,TV-G,2023-01-21,10,120,43.0,6.9,338,189.12,2.03,84.62
+MB-10347,Golden Odyssey 83,Crime,BBC,Japan,Japanese,Ended,TV-MA,2012-02-20,1,6,36.0,7.3,10401,274.86,2.64,134.85
+MB-10348,Silent Horizon 66,Comedy,Showtime,Canada,English,Ended,TV-MA,2012-11-20,4,76,41.0,7.5,4589,209.1,10.55,105.12
+MB-10349,Wild Protocol,Drama,Showtime,South Korea,Korean,Ended,TV-PG,2016-09-03,1,15,22.0,7.7,3716,227.74,11.8,121.78
+MB-10350,Frozen Horizon 65,Thriller,Amazon Prime,USA,English,Ended,TV-14,2013-11-26,2,18,58.0,,2885,261.54,5.4,146.73
+MB-10351,Shadow Kingdom 68,Documentary,BBC,Spain,Spanish,In Production,TV-PG,2016-07-17,2,12,29.0,6.6,6781,251.68,3.26,155.24
+MB-10352,Last Harbor 4,Comedy,Showtime,USA,English,Ended,TV-MA,2019-06-12,6,90,43.0,5.9,4108,228.68,1.16,103.43
+MB-10353,Lost Signal 45,Comedy,FX,USA,English,Canceled,TV-PG,2014-09-26,1,13,55.0,7.4,602,222.53,3.5,116.52
+MB-10354,Crimson Harbor,Animation,Hulu,USA,English,Ended,TV-MA,2016-10-22,1,6,58.0,5.6,48093,232.51,1.73,110.68
+MB-10355,Velvet Mirage 21,Thriller,Apple TV+,USA,English,In Production,TV-MA,2022-03-22,3,57,21.0,7.0,5755,251.78,,119.09
+MB-10356,Silent Line 30,Animation,Amazon Prime,USA,English,Ended,,2020-06-14,3,48,45.0,6.8,2908,241.13,0.98,130.05
+MB-10357,Frozen Line 5,Sci-Fi, BBC,Canada,English,Ended,TV-MA,2015-06-09,3,36,52.0,7.8,1669,217.29,3.93,121.2
+MB-10358,Silent Protocol,Fantasy,Hulu,Spain,Spanish,Returning Series,TV-14,2015-04-08,1,9,47.0,9.2,23838,331.26,1.63,154.9
+MB-10359,Electric Kingdom,Action,Showtime,Japan,Japanese,Ended,TV-MA,2019-11-15,1,9,65.0,5.5,1316,198.24,2.98,105.93
+MB-10360,Shattered Syndicate,Drama,AMC,USA,English,Canceled,TV-MA,2012-12-01,4,48,34.0,9.5,9775,246.49,4.79,124.96
+MB-10361,Wild Mirage,Animation,FX,Canada,English,Ended,TV-PG,2024-02-06,2,12,18.0,7.1,3579,238.22,6.14,128.64
+MB-10362,Wild Signal 29,Thriller,BBC,Japan,Japanese,Returning Series,TV-MA,2024-09-14,2,22,57.0,7.6,3883,229.17,2.88,141.16
+MB-10363,Shattered Signal,Drama,Disney+,USA,English,Returning Series,TV-14,2010-06-06,1,9,38.0,6.0,1729,223.68,5.12,124.21
+MB-10364,Broken Drift 79,Drama,Apple TV+,South Korea,Korean,Returning Series,TV-PG,2026-06-02,1,7,21.0,8.2,3400,252.99,1.89,140.58
+MB-10365,Wild Line 13,Crime,Apple TV+,UK,English,Ended,TV-MA,2010-05-25,6,42,44.0,7.3,8204,240.86,3.57,123.94
+MB-10366,Velvet Mirage 69,Drama,Hulu,UK,English,Ended,TV-PG,2017-10-03,3,30,63.0,7.2,11265,276.87,6.06,146.99
+MB-10367,Shattered Mirage 45,Comedy,BBC,USA,English,Ended,TV-MA,2021-04-15,1,11,28.0,5.5,2698,222.3,3.79,123.29
+MB-10368,Silent Chronicles 21,Drama,FX,UK,English,Ended,TV-14,2015-07-14,6,60,79.0,7.4,7134,236.09,2.07,134.01
+MB-10369,Crimson Horizon,Sci-Fi,Netflix,USA,English,Ended,TV-MA,2013-06-11,2,30,34.0,8.1,28109,279.31,2.47,148.8
+MB-10370,Frozen Vanguard 54,Sci-Fi,FX,USA,English,Canceled,TV-PG,2010-10-21,1,13,47.0,7.1,790,213.07,6.12,119.79
+MB-10371,Hollow Vanguard,Thriller,BBC,USA,English,Returning Series,TV-14,2022-04-21,1,8,29.0,8.4,8032,257.18,1.4,125.13
+MB-10372,Shadow Kingdom 84,Comedy,Showtime,France,French,Returning Series,TV-14,2010-08-16,3,57,47.0,8.4,2141,233.83,1.55,121.61
+MB-10373,Savage Echoes,Drama,Apple TV+,USA,English,Ended,R,2018-03-11,1,16,44.0,6.7,1856,216.43,4.58,125.98
+MB-10374,Shattered Pulse,Action,Apple TV+,USA,English,Ended,TV-MA,2016-08-23,2,24,25.0,8.8,11677,258.19,2.21,152.69
+MB-10375,Broken Echoes,Sci-Fi,HBO,USA,English,Returning Series,TV-G,2026-05-14,3,18,86.0,7.3,3777,202.37,1.09,114.09
+MB-10376,Silent Legacy,Action,Hulu,Germany,German,Ended,TV-PG,2025-09-25,1,18,39.0,,1475,222.53,7.73,139.79
+MB-10377,Broken Pulse 52,Drama,FX,South Korea,Korean,Ended,TV-Y7,2023-10-29,6,96,39.0,7.4,51741,254.34,1.39,142.75
+MB-10378,Wild Pulse 61,Drama,Hulu,Germany,German,Returning Series,TV-Y7,2022-05-11,1,12,60.0,7.4,29382,259.09,2.61,135.99
+MB-10379,Dark Kingdom,Comedy,Netflix,USA,English,Returning Series,R,2019-03-08,2,16,,4.8,542,144.37,1.95,64.73
+MB-10380,Broken Syndicate 2,Thriller,Amazon Prime,USA,English,In Production,TV-MA,2015-11-28,3,21,62.0,7.1,1028,185.33,,121.96
+MB-10381,Silent Signal 87,Sci-Fi,Hulu,UK,English,Ended,TV-PG,2012-10-26,2,20,29.0,6.0,18599,255.35,1.62,142.15
+MB-10382,Infinite Pulse 41,documentary ,Netflix,USA,English,Returning Series,,2026-05-16,2,18,49.0,8.8,5438,257.09,4.95,163.67
+MB-10383,Electric Code 10,Sci-Fi,BBC,Canada,English,Ended,TV-14,2016-07-05,3,24,20.0,8.8,66224,301.54,3.25,188.1
+MB-10384,Velvet Echoes 38,Thriller,Apple TV+,India,Hindi,Ended,TV-MA,2017-04-02,5,55,59.0,8.1,19204,254.99,,123.6
+MB-10385,Wild Empire,Action,Showtime,UK,English,Returning Series,,2012-05-22,4,24,23.0,7.1,12323,244.91,1.96,116.1
+MB-10386,Infinite Vanguard 78,Drama,Hulu,Australia,English,Ended,,2014-09-06,4,40,35.0,6.3,1938,217.51,13.37,82.42
+MB-10387,Golden Syndicate 86,Thriller,Hulu,UK,English,Returning Series,,2020-09-24,1,18,46.0,6.7,16123,254.0,0.79,145.42
+MB-10388,Neon Frontier 16,Sci-Fi,Amazon Prime,USA,English,Ended,TV-14,2017-03-18,2,36,52.0,9.1,1358,251.4,0.99,148.31
+MB-10389,Lost Line,Sci-Fi,BBC,UK,English,Ended,TV-MA,2019-11-28,2,12,42.0,6.6,50380,288.57,10.25,150.83
+MB-10390,Dark City,Drama,FX,USA,English,Canceled,TV-PG,2013-07-30,1,15,67.0,5.1,14632,230.06,4.19,104.11
+MB-10391,Savage Empire,Documentary,Showtime,Canada,English,Ended,TV-MA,2011-05-22,3,57,56.0,8.3,2554,213.04,3.82,119.7
+MB-10392,Dark Drift,Romance,Netflix,USA,English,Returning Series,TV-14,2024-12-23,1,14,55.0,8.7,24998,275.33,4.06,152.21
+MB-10393,Golden Syndicate 44,Drama,Showtime,USA,English,Ended,TV-G,2017-04-22,1,11,29.0,8.9,186864,323.82,4.48,181.81
+MB-10394,Eternal Echoes,Action, DISNEY+,South Korea,Korean,Canceled,TV-MA,2016-02-09,1,12,70.0,8.3,5975,244.47,3.71,138.19
+MB-10395,Crimson Chronicles 51,Documentary,HBO,USA,English,Ended,TV-PG,2014-11-03,1,8,35.0,8.4,17511,260.85,1.53,150.55
+MB-10396,Frozen Frontier 90,Comedy,AMC,USA,English,Ended,TV-MA,2021-02-16,1,11,,7.4,4427,240.97,5.33,129.15
+MB-10397,Infinite Horizon 13,Documentary,FX,Japan,Japanese,Returning Series,TV-G,2019-07-11,2,38,74.0,5.3,9132,264.21,4.77,148.97
+MB-10398,Wild Horizon 93,Action,HBO,USA,English,Ended,R,2016-07-31,2,28,53.0,7.3,982,204.31,8.17,121.42
+MB-10399,Golden Kingdom,Romance,Netflix,UK,English,Ended,TV-MA,2025-09-29,1,12,60.0,7.9,8097,256.75,10.33,124.99
+MB-10400,Midnight Syndicate 43,Fantasy,Hulu,USA,English,In Production,TV-14,2025-04-01,1,7,18.0,7.2,8613,229.82,3.79,141.69
+MB-10401,Velvet Syndicate 40,Drama,Showtime,USA,English,Returning Series,TV-14,2013-05-11,4,72,43.0,7.1,100569,311.19,1.27,176.04
+MB-10402,Shadow Circuit,Sci-Fi,HBO,USA,English,Returning Series,TV-14,2020-11-11,1,8,61.0,6.4,657,206.73,10.39,117.81
+MB-10403,Savage Echoes 41,Thriller,Showtime,Spain,Spanish,Returning Series,TV-PG,2026-05-18,2,32,59.0,6.3,5469,242.61,1.47,131.44
+MB-10404,Shattered Signal 94,Drama,Showtime,France,French,Canceled,TV-14,2018-04-04,2,20,29.0,9.0,49186,322.86,3.81,192.19
+MB-10405,Neon Syndicate,Comedy,Showtime,USA,English,Canceled,TV-14,2010-07-06,2,18,42.0,9.1,5776,258.7,2.51,124.12
+MB-10406,Midnight Line 5,Fantasy,Amazon Prime,France,French,Returning Series,TV-MA,2012-03-27,5,40,18.0,7.3,6375,240.75,2.22,145.13
+MB-10407,Golden Frontier 48,Drama,BBC,,Korean,Ended,TV-MA,2021-04-17,2,22,52.0,7.6,2524,257.86,5.13,133.12
+MB-10408,Infinite Horizon 23,Thriller,Showtime,South Korea,Korean,Ended,TV-G,2025-04-03,8,120,20.0,6.4,2196,224.8,3.56,133.5
+MB-10409,Broken Empire,Animation,Showtime,Japan,Japanese,Returning Series,TV-MA,2012-03-04,5,55,62.0,7.9,629,177.53,4.3,105.03
+MB-10410,Hidden Empire 59,Comedy,AMC,Japan,Japanese,Canceled,TV-14,2019-04-01,1,6,63.0,9.0,3358,260.97,1.7,129.52
+MB-10411,Hollow Vanguard 64,Thriller,HBO,Canada,English,Returning Series,TV-MA,2018-05-28,1,9,39.0,5.8,2028,197.95,2.66,100.52
+MB-10412,Neon Drift 61,Fantasy,Netflix,UK,English,Ended,TV-G,2014-10-27,1,8,53.0,7.7,9559,270.85,1.75,157.24
+MB-10413,Midnight Signal 78,Thriller,Amazon Prime,UK,English,Ended,TV-14,2020-09-06,1,11,43.0,7.8,2690,241.88,2.61,129.72
+MB-10414,Midnight Vanguard 21,Drama,Netflix,USA,English,Returning Series,TV-14,2024-11-05,2,36,49.0,7.8,4141,217.41,2.76,113.78
+MB-10415,Savage Vanguard,Drama,HBO,USA,English,Canceled,TV-MA,2014-01-17,1,19,30.0,8.9,4302,261.44,10.92,136.81
+MB-10416,Shadow Vanguard 36,Romance, NETFLIX,Japan,Japanese,Ended,TV-14,2010-12-03,1,19,55.0,9.2,7575,274.35,2.51,158.76
+MB-10417,Wild Vanguard 80,Comedy,FX,USA,English,Returning Series,R,2016-01-27,1,7,,7.1,3866,239.34,0.68,150.01
+MB-10418,Hollow Empire 87,Thriller,BBC,USA,English,Returning Series,TV-14,2015-04-25,3,36,20.0,7.9,1833,238.69,7.98,105.42
+MB-10419,Crimson Line 84,Drama,BBC,USA,English,Canceled,,2022-04-19,3,18,44.0,7.4,9137,275.4,4.11,179.74
+MB-10420,Dark Pulse,Sci-Fi,Hulu,USA,English,Ended,TV-PG,2019-01-29,8,96,43.0,6.7,36115,275.51,2.74,146.52
+MB-10421,Dark Legacy,Romance,Apple TV+,South Korea,Korean,Canceled,TV-MA,2010-04-21,1,14,50.0,7.6,9700,256.78,2.21,145.31
+MB-10422,Velvet Signal,Thriller,Apple TV+,South Korea,Korean,Returning Series,TV-14,2015-10-01,1,16,37.0,7.9,3450,258.66,1.55,134.86
+MB-10423,Midnight Vanguard 83,Fantasy,Amazon Prime,UK,English,Returning Series,TV-MA,2022-06-07,7,70,72.0,7.5,6820,282.54,11.67,149.6
+MB-10424,Hidden Chronicles,Comedy,Apple TV+,USA,English,Ended,TV-MA,2018-01-23,3,18,48.0,6.5,459,202.09,3.12,112.75
+MB-10425,Silent Horizon 7,Thriller,HBO,UK,English,Returning Series,TV-PG,2019-07-09,2,24,49.0,6.9,6666,244.38,0.89,118.08
+MB-10426,Broken Harbor,Animation,BBC,USA,English,Returning Series,TV-G,2014-06-21,2,22,49.0,6.9,4626,241.2,3.78,119.57
+MB-10427,Shattered Mirage 7,Sci-Fi, SHOWTIME,Japan,Japanese,Ended,TV-Y7,2015-05-27,1,14,60.0,6.5,2193,220.32,6.99,132.86
+MB-10428,Broken Legacy 56,Comedy,BBC,South Korea,Korean,Ended,TV-G,2012-03-14,5,35,54.0,7.6,2827,234.53,3.35,109.71
+MB-10429,Midnight Chronicles,Animation,Amazon Prime,UK,English,Returning Series,TV-14,2011-05-20,2,28,,7.7,4563,276.54,1.6,152.84
+MB-10430,Electric Pulse 32,Sci-Fi,AMC,UK,English,Returning Series,TV-MA,2010-08-16,2,22,56.0,8.2,32515,274.17,1.5,143.53
+MB-10431,Broken Pulse 89,Thriller,Hulu,France,French,Ended,TV-14,2020-07-23,2,32,20.0,6.5,37380,284.84,1.58,136.15
+MB-10432,Silent Frontier,Fantasy,Apple TV+,Spain,Spanish,Ended,R,2012-08-31,1,19,21.0,6.8,2210,218.33,8.72,142.31
+MB-10433,Shattered Pulse 85,Drama,Amazon Prime,UK,English,Ended,TV-PG,2019-09-15,1,9,45.0,8.8,3923,232.34,2.86,119.5
+MB-10434,Savage Code,Comedy,FX,UK,English,Canceled,TV-14,2026-02-12,3,48,43.0,7.1,4066,231.97,0.93,112.13
+MB-10435,Hollow Echoes 25,Drama,HBO,USA,English,In Production,TV-14,2021-10-16,2,14,54.0,7.3,25169,261.8,3.93,137.47
+MB-10436,Shadow Drift,Sci-Fi,Showtime,France,French,Ended,TV-PG,2019-09-25,1,19,46.0,7.1,9934,259.53,3.32,128.87
+MB-10437,Crimson Vanguard 37,Comedy,Disney+,USA,English,Ended,TV-Y7,2011-12-23,1,12,54.0,8.4,9227,266.51,2.19,145.21
+MB-10438,Dark Circuit 9,Crime,Disney+,USA,English,Ended,TV-PG,2018-04-09,6,96,29.0,8.4,17167,260.98,1.47,144.51
+MB-10439,Wild Frontier 76,Drama,FX,Australia,English,Returning Series,TV-14,2025-01-26,1,16,46.0,8.4,3516,269.84,1.43,149.44
+MB-10440,Savage City 76,Crime,Netflix,Japan,Japanese,Canceled,TV-MA,2016-07-01,2,28,27.0,7.3,54690,300.32,6.43,155.56
+MB-10441,Frozen Horizon 70,Comedy,Amazon Prime,USA,English,Returning Series,TV-14,2023-12-22,2,22,51.0,6.5,8083,263.75,,129.76
+MB-10442,Velvet Code 91,Sci-Fi,HBO,USA,English,Ended,TV-MA,2021-12-24,4,64,20.0,9.1,2445,253.19,4.2,148.96
+MB-10443,Shadow City,Sci-Fi,Disney+,USA,English,Ended,TV-Y7,2014-07-06,3,36,51.0,8.1,5875,252.88,,136.76
+MB-10444,Silent Drift 22,Crime,BBC,South Korea,Korean,Ended,TV-14,2012-05-22,4,60,25.0,6.9,45465,286.4,,143.63
+MB-10445,Velvet Vanguard 47,Thriller,HBO,USA,English,Canceled,TV-14,2010-04-15,1,14,41.0,8.7,4468,247.03,2.16,155.02
+MB-10446,Electric Pulse 18,Sci-Fi,Disney+,France,French,Returning Series,TV-MA,2014-09-02,6,72,59.0,6.8,30619,269.48,2.6,140.21
+MB-10447,Savage Mirage 91,Animation,FX,,French,Returning Series,TV-14,2015-08-19,5,35,49.0,8.6,3376,246.81,6.79,149.97
+MB-10448,Wild Circuit,Action,Showtime,UK,English,Ended,TV-14,2021-02-03,2,20,23.0,8.7,2774,225.2,8.09,142.16
+MB-10449,Neon Signal,Comedy,Netflix,South Korea,Korean,Canceled,TV-MA,2019-09-07,2,38,37.0,6.4,20403,257.33,,150.45
+MB-10450,Shattered Mirage 98,Romance,AMC,USA,English,Ended,TV-G,2018-02-07,1,13,25.0,7.9,2384,228.17,2.6,134.67
+MB-10451,Frozen Horizon 50,Sci-Fi,Netflix,USA,English,Canceled,TV-MA,2022-03-24,2,28,22.0,8.0,25631,275.09,5.41,147.78
+MB-10452,Savage Mirage 40,Drama,BBC,Japan,Japanese,Canceled,TV-14,2023-01-09,1,9,48.0,9.6,13257,291.52,11.22,159.22
+MB-10453,Midnight Kingdom,Thriller,Hulu,USA,English,Returning Series,TV-MA,2022-01-25,1,15,54.0,6.6,2385,238.28,10.46,124.1
+MB-10454,Shattered Odyssey,Drama,FX,USA,English,Canceled,TV-14,2025-03-04,8,96,52.0,8.7,7332,251.87,1.72,113.44
+MB-10455,Silent Frontier 48,Comedy,Amazon Prime,USA,English,Ended,TV-PG,2016-02-01,1,9,54.0,7.3,3758,230.73,7.33,134.35
+MB-10456,Infinite Line,Crime, AMAZON PRIME,USA,English,Returning Series,TV-G,2023-12-04,2,16,46.0,6.1,13208,232.52,3.13,125.87
+MB-10457,Electric City 19,Drama,FX,UK,English,Ended,TV-MA,2017-02-12,1,11,42.0,7.2,113882,283.52,6.24,159.09
+MB-10458,Lost Line 93,Documentary,Hulu,Japan,Japanese,Returning Series,R,2013-02-11,1,13,31.0,7.3,4822,231.34,5.22,124.6
+MB-10459,Silent Syndicate,Romance,Amazon Prime,Canada,English,Ended,TV-PG,2012-06-19,1,9,40.0,6.3,17108,248.11,1.24,138.53
+MB-10460,Lost Echoes,Action,Netflix,South Korea,Korean,Ended,TV-MA,2011-07-20,1,9,28.0,7.6,8385,262.61,4.41,124.44
+MB-10461,Golden Echoes 49,Crime,Apple TV+,India,Hindi,Ended,TV-MA,2026-02-28,2,18,34.0,8.2,8381,265.82,6.07,130.19
+MB-10462,Wild Empire 72,Crime,AMC,USA,English,Ended,,2012-11-12,7,70,47.0,7.5,6430,231.99,2.96,97.18
+MB-10463,Infinite Protocol 10,Fantasy,Apple TV+,India,Hindi,Returning Series,TV-G,2024-02-16,2,32,44.0,6.8,2440,241.42,2.53,127.43
+MB-10464,Golden Signal 83,Sci-Fi,Showtime,UK,English,Returning Series,TV-MA,2023-04-02,8,96,89.0,7.2,12954,271.01,1.0,134.28
+MB-10465,Shattered Harbor 63,Drama,Hulu,USA,English,Ended,TV-14,2017-06-06,3,36,27.0,7.3,5409,228.81,4.85,114.02
+MB-10466,Neon Syndicate 41,Thriller,FX,France,French,In Production,TV-PG,2025-06-15,2,16,44.0,7.5,2283,247.57,3.48,137.92
+MB-10467,Frozen Odyssey,thriller ,Netflix,USA,English,Canceled,TV-G,2025-05-12,1,13,26.0,8.4,33518,293.26,1.58,152.06
+MB-10468,Velvet Syndicate 7,Drama,Hulu,USA,English,Ended,TV-14,2025-08-26,1,19,41.0,7.6,9308,253.35,2.39,119.61
+MB-10469,Hollow Code 74,action ,FX,USA,English,Ended,TV-PG,2018-05-28,4,64,41.0,6.0,5888,233.63,3.35,153.67
+MB-10470,Dark Harbor 34,Drama,Disney+,USA,English,Returning Series,TV-MA,2015-01-17,2,24,58.0,6.8,52896,276.98,2.03,144.6
+MB-10471,Eternal Mirage 34,Romance,BBC,USA,English,Returning Series,TV-G,2010-09-28,2,20,40.0,7.5,620,213.94,3.01,105.78
+MB-10472,Infinite Vanguard 76,Comedy,Hulu,UK,English,Ended,TV-MA,2024-03-18,4,40,43.0,8.4,48144,297.69,0.88,151.12
+MB-10473,Frozen Harbor,Drama,Showtime,India,Hindi,Returning Series,TV-MA,2024-10-06,1,6,40.0,8.5,2363,236.76,7.73,129.96
+MB-10474,Hidden Vanguard 43,Drama,BBC,USA,English,Ended,R,2019-01-26,3,18,26.0,9.0,10896,244.94,3.04,135.12
+MB-10475,Eternal City,Comedy,Netflix,UK,English,Ended,TV-MA,2011-03-15,1,16,37.0,7.4,3557,243.89,1.39,147.58
+MB-10476,Neon Horizon 84,Comedy,AMC,USA,English,Returning Series,TV-MA,2023-12-01,5,85,41.0,8.0,2226,229.15,0.54,126.16
+MB-10477,Hidden City,Drama,AMC,Canada,English,Returning Series,TV-14,2015-01-17,1,19,47.0,5.9,50993,277.58,6.17,164.87
+MB-10478,Neon Chronicles 84,Comedy,Netflix,USA,English,Canceled,,2019-04-11,1,14,54.0,7.7,108956,308.4,4.44,156.69
+MB-10479,Dark Vanguard,Drama,Hulu,USA,English,Ended,TV-MA,2021-02-25,3,57,43.0,6.3,5945,226.81,3.48,126.08
+MB-10480,Crimson Protocol,Sci-Fi,Amazon Prime,UK,English,Ended,TV-14,2012-06-20,1,11,42.0,7.2,12961,272.2,5.5,156.35
+MB-10481,Hidden Circuit 90,Sci-Fi,Hulu,Japan,Japanese,Ended,TV-PG,2011-01-23,6,54,22.0,9.6,8776,281.71,5.49,169.91
+MB-10482,Shadow Syndicate 39,Comedy,BBC,Canada,English,Ended,TV-PG,2011-05-05,3,27,54.0,7.6,91373,299.26,3.44,173.21
+MB-10483,Electric Protocol,Comedy,Disney+,South Korea,Korean,Ended,TV-MA,2026-03-22,1,9,36.0,6.5,421,184.74,2.51,99.37
+MB-10484,Midnight City 20,Drama,Netflix,Spain,Spanish,Returning Series,TV-14,2026-03-10,1,16,56.0,7.7,13739,289.16,2.24,153.16
+MB-10485,Golden Protocol,Drama,Netflix,USA,English,Returning Series,TV-PG,2017-03-21,6,36,64.0,6.8,2928,214.58,4.03,87.21
+MB-10486,Shadow Line 69,Comedy,FX,USA,English,Returning Series,TV-MA,2017-03-15,2,38,43.0,6.4,299,174.63,7.99,95.43
+MB-10487,Savage Frontier 31,Documentary,Disney+,USA,English,Ended,,2016-11-17,5,80,32.0,9.3,4892,245.96,2.8,151.68
+MB-10488,Crimson Empire 56,Fantasy,Hulu,USA,English,Ended,TV-MA,2015-12-06,1,11,46.0,8.3,107718,319.07,8.44,179.24
+MB-10489,Silent Frontier 28,Romance,Amazon Prime,USA,English,Returning Series,TV-14,2019-03-14,6,90,51.0,7.6,3234,227.94,3.9,124.34
+MB-10490,Electric Pulse 53,Thriller,Showtime,UK,English,Ended,TV-MA,2016-01-10,2,14,42.0,6.9,24516,257.68,3.92,157.05
+MB-10491,Shadow Pulse 97,Thriller,Showtime,USA,English,Canceled,TV-PG,2020-06-03,3,36,38.0,7.0,43397,268.45,16.18,137.19
+MB-10492,Shattered Syndicate 87,Comedy,HBO,South Korea,Korean,Ended,R,2020-08-27,1,7,54.0,8.8,7960,268.22,9.55,138.51
+MB-10493,Infinite Circuit,Documentary,AMC,UK,English,Returning Series,TV-MA,2025-12-25,1,7,53.0,7.6,9592,237.48,9.73,124.05
+MB-10494,Velvet Drift,Documentary,Showtime,Japan,Japanese,Canceled,,2013-06-25,7,42,41.0,4.4,733,137.92,1.72,61.79
+MB-10495,Eternal Vanguard,Animation,Disney+,Japan,Japanese,Returning Series,TV-MA,2011-01-23,11,187,23.0,9.6,2973,266.02,13.94,155.98
+MB-10496,Hollow Legacy 95,Romance,Netflix,USA,English,Returning Series,TV-MA,2018-11-28,1,16,52.0,7.5,28848,243.15,2.84,135.38
+MB-10497,Shadow Odyssey 46,Sci-Fi,Hulu,USA,English,Returning Series,TV-PG,2012-01-06,6,108,35.0,7.6,8822,267.54,2.56,150.51
+MB-10498,Last Kingdom 13,Documentary,Apple TV+,South Korea,Korean,Ended,TV-14,2013-11-30,1,19,49.0,8.3,13552,294.24,0.66,152.34
+MB-10499,Dark Pulse 80,Documentary,Netflix,South Korea,Korean,Returning Series,TV-Y7,2023-05-10,1,19,48.0,7.7,9764,255.29,3.78,137.28
+MB-10500,Savage Syndicate 55,Comedy,Hulu,USA,English,Canceled,TV-14,2017-01-25,1,19,20.0,8.0,174347,332.73,1.41,147.59
+MB-10501,Wild Drift 42,Romance,AMC,USA,English,In Production,TV-MA,2019-04-17,1,6,47.0,6.9,4435,233.59,4.0,130.33
+MB-10502,Wild Horizon 97,Drama,Netflix,Japan,Japanese,Ended,TV-14,2023-02-16,1,16,53.0,6.1,76694,299.65,1.33,154.33
+MB-10503,Electric Legacy 81,Fantasy,Amazon Prime,South Korea,Korean,Ended,TV-MA,2012-03-04,1,16,55.0,7.6,9768,249.72,10.57,121.97
+MB-10504,Hollow Circuit,Documentary,Netflix,USA,English,Returning Series,TV-G,2018-02-04,1,8,48.0,8.7,86845,273.62,4.42,147.97
+MB-10505,Hollow Syndicate,Drama,Showtime,UK,English,Returning Series,TV-14,2010-08-01,3,21,18.0,6.7,1458,210.34,14.82,111.66
+MB-10506,Midnight Protocol,Action,Netflix,,German,Ended,TV-MA,2018-06-11,4,76,64.0,6.6,10494,271.48,1.47,163.14
+MB-10507,Crimson Legacy 5,Drama,FX,USA,English,Ended,TV-14,2013-10-17,3,54,52.0,8.5,4670,262.11,8.89,130.72
+MB-10508,Dark Odyssey 95,documentary ,BBC,India,Hindi,Ended,TV-14,2025-05-30,1,10,29.0,6.9,9850,240.59,0.85,132.94
+MB-10509,Infinite Harbor 97,Documentary,BBC,USA,English,Returning Series,TV-PG,2014-05-31,3,21,35.0,6.9,44861,280.54,3.48,133.85
+MB-10510,Last Chronicles 33,Action,Hulu,UK,English,Ended,TV-MA,2013-05-21,1,10,49.0,6.9,13771,268.91,1.93,135.02
+MB-10511,Wild Signal 41,Animation,Hulu,UK,English,Ended,TV-MA,2010-03-29,3,18,56.0,7.2,44736,277.87,2.2,149.96
+MB-10512,Broken Odyssey 65,Drama,HBO,USA,English,Ended,TV-MA,2012-04-03,2,30,39.0,5.8,3171,254.11,2.09,129.21
+MB-10513,Broken Signal,Comedy,Netflix,Germany,German,Canceled,TV-14,2013-08-27,1,11,58.0,6.8,2561,215.11,1.58,117.13
+MB-10514,Neon Vanguard 79,Sci-Fi,HBO,UK,English,Ended,TV-14,2013-11-09,1,6,21.0,7.5,8288,267.45,1.24,146.85
+MB-10515,Golden Line,Drama,AMC,France,French,Ended,TV-MA,2022-06-27,4,76,31.0,7.5,7676,262.46,2.2,134.68
+MB-10516,Savage Mirage 25,Sci-Fi,BBC,USA,English,Returning Series,TV-14,2025-01-04,6,102,18.0,8.4,6247,247.62,3.26,147.24
+MB-10517,Silent Kingdom 38,Comedy,Netflix,India,Hindi,Ended,TV-14,2024-06-20,3,54,33.0,9.0,2117,239.48,6.78,131.1
+MB-10518,Wild Protocol 37,Sci-Fi,Amazon Prime,Germany,German,In Production,TV-MA,2026-03-05,7,133,67.0,8.7,43396,311.88,3.69,165.28
+MB-10519,Crimson Line 67,Sci-Fi,BBC,UK,English,Canceled,TV-Y7,2025-03-11,6,36,75.0,8.2,4876,253.43,6.8,142.98
+MB-10520,Velvet Pulse 65,Animation,FX,USA,English,Ended,TV-14,2017-09-14,1,16,49.0,7.2,59666,289.41,1.07,154.56
+MB-10521,Velvet Protocol 85,Comedy,Disney+,Japan,Japanese,Ended,TV-14,2016-08-05,3,51,37.0,6.7,8249,218.18,2.22,126.01
+MB-10522,Hollow Pulse,Romance,Showtime,UK,English,Ended,TV-14,2020-12-24,1,16,43.0,7.3,20086,275.78,4.94,149.8
+MB-10523,Hidden Mirage,Sci-Fi,Showtime,France,French,Ended,TV-MA,2015-05-28,2,18,53.0,,17691,275.17,3.82,153.15
+MB-10524,Hidden Protocol,Comedy,FX,UK,English,Ended,TV-G,2020-03-18,1,11,24.0,8.1,2556,237.48,1.64,127.26
+MB-10525,Eternal Signal 11,Thriller,Apple TV+,USA,English,Ended,TV-14,2026-11-29,8,152,38.0,7.9,13549,271.47,5.78,133.04
+MB-10526,Shadow Signal,Sci-Fi,Hulu,USA,English,Ended,TV-14,2013-05-08,3,18,66.0,7.2,120531,290.86,2.07,135.36
+MB-10527,Last Frontier,Comedy,FX,Japan,Japanese,Returning Series,TV-Y7,2023-01-05,1,14,31.0,8.0,11525,255.46,1.74,118.91
+MB-10528,Silent Circuit,Thriller,BBC,Australia,English,Ended,,2025-10-27,1,17,36.0,8.5,28618,283.08,4.22,174.04
+MB-10529,Dark Legacy 67,Drama,Apple TV+,USA,English,Ended,TV-PG,2019-02-02,2,34,46.0,8.1,21388,269.71,3.02,119.12
+MB-10530,Dark Protocol 75,Sci-Fi,Hulu,Spain,Spanish,Returning Series,TV-MA,2016-01-09,3,42,50.0,7.3,12455,290.05,2.08,166.75
+MB-10531,Savage Drift 88,Action,BBC,Germany,German,Ended,TV-MA,2014-04-23,6,96,37.0,6.5,10520,258.38,2.03,125.92
+MB-10532,Shadow Drift 26,Sci-Fi,HBO,USA,English,Ended,TV-14,2012-11-03,1,18,47.0,6.5,17435,239.27,1.42,141.41
+MB-10533,Lost Frontier,Animation,Showtime,USA,English,Ended,TV-14,2015-06-08,2,32,55.0,6.7,23590,292.18,2.28,125.15
+MB-10534,Last Vanguard 35,Comedy,Netflix,Japan,Japanese,Ended,TV-14,2022-08-17,2,14,73.0,7.5,1220,211.44,6.49,114.83
+MB-10535,Velvet Harbor,Fantasy,AMC,South Korea,Korean,Ended,TV-PG,2018-09-19,1,9,44.0,7.8,11455,262.27,3.57,158.87
+MB-10536,Eternal Legacy 70,Documentary,AMC,USA,English,Canceled,TV-MA,2013-09-29,2,20,45.0,6.0,6262,242.82,5.88,135.83
+MB-10537,Neon Frontier 40,Fantasy,BBC,Canada,English,Canceled,TV-MA,2019-03-03,1,10,67.0,6.8,4684,204.19,4.31,108.24
+MB-10538,Crimson Legacy 55,Animation,Netflix,UK,English,Ended,TV-14,2023-09-07,1,11,38.0,7.5,49729,281.1,1.96,125.68
+MB-10539,Last Harbor 20,Drama,Apple TV+,Germany,German,Ended,TV-MA,2010-03-26,2,18,27.0,6.4,2903,211.73,0.95,98.61
+MB-10540,Frozen Kingdom,Thriller,Hulu,India,Hindi,Returning Series,TV-14,2010-05-08,5,75,50.0,7.7,1150,222.35,1.57,139.83
+MB-10541,Frozen City 45,Drama,Amazon Prime,Canada,English,Returning Series,TV-PG,2026-03-24,1,7,61.0,7.0,24686,271.6,1.88,139.04
+MB-10542,Hollow Frontier,documentary ,AMC,UK,English,Ended,TV-14,2022-08-27,1,17,51.0,6.6,1109,204.26,1.78,110.86
+MB-10543,Shattered Vanguard 98,Action,Hulu,USA,English,Ended,TV-PG,2019-09-26,3,45,45.0,7.4,545,200.39,5.97,115.78
+MB-10544,Shadow Legacy 77,Comedy,Showtime,UK,English,Ended,TV-14,2025-04-28,6,114,26.0,7.7,28899,293.27,5.93,139.44
+MB-10545,Savage Vanguard 15,Romance,BBC,USA,English,Returning Series,TV-PG,2019-12-19,2,12,45.0,6.5,10119,248.52,14.13,136.22
+MB-10546,Crimson Empire 20,Drama,Disney+,South Korea,Korean,Ended,TV-MA,2018-10-22,1,10,63.0,7.1,15706,259.73,1.76,133.14
+MB-10547,Wild Harbor 69,Action,AMC,USA,English,Ended,TV-PG,2013-07-30,3,54,29.0,7.7,4362,245.47,9.19,137.09
+MB-10548,Hollow Empire 7,crime ,Apple TV+,UK,English,Ended,TV-PG,2023-09-17,2,24,43.0,6.6,1167,233.87,9.15,118.1
+MB-10549,Hidden Chronicles 90,Drama,AMC,USA,English,Ended,TV-MA,2022-12-09,3,39,41.0,5.7,1541,203.13,2.55,89.63
+MB-10550,Lost Chronicles,Action,FX,USA,English,Returning Series,TV-14,2014-12-31,1,6,36.0,5.8,5535,217.03,,109.94
+MB-10551,Midnight Horizon 11,Documentary,FX,USA,English,Returning Series,TV-G,2022-06-21,1,16,49.0,6.9,1365,184.12,7.16,111.24
+MB-10552,Hidden Kingdom,Drama,Amazon Prime,South Korea,Korean,Returning Series,TV-MA,2022-04-19,1,9,52.0,6.0,12455,220.23,2.88,121.83
+MB-10553,Broken Code 21,Thriller,FX,Spain,Spanish,Ended,TV-PG,2011-08-11,3,57,52.0,7.0,4241,227.34,2.73,123.67
+MB-10554,Neon Protocol 31,Comedy,BBC,USA,English,Ended,R,2012-09-17,1,11,32.0,8.9,10499,271.84,1.94,159.81
+MB-10555,Infinite Circuit 63,Crime,Showtime,India,Hindi,Canceled,TV-G,2020-01-24,1,8,23.0,6.0,10069,229.58,,118.87
+MB-10556,Last City,Drama,AMC,India,Hindi,Returning Series,TV-14,2020-07-18,2,28,50.0,7.0,13926,261.02,3.16,139.13
+MB-10557,Savage Frontier 88,Romance,Hulu,USA,English,Ended,TV-14,2021-02-17,3,36,39.0,9.3,16306,277.66,1.83,147.09
+MB-10558,Wild Circuit 74,Romance,Showtime,,Korean,Ended,R,2016-04-24,1,12,72.0,7.7,5007,232.02,1.42,138.99
+MB-10559,Dark Vanguard 97,Drama,Showtime,USA,English,Canceled,TV-14,2024-02-18,3,57,72.0,7.0,10483,259.83,4.04,141.42
+MB-10560,Golden City,Comedy,FX,USA,English,Returning Series,TV-MA,2017-07-15,3,33,74.0,7.2,11276,274.89,1.09,138.62
+MB-10561,Last Code,Action,BBC,UK,English,Canceled,TV-MA,2013-06-27,1,11,33.0,7.7,270,176.63,5.28,84.72
+MB-10562,Lost Empire 33,Crime,HBO,USA,English,Returning Series,TV-PG,2011-12-13,7,98,54.0,8.9,20033,288.75,4.21,169.9
+MB-10563,Last Line 31,Sci-Fi,Disney+,India,Hindi,Ended,TV-14,2024-11-04,5,40,58.0,6.8,9996,218.81,2.27,109.94
+MB-10564,Dark Circuit 74,Drama,Apple TV+,Germany,German,Ended,TV-MA,2021-12-17,1,17,57.0,6.6,17848,233.3,2.87,125.65
+MB-10565,Lost Empire 62,Drama,FX,Canada,English,Ended,TV-MA,2017-10-21,1,9,,6.0,1337,192.75,1.31,132.97
+MB-10566,Frozen Protocol,Fantasy,BBC,South Korea,Korean,Returning Series,TV-PG,2013-07-16,1,9,64.0,7.4,5208,259.87,,148.76
+MB-10567,Golden Harbor,Thriller,Apple TV+,UK,English,Returning Series,TV-14,2011-08-20,1,6,46.0,6.0,1758,194.82,3.43,125.0
+MB-10568,Lost Legacy 33,Animation,HBO,Australia,English,Ended,TV-G,2012-08-01,2,20,48.0,6.9,22981,251.32,3.61,127.34
+MB-10569,Electric Echoes 35,Thriller,FX,USA,English,Canceled,TV-PG,2011-10-15,5,70,24.0,6.4,1133,203.94,4.27,123.82
+MB-10570,Last Protocol,Romance,Apple TV+,USA,English,Ended,R,2018-12-15,4,60,55.0,8.3,2208,238.76,1.92,132.66
+MB-10571,Golden Kingdom 56,Drama,Netflix,South Korea,Korean,Ended,TV-G,2013-05-06,1,18,42.0,6.8,17121,245.29,1.04,135.17
+MB-10572,Golden Odyssey 58,Drama,Amazon Prime,,English,Ended,TV-MA,2012-02-29,2,32,53.0,7.7,3357,268.34,5.87,168.1
+MB-10573,Velvet Syndicate 44,Romance, HULU,USA,English,Canceled,TV-14,2014-10-13,1,10,49.0,5.8,2209,204.23,4.87,105.96
+MB-10574,Last Chronicles 94,Romance,HBO,USA,English,Canceled,TV-MA,2021-10-30,2,34,49.0,7.4,28837,275.35,2.07,146.34
+MB-10575,Wild Empire 67,Comedy,Apple TV+,South Korea,Korean,Returning Series,R,2018-05-25,1,8,45.0,6.2,30540,254.26,4.0,122.18
+MB-10576,Golden Mirage,Sci-Fi,BBC,USA,English,In Production,TV-MA,2012-08-07,6,48,57.0,6.9,22268,269.6,7.25,152.68
+MB-10577,Frozen Line 27,Thriller,Netflix,USA,English,Canceled,TV-14,2022-08-31,4,44,43.0,9.4,26587,314.71,6.67,163.09
+MB-10578,Velvet Chronicles 19,Sci-Fi,HBO,USA,English,Canceled,TV-G,2018-04-13,1,13,26.0,8.2,5859,279.52,2.02,162.66
+MB-10579,Electric Empire 32,Drama,Showtime,USA,English,Canceled,TV-MA,2013-02-27,3,24,54.0,7.2,6085,231.81,1.06,106.12
+MB-10580,Crimson Frontier,Romance,BBC,India,Hindi,Ended,TV-G,2021-09-09,2,36,35.0,9.6,3270,277.38,1.19,160.2
+MB-10581,Frozen City 94,Comedy,Amazon Prime,USA,English,Returning Series,TV-MA,2026-10-15,4,36,27.0,6.4,10248,251.27,2.42,124.55
+MB-10582,Velvet Vanguard 92,Crime,HBO,Japan,Japanese,Returning Series,TV-14,2019-02-20,2,22,32.0,8.4,3870,264.12,8.36,152.82
+MB-10583,Savage Horizon 5,Drama,Apple TV+,Spain,Spanish,Returning Series,TV-14,2012-09-24,1,14,,5.8,4419,219.31,1.8,115.93
+MB-10584,Eternal Circuit 73,Drama,FX,USA,English,Ended,TV-MA,2015-03-28,2,24,45.0,7.1,18767,259.51,1.98,131.66
+MB-10585,Crimson Legacy 5,Action,FX,Canada,English,Returning Series,TV-14,2020-02-20,1,11,18.0,6.0,42547,277.89,1.95,138.41
+MB-10586,Broken Signal 57,Comedy,HBO,Japan,Japanese,In Production,TV-Y7,2026-11-26,2,38,41.0,7.5,14151,276.36,2.07,136.66
+MB-10587,Broken Circuit 46,Action,FX,UK,English,Ended,TV-MA,2025-09-17,1,12,62.0,7.4,99912,319.5,2.98,176.03
+MB-10588,Golden Vanguard 78,Drama,Hulu,USA,English,In Production,TV-14,2025-10-13,3,21,40.0,7.0,3018,231.21,1.23,112.46
+MB-10589,Midnight Protocol 6,Romance,Amazon Prime,USA,English,Ended,TV-G,2024-01-30,4,64,44.0,8.3,618,213.7,6.42,117.86
+MB-10590,Last Horizon,Crime,Netflix,Australia,English,Ended,TV-PG,2019-09-21,1,15,61.0,6.8,22037,224.71,2.71,125.66
+MB-10591,Shadow Code,Animation,Showtime,Spain,Spanish,Ended,TV-MA,2020-12-16,2,18,57.0,7.6,2750,209.59,17.04,136.48
+MB-10592,Velvet Kingdom,Drama,BBC,France,French,Returning Series,TV-Y7,2022-05-31,3,51,60.0,8.1,5524,246.39,1.32,135.06
+MB-10593,Last Drift 45,Comedy,FX,Germany,German,Returning Series,TV-MA,2022-02-06,1,11,18.0,5.9,680,171.71,9.14,92.06
+MB-10594,Lost Circuit 31,Sci-Fi,Disney+,USA,English,Ended,TV-14,2020-10-20,2,16,70.0,6.6,2301,230.76,7.96,126.93
+MB-10595,Infinite Code,Thriller,Amazon Prime,Canada,English,Returning Series,TV-14,2012-04-08,3,24,55.0,7.4,989,193.31,2.25,84.31
+MB-10596,Lost Frontier 16,Comedy,Amazon Prime,UK,English,Ended,TV-PG,2024-11-17,1,16,80.0,7.9,4412,238.34,2.28,116.57
+MB-10597,Silent Legacy 12,Drama,Amazon Prime,Spain,Spanish,Ended,TV-MA,2010-03-01,4,36,35.0,8.7,4664,249.53,1.58,133.88
+MB-10598,Savage Harbor 17,Sci-Fi,Apple TV+,USA,English,Canceled,TV-MA,2017-03-16,2,24,21.0,7.1,9191,267.54,1.59,133.14
+MB-10599,Silent Horizon 51,Comedy,HBO,USA,English,Returning Series,TV-PG,2017-05-05,2,32,,7.0,45964,268.12,3.0,122.44
+MB-10600,Golden Chronicles,Sci-Fi,Hulu,Spain,Spanish,Returning Series,TV-MA,2026-11-05,1,17,42.0,6.5,20903,263.84,3.05,148.52
+MB-10601,Silent City 41,Drama,BBC,Canada,English,Returning Series,TV-14,2011-07-07,1,12,55.0,7.6,836,215.27,0.98,122.79
+MB-10602,Savage Empire 77,Comedy,Showtime,South Korea,Korean,In Production,TV-PG,2018-01-17,1,18,61.0,7.0,18982,274.87,14.96,146.37
+MB-10603,Infinite Mirage 53,Action,BBC,USA,English,Ended,TV-14,2016-01-19,5,50,45.0,7.0,9475,261.57,2.51,130.38
+MB-10604,Golden Signal 33,Sci-Fi,Disney+,USA,English,Ended,TV-MA,2011-08-27,5,90,43.0,7.2,7066,245.44,3.15,133.0
+MB-10605,Neon Signal 90,Sci-Fi,BBC,France,French,Ended,TV-MA,2013-10-14,4,36,53.0,7.8,7850,229.59,1.94,132.89
+MB-10606,Infinite Harbor 68,Thriller,HBO,UK,English,Returning Series,R,2017-02-20,1,6,42.0,6.8,10790,245.28,2.49,127.6
+MB-10607,Midnight Signal 74,Documentary,Hulu,UK,English,Returning Series,TV-14,2025-07-01,2,32,41.0,6.6,3076,223.47,2.34,125.7
+MB-10608,Midnight Signal 92,Sci-Fi,FX,UK,English,Returning Series,TV-MA,2016-07-26,4,64,61.0,7.7,6277,254.1,3.0,127.89
+MB-10609,Infinite Protocol 49,Action,HBO,USA,English,Ended,TV-MA,2024-11-19,3,54,64.0,,42511,233.57,2.97,119.48
+MB-10610,Infinite Harbor 71,Fantasy,BBC,UK,English,Ended,,2022-05-30,1,18,61.0,6.7,3025,241.78,5.28,142.61
+MB-10611,Electric Echoes 60,Thriller,BBC,UK,English,Returning Series,R,2023-11-07,5,35,44.0,6.2,1916,210.66,3.52,128.18
+MB-10612,Silent City 15,Romance,Amazon Prime,Canada,English,In Production,TV-MA,2024-06-09,1,14,18.0,8.4,7432,247.44,4.92,152.48
+MB-10613,Silent Line 10,Documentary,HBO,Germany,German,Ended,TV-MA,2022-01-28,1,15,44.0,,1664,209.44,2.98,118.37
+MB-10614,Silent Line 20,Drama,FX,France,French,Ended,TV-14,2022-05-28,5,70,35.0,6.8,726,229.13,3.53,123.89
+MB-10615,Shattered Protocol 16,Sci-Fi,Amazon Prime,South Korea,Korean,Ended,TV-MA,2012-08-09,2,12,44.0,7.3,5003,250.89,,129.42
+MB-10616,Crimson Pulse 62,Crime,BBC,UK,English,Ended,TV-MA,2022-02-16,1,6,37.0,6.7,61579,294.63,6.06,130.99
+MB-10617,Infinite Signal 10,Fantasy,Amazon Prime,Japan,Japanese,Ended,R,2010-10-26,2,30,46.0,6.9,7677,228.21,3.77,107.26
+MB-10618,Neon Signal 59,thriller ,AMC,Canada,English,Ended,TV-PG,2022-06-21,8,136,31.0,7.4,10405,244.97,2.69,130.42
+MB-10619,Frozen Mirage,Drama,Netflix,South Korea,Korean,Returning Series,TV-MA,2021-01-22,1,8,28.0,6.9,411,180.96,2.63,100.83
+MB-10620,Infinite Protocol 29,Action,Disney+,Japan,Japanese,Ended,TV-14,2022-10-20,3,18,63.0,6.9,14964,258.61,2.78,154.02
+MB-10621,Last Vanguard 62,Drama,BBC,Spain,Spanish,Ended,TV-MA,2020-11-11,1,11,32.0,6.3,9235,237.35,3.07,141.49
+MB-10622,Infinite Echoes,documentary ,Apple TV+,Japan,Japanese,Ended,TV-MA,2016-03-27,1,10,46.0,6.2,3194,212.31,2.89,105.9
+MB-10623,Last Odyssey,Thriller,AMC,Spain,Spanish,Canceled,TV-14,2016-03-31,2,38,59.0,7.4,10426,249.88,2.03,144.47
+MB-10624,Wild Harbor 30,Crime,HBO,USA,English,Ended,TV-14,2020-01-31,2,36,59.0,7.6,10282,245.58,5.13,127.59
+MB-10625,Golden Signal 91,Animation,Apple TV+,UK,English,Ended,TV-PG,2017-12-29,1,13,57.0,5.9,1839,203.42,5.36,117.43
+MB-10626,Neon Chronicles 95,Action,FX,South Korea,Korean,Ended,TV-G,2015-10-05,2,38,50.0,,12895,283.06,10.47,161.05
+MB-10627,Shadow Line 97,Action,Disney+,USA,English,Returning Series,TV-MA,2018-04-10,2,18,56.0,8.0,43304,265.47,,158.37
+MB-10628,Broken Code 73,Documentary,HBO,India,Hindi,Canceled,TV-Y7,2019-01-28,2,38,65.0,8.2,5889,259.86,4.79,135.63
+MB-10629,Shattered Horizon 32,Animation,Hulu,South Korea,Korean,Ended,TV-14,2014-01-22,3,36,52.0,7.6,2405,252.04,0.79,148.39
+MB-10630,Dark Odyssey 12,Animation,FX,USA,English,Ended,TV-MA,2020-10-17,4,48,20.0,7.9,6319,249.58,5.37,113.54
+MB-10631,Shadow Legacy 22,Drama,AMC,Canada,English,Ended,TV-G,2015-04-25,2,12,39.0,9.4,26808,288.4,1.08,173.53
+MB-10632,Dark Frontier 63,Thriller,FX,Japan,Japanese,Returning Series,TV-MA,2014-07-12,2,16,56.0,7.0,1456,228.98,1.51,123.74
+MB-10633,Midnight Mirage 9,Comedy,FX,Spain,Spanish,Canceled,TV-14,2017-01-28,2,16,37.0,6.3,18215,237.42,3.79,125.69
+MB-10634,Last Protocol 73,Animation,FX,USA,English,Ended,TV-PG,2011-09-30,2,24,69.0,5.8,3136,214.18,1.94,89.33
+MB-10635,Midnight Code,Action,BBC,India,Hindi,Ended,TV-MA,2020-03-14,1,8,45.0,9.0,11372,260.5,1.77,139.56
+MB-10636,Silent Pulse 18,Sci-Fi,Netflix,USA,English,Returning Series,TV-G,2022-05-28,1,7,47.0,9.0,3677,227.73,2.14,145.74
+MB-10637,Frozen Pulse,Drama,BBC,South Korea,Korean,Returning Series,TV-MA,2026-03-02,1,14,62.0,6.4,3664,222.24,5.01,114.09
+MB-10638,Shattered Pulse 31,Comedy,Amazon Prime,USA,English,Ended,TV-PG,2014-10-18,1,18,43.0,6.6,68346,260.63,1.56,145.65
+MB-10639,Hollow Mirage,Crime,FX,South Korea,Korean,Ended,TV-MA,2019-02-09,8,48,48.0,7.0,1127,210.33,2.89,116.06
+MB-10640,Midnight Horizon 88,Comedy,Apple TV+,Japan,Japanese,Ended,TV-MA,2018-07-08,2,26,59.0,8.5,15987,292.96,2.3,170.08
+MB-10641,Crimson Empire 24,Drama,Showtime,South Korea,Korean,Returning Series,TV-14,2022-05-14,2,38,25.0,6.1,91478,306.64,5.33,158.59
+MB-10642,Crimson Odyssey 15,Animation,BBC,UK,English,Returning Series,TV-G,2020-07-26,2,22,42.0,5.4,21157,245.48,5.44,115.48
+MB-10643,Frozen Drift 7,Documentary,BBC,Canada,English,Returning Series,TV-MA,2023-08-25,3,24,58.0,9.4,1257,256.56,0.83,144.33
+MB-10644,Electric Odyssey 51,Drama,Showtime,Japan,Japanese,Canceled,TV-G,2024-05-21,2,14,47.0,7.6,1347,226.9,6.24,144.12
+MB-10645,Crimson Circuit 27,Comedy,Apple TV+,USA,English,Ended,TV-MA,2011-12-03,2,38,67.0,7.7,2829,229.72,1.96,132.45
+MB-10646,Silent Line 3,Fantasy,Disney+,France,French,Ended,,2016-01-03,3,33,24.0,7.1,10108,222.31,3.54,119.94
+MB-10647,Neon Circuit,Crime,Disney+,Japan,Japanese,Ended,,2021-01-17,1,7,22.0,7.7,11118,284.49,1.56,178.19
+MB-10648,Neon Empire 39,Action,Hulu,Australia,English,Canceled,TV-MA,2019-03-13,2,36,57.0,5.9,1366,185.03,3.9,114.87
+MB-10649,Crimson Empire 89,Comedy,FX,Australia,English,Returning Series,TV-Y7,2018-02-25,2,34,58.0,6.5,2388,238.76,17.92,136.74
+MB-10650,Broken Harbor 42,Comedy,HBO,Germany,German,Ended,TV-14,2012-12-05,3,45,43.0,7.4,2602,238.41,3.28,133.29
+MB-10651,Dark Echoes 62,Drama,Apple TV+,Spain,Spanish,Ended,TV-14,2019-09-06,8,56,52.0,5.1,6291,204.01,2.18,115.87
+MB-10652,Electric Legacy 71,Crime,Disney+,South Korea,Korean,Returning Series,TV-14,2022-07-11,4,28,56.0,7.0,130428,300.69,2.55,165.46
+MB-10653,Broken Frontier 59,Drama,AMC,USA,English,Returning Series,TV-14,2010-08-26,2,18,35.0,7.0,2194,254.48,1.07,109.32
+MB-10654,Crimson Legacy 35,Drama,Netflix,UK,English,Returning Series,TV-14,2020-01-03,1,8,36.0,7.0,2064,244.43,8.28,135.73
+MB-10655,Frozen Circuit 83,Crime,FX,Spain,Spanish,Ended,TV-G,2025-04-29,2,26,49.0,6.8,1658,207.36,3.74,111.78
+MB-10656,Electric Protocol 7,Romance,FX,UK,English,Canceled,TV-14,2019-09-14,4,44,59.0,6.4,19727,244.14,1.44,123.07
+MB-10657,Neon Echoes 24,Documentary,Amazon Prime,India,Hindi,Returning Series,TV-14,2026-02-11,6,96,30.0,5.6,7647,229.66,1.47,117.8
+MB-10658,Shattered Harbor 83,Thriller,HBO,USA,English,Returning Series,TV-14,2015-12-18,4,28,43.0,7.4,2311,225.74,,105.11
+MB-10659,Golden Syndicate 61,Thriller,AMC,USA,English,Returning Series,TV-14,2010-01-22,1,16,43.0,7.0,4876,254.86,5.77,114.03
+MB-10660,Electric Empire 52,Sci-Fi,Amazon Prime,UK,English,Canceled,TV-14,2021-07-15,3,57,52.0,6.0,2675,225.15,1.34,134.28
+MB-10661,Hidden Odyssey,Comedy,Showtime,UK,English,Canceled,TV-14,2013-08-07,5,35,46.0,7.4,12262,232.87,6.55,132.54
+MB-10662,Frozen Vanguard 72,Thriller,FX,USA,English,Returning Series,TV-14,2010-03-01,3,45,38.0,7.0,347364,320.53,2.82,136.28
+MB-10663,Velvet Empire 27,Sci-Fi,Showtime,USA,English,Ended,TV-PG,2013-01-18,3,39,63.0,6.9,17522,256.0,1.57,128.98
+MB-10664,Velvet Pulse 97,Action,BBC,Canada,English,Ended,R,2025-10-18,2,14,38.0,5.3,7114,223.82,2.17,127.19
+MB-10665,Crimson Frontier 91,Romance,Showtime,UK,English,Canceled,R,2023-03-20,2,20,42.0,7.9,3194,243.78,,130.04
+MB-10666,Dark Line 3,Fantasy,Netflix,USA,English,Returning Series,TV-PG,2014-08-26,1,17,24.0,6.1,1236,219.35,1.14,131.95
+MB-10667,Silent Odyssey 36,Drama,Amazon Prime,USA,English,Ended,TV-14,2020-02-12,1,18,36.0,7.4,22633,283.96,1.8,162.58
+MB-10668,Dark Frontier 41,Sci-Fi,Netflix,UK,English,Ended,TV-PG,2015-09-28,4,44,53.0,6.5,20975,245.87,5.85,113.86
+MB-10669,Eternal Kingdom,Drama,AMC,USA,English,Canceled,TV-MA,2012-12-31,6,42,50.0,6.9,4219,232.18,3.5,123.46
+MB-10670,Velvet Harbor 65,Sci-Fi,BBC,Japan,Japanese,Canceled,,2026-09-19,4,36,54.0,8.4,44297,286.65,1.73,148.82
+MB-10671,Hidden Echoes 68,Comedy,Amazon Prime,Canada,English,In Production,TV-MA,2023-10-07,1,17,54.0,7.8,8346,230.91,5.9,110.64
+MB-10672,Infinite Horizon 36,Drama,Disney+,USA,English,Ended,TV-MA,2016-02-24,1,13,75.0,8.4,23973,280.68,6.1,134.05
+MB-10673,Wild Legacy,Documentary,AMC,South Korea,Korean,Returning Series,R,2015-12-24,1,12,36.0,7.6,12267,288.34,3.79,142.88
+MB-10674,Electric Drift 21,Thriller, HBO,USA,English,Canceled,TV-G,2023-10-17,4,24,23.0,7.7,6323,224.26,1.96,116.33
+MB-10675,Eternal Harbor 97,Romance,BBC,USA,English,Ended,TV-14,2017-10-17,3,48,31.0,5.6,2128,204.78,2.18,112.35
+MB-10676,Eternal Signal 22,Drama,AMC,India,Hindi,Ended,TV-MA,2016-05-17,7,84,36.0,7.0,6609,241.49,3.67,142.2
+MB-10677,Midnight Chronicles 87,Drama,Amazon Prime,UK,English,In Production,TV-14,2016-07-20,1,13,32.0,7.1,26341,272.74,1.2,150.2
+MB-10678,Hollow Syndicate 87,Sci-Fi,Amazon Prime,India,Hindi,Ended,TV-14,2017-07-22,2,34,47.0,8.5,3978,236.76,7.61,141.05
+MB-10679,Shadow Code 42,Drama,Disney+,USA,English,Returning Series,TV-PG,2018-10-26,4,52,64.0,6.8,14997,233.31,9.88,122.19
+MB-10680,Dark Kingdom 73,Comedy,BBC,USA,English,Returning Series,R,2010-09-05,1,18,68.0,7.6,1780,205.25,2.55,122.4
+MB-10681,Frozen Pulse 53,Fantasy,Amazon Prime,UK,English,Returning Series,TV-MA,2018-02-13,7,91,53.0,7.5,24151,291.62,3.85,151.95
+MB-10682,Velvet Line 57,Comedy,Disney+,UK,English,Ended,TV-MA,2017-06-10,2,20,76.0,8.4,12558,255.95,6.89,135.08
+MB-10683,Savage Horizon 77,Drama,BBC,Australia,English,Returning Series,TV-MA,2014-08-24,1,18,41.0,7.2,1506,210.63,11.81,139.15
+MB-10684,Eternal Drift 85,Action,HBO,USA,English,Ended,TV-MA,2016-01-05,1,14,23.0,8.1,5922,285.13,8.93,124.64
+MB-10685,Last Odyssey 50,Thriller,BBC,,Hindi,Canceled,TV-14,2017-03-07,5,80,61.0,5.7,29852,242.86,0.89,103.91
+MB-10686,Broken Protocol,Action,HBO,India,Hindi,Ended,TV-MA,2016-03-11,3,27,20.0,5.8,1390,205.02,2.41,114.25
+MB-10687,Lost Frontier 74,Sci-Fi,HBO,UK,English,Returning Series,TV-MA,2025-05-12,3,45,35.0,5.1,1809,212.18,4.27,107.6
+MB-10688,Infinite Protocol 22,Animation,Amazon Prime,,English,Returning Series,TV-MA,2018-12-09,4,52,53.0,8.0,7352,271.49,2.13,128.93
+MB-10689,Wild Circuit 38,Drama, AMAZON PRIME,UK,English,Ended,TV-MA,2018-07-04,2,14,45.0,7.9,160599,290.59,10.46,141.81
+MB-10690,Shattered Pulse 92,Sci-Fi,Netflix,USA,English,Ended,TV-PG,2014-06-13,4,36,43.0,8.2,3160,232.76,9.4,118.25
+MB-10691,Last Syndicate,Crime,Showtime,Canada,English,Returning Series,TV-MA,2025-07-01,6,108,29.0,6.7,16210,259.42,1.7,147.55
+MB-10692,Hidden Syndicate,Animation,Disney+,UK,English,Ended,TV-G,2010-05-24,1,13,46.0,6.8,11663,279.09,2.68,160.54
+MB-10693,Midnight City 61,Sci-Fi,Hulu,Germany,German,Ended,TV-MA,2019-04-22,3,48,60.0,7.2,3550,222.13,1.78,141.23
+MB-10694,Neon Empire 39,Action,Showtime,South Korea,Korean,Returning Series,TV-MA,2012-11-08,1,8,46.0,8.7,10154,263.06,2.62,125.41
+MB-10695,Savage Protocol 60,Drama,Hulu,UK,English,Canceled,TV-MA,2023-01-01,1,9,34.0,8.9,4329,263.81,2.57,129.01
+MB-10696,Neon Line 50,Drama,Hulu,Japan,Japanese,Returning Series,TV-PG,2016-05-25,2,38,29.0,8.1,4910,259.48,,123.84
+MB-10697,Infinite Kingdom,Drama,HBO,UK,English,Ended,TV-MA,2014-12-19,4,44,35.0,7.6,792,221.57,1.61,137.97
+MB-10698,Electric City 38,Crime,Disney+,Germany,German,In Production,TV-14,2010-12-24,1,18,51.0,8.6,7831,251.89,0.48,144.16
+MB-10699,Hidden Code,Comedy,FX,USA,English,Returning Series,TV-MA,2023-05-15,2,34,51.0,7.1,28531,261.88,0.98,140.11
+MB-10700,Velvet Horizon,Crime,BBC,Australia,English,Ended,R,2016-09-15,3,30,35.0,6.9,8781,249.48,1.46,135.72
+MB-10701,Midnight Echoes,Drama,Netflix,Canada,English,Ended,TV-MA,2014-06-21,1,19,18.0,7.2,37299,294.82,1.9,153.59
+MB-10702,Midnight Drift 6,Animation,BBC,,Hindi,Ended,TV-14,2024-04-12,4,64,52.0,6.4,18260,249.85,3.42,118.18
+MB-10703,Midnight Protocol 94,Animation,Hulu,UK,English,Ended,TV-G,2017-12-05,6,42,33.0,7.1,7455,245.37,1.41,137.87
+MB-10704,Hollow Signal 21,Drama,Hulu,Canada,English,Returning Series,TV-MA,2012-09-19,1,7,56.0,6.2,3364,205.19,1.29,108.7
+MB-10705,Broken Chronicles 75,Drama,Disney+,USA,English,Ended,TV-MA,2012-02-24,1,7,35.0,8.3,4102,277.3,1.57,135.28
+MB-10706,Neon Harbor,Drama,Amazon Prime,Spain,Spanish,Returning Series,TV-PG,2010-05-14,8,128,32.0,7.8,1034,220.87,1.38,129.68
+MB-10707,Midnight Legacy,Animation,Disney+,USA,English,Ended,TV-MA,2013-03-01,1,8,48.0,8.7,5575,275.84,2.04,145.12
+MB-10708,Infinite Signal 96,Comedy,Amazon Prime,USA,English,Ended,TV-MA,2026-01-07,1,9,79.0,5.8,9941,235.73,1.98,126.21
+MB-10709,Electric Chronicles 52,Thriller,Disney+,UK,English,Ended,TV-14,2017-07-14,6,72,56.0,9.1,89464,315.71,4.87,167.87
+MB-10710,Broken Chronicles 46,Sci-Fi, DISNEY+,USA,English,Returning Series,TV-MA,2026-11-29,5,35,48.0,5.8,16978,222.41,,128.18
+MB-10711,Golden Horizon 6,Documentary,Apple TV+,USA,English,Returning Series,TV-Y7,2014-07-10,3,30,51.0,,2414,182.35,2.34,103.3
+MB-10712,Silent Chronicles 10,Thriller,Netflix,Canada,English,Ended,TV-14,2022-11-22,2,30,21.0,6.7,1080,224.92,2.05,110.71
+MB-10713,Wild Signal 65,Thriller,Amazon Prime,,English,Ended,TV-14,2011-07-08,5,95,30.0,,6068,259.97,5.29,146.35
+MB-10714,Frozen Chronicles 87,Fantasy,Disney+,Spain,Spanish,Ended,TV-MA,2011-10-30,3,36,18.0,7.5,25247,275.55,2.7,150.75
+MB-10715,Crimson Signal,Drama,HBO,USA,English,Canceled,TV-14,2010-04-12,3,48,70.0,7.1,5950,222.91,6.27,127.75
+MB-10716,Golden Horizon 30,Animation,Hulu,Spain,Spanish,Ended,TV-14,2025-03-15,4,52,67.0,6.5,17305,240.11,1.34,139.98
+MB-10717,Midnight Odyssey,Drama,AMC,Canada,English,Returning Series,TV-MA,2021-05-11,3,36,51.0,6.0,6288,245.37,,121.02
+MB-10718,Midnight Harbor,Thriller,Showtime,USA,English,Ended,TV-G,2022-07-31,2,26,48.0,8.4,22110,306.97,2.01,171.35
+MB-10719,Velvet Line 12,Animation,BBC,Japan,Japanese,Ended,TV-14,2025-09-07,1,19,24.0,8.1,866,209.65,1.27,97.94
+MB-10720,Wild Syndicate,Crime,HBO,Germany,German,Returning Series,TV-PG,2015-08-15,2,12,43.0,8.6,76562,315.7,2.87,166.43
+MB-10721,Wild Code,Crime,Showtime,Canada,English,Returning Series,TV-MA,2022-03-22,2,26,71.0,7.7,1707,229.23,10.11,122.96
+MB-10722,Wild Empire 8,Comedy,Apple TV+,USA,English,Ended,TV-MA,2018-06-30,1,6,48.0,4.8,24618,237.79,1.65,138.78
+MB-10723,Savage Horizon 93,Sci-Fi,AMC,UK,English,In Production,TV-PG,2019-03-07,2,36,38.0,6.1,5536,256.13,2.75,131.68
+MB-10724,Midnight Signal 55,Sci-Fi,Disney+,Spain,Spanish,Ended,TV-PG,2021-03-11,4,56,21.0,7.7,6890,244.69,1.2,140.51
+MB-10725,Savage Kingdom,Thriller,Apple TV+,USA,English,Ended,TV-14,2017-12-12,2,12,65.0,6.9,5782,257.34,1.08,115.36
+MB-10726,Shattered Mirage 74,Thriller,Apple TV+,Canada,English,Ended,TV-MA,2010-05-29,1,14,45.0,6.8,11589,255.76,1.73,131.27
+MB-10727,Shadow Frontier 54,Comedy,Amazon Prime,USA,English,Returning Series,TV-PG,2011-04-09,1,12,21.0,6.3,15376,248.88,2.19,120.74
+MB-10728,Dark Echoes 9,Comedy,BBC,Canada,English,Returning Series,TV-MA,2018-06-26,1,6,33.0,8.2,35657,307.65,2.26,192.75
+MB-10729,Golden Chronicles 17,Comedy,FX,USA,English,Ended,TV-MA,2019-08-22,4,76,28.0,7.7,58170,294.23,2.56,147.5
+MB-10730,Crimson Harbor 38,Sci-Fi,Netflix,USA,English,Canceled,TV-14,2022-05-22,2,22,44.0,7.8,12894,262.52,0.95,142.41
+MB-10731,Neon Vanguard 73,Drama,HBO,Australia,English,Returning Series,TV-MA,2019-09-05,1,6,49.0,6.7,89245,306.28,1.94,159.44
+MB-10732,Hollow Legacy 84,Animation,Hulu,India,Hindi,In Production,TV-MA,2013-03-08,4,56,39.0,7.5,9230,273.08,4.27,126.31
+MB-10733,Hidden Mirage 41,Action,BBC,India,Hindi,Canceled,TV-MA,2016-03-15,1,11,57.0,6.0,36622,279.18,1.16,137.32
+MB-10734,Crimson Odyssey 4,Drama,Showtime,France,French,Canceled,TV-Y7,2017-07-04,1,15,47.0,7.2,14768,200.89,2.34,116.86
+MB-10735,Velvet Protocol 22,Crime,AMC,UK,English,Returning Series,TV-MA,2026-08-22,4,32,61.0,4.9,3756,213.57,3.69,111.84
+MB-10736,Shadow Line 41,Animation,AMC,USA,English,Ended,TV-14,2019-01-03,2,34,41.0,5.8,10443,239.35,1.74,97.5
+MB-10737,Crimson Signal 88,Comedy,Hulu,USA,English,Ended,R,2020-09-27,3,33,89.0,7.0,16390,258.16,3.82,130.37
+MB-10738,Hollow Horizon 39,Drama,AMC,UK,English,Returning Series,TV-14,2022-06-10,4,44,38.0,9.6,7746,285.54,1.04,169.54
+MB-10739,Golden Echoes 84,Drama,Disney+,USA,English,Ended,TV-14,2016-02-16,6,102,33.0,5.6,14443,243.51,5.6,133.44
+MB-10740,Shadow Echoes 65,Drama,BBC,France,French,Returning Series,TV-14,2026-04-24,1,13,32.0,6.1,27215,267.18,3.88,153.15
+MB-10741,Savage Kingdom 45,Documentary,Amazon Prime,USA,English,Ended,TV-MA,2021-05-31,4,24,43.0,7.5,7842,247.39,3.12,122.0
+MB-10742,Electric Signal,Fantasy,Disney+,USA,English,Canceled,TV-14,2024-05-06,3,42,22.0,9.0,150,220.78,6.6,141.72
+MB-10743,Last Pulse,Drama,AMC,USA,English,Ended,R,2022-09-02,1,15,50.0,7.5,84930,305.98,2.39,159.66
+MB-10744,Crimson Harbor 57,Crime,HBO,USA,English,In Production,TV-PG,2020-07-06,6,60,19.0,8.0,5342,258.64,1.95,159.49
+MB-10745,Last Pulse 34,Drama,AMC,,English,Ended,TV-14,2010-07-10,2,16,48.0,7.0,2559,232.67,7.85,125.74
+MB-10746,Dark Vanguard 71,Action,BBC,South Korea,Korean,Ended,TV-MA,2019-11-15,5,30,27.0,6.8,1679,232.64,10.9,100.52
+MB-10747,Lost City 25,Documentary,Disney+,USA,English,Canceled,TV-G,2012-03-10,2,34,41.0,7.4,5059,257.65,1.85,148.33
+MB-10748,Golden Echoes 5,Sci-Fi,Netflix,South Korea,Korean,Canceled,TV-MA,2020-03-14,2,12,54.0,6.7,3685,226.53,2.77,116.72
+MB-10749,Eternal Kingdom 88,Drama,FX,Germany,German,Returning Series,TV-G,2021-11-11,1,14,78.0,8.0,2888,254.29,6.24,133.92
+MB-10750,Silent Odyssey 33,action ,Hulu,South Korea,Korean,In Production,TV-MA,2019-03-22,5,85,31.0,5.8,3118,217.03,2.84,97.63
+MB-10751,Dark Legacy 49,Fantasy,FX,Japan,Japanese,Ended,TV-PG,2015-03-21,2,20,44.0,8.1,17011,301.3,4.55,179.35
+MB-10752,Infinite Vanguard 40,Comedy,Apple TV+,USA,English,Canceled,TV-PG,2011-01-02,1,8,36.0,7.3,139039,317.23,5.19,158.4
+MB-10753,Dark Mirage 44,Drama,AMC,USA,English,Ended,TV-14,2021-05-08,1,16,34.0,7.1,25560,258.49,2.03,156.52
+MB-10754,Hidden Horizon 36,Drama,Apple TV+,USA,English,Returning Series,TV-MA,2021-10-23,3,42,36.0,5.7,39013,293.65,4.03,144.07
+MB-10755,Crimson Echoes,Thriller, DISNEY+,France,French,Ended,TV-G,2018-01-31,1,6,,6.4,4777,197.76,2.99,97.06
+MB-10756,Wild Kingdom,Action,Disney+,South Korea,Korean,Ended,TV-MA,2022-02-11,2,28,39.0,8.4,9382,275.0,,164.78
+MB-10757,Infinite Mirage 94,Documentary,Amazon Prime,USA,English,Returning Series,TV-MA,2023-03-06,3,18,77.0,7.1,14722,247.51,1.5,131.8
+MB-10758,Crimson Echoes 38,Documentary,Showtime,UK,English,Returning Series,TV-14,2018-09-01,1,11,52.0,7.6,3218,264.82,1.9,141.21
+MB-10759,Neon Circuit 22,Romance,AMC,Canada,English,Ended,TV-14,2010-10-22,2,20,32.0,6.5,4465,233.07,5.75,109.0
+MB-10760,Electric Legacy 86,Documentary, HBO,Japan,Japanese,Canceled,TV-14,2024-09-20,1,17,41.0,7.3,26806,259.23,5.89,133.06
+MB-10761,Silent Code 13,Comedy,Hulu,South Korea,Korean,Returning Series,TV-MA,2017-11-23,6,114,35.0,6.0,37287,257.48,5.08,139.01
+MB-10762,Electric Line 2,Thriller,HBO,India,Hindi,Ended,TV-14,2021-05-16,4,60,,7.4,8905,241.79,4.09,115.42
+MB-10763,Midnight Line 60,Comedy,BBC,Japan,Japanese,Returning Series,TV-G,2025-05-28,1,16,23.0,7.7,1520,219.7,4.01,115.5
+MB-10764,Broken Chronicles 96,Comedy,HBO,South Korea,Korean,Ended,TV-MA,2016-02-19,2,12,27.0,7.6,5357,240.82,3.65,126.12
+MB-10765,Savage Vanguard 53,Romance,Disney+,USA,English,Ended,TV-14,2020-07-09,2,12,38.0,6.4,1077,191.22,4.0,106.05
+MB-10766,Frozen Echoes,Crime,AMC,USA,English,Returning Series,TV-14,2010-05-02,7,112,56.0,7.0,9003,251.95,4.19,152.13
+MB-10767,Shattered Circuit 15,Fantasy,Showtime,France,French,Ended,TV-G,2024-12-19,1,11,63.0,7.8,11586,267.91,1.12,140.36
+MB-10768,Shattered Mirage 73,Sci-Fi,Showtime,South Korea,Korean,Ended,TV-14,2011-01-01,2,26,65.0,7.1,5547,225.44,1.73,114.46
+MB-10769,Hidden Chronicles 83,Thriller,Hulu,USA,English,Returning Series,TV-PG,2019-02-25,6,90,53.0,7.0,11366,227.22,1.46,156.21
+MB-10770,Electric Mirage 91,Thriller,Amazon Prime,South Korea,Korean,Ended,TV-MA,2015-12-14,1,10,45.0,9.1,14526,286.37,6.52,150.97
+MB-10771,Frozen City 56,Drama,Netflix,USA,English,Canceled,TV-MA,2010-08-10,2,30,57.0,6.4,11610,253.25,,130.87
+MB-10772,Broken Line,Comedy,Showtime,Canada,English,Canceled,TV-Y7,2017-10-25,1,16,30.0,8.3,1507,242.29,0.66,129.64
+MB-10773,Midnight Kingdom 79,Thriller,Showtime,USA,English,Ended,TV-G,2025-10-28,2,18,20.0,6.2,5684,238.29,8.98,122.51
+MB-10774,Frozen Syndicate 7,Drama,Amazon Prime,Canada,English,Returning Series,,2012-10-27,1,15,52.0,7.9,14383,290.72,3.19,155.46
+MB-10775,Velvet Syndicate 78,Romance,Netflix,UK,English,Ended,TV-14,2014-12-11,7,56,32.0,8.0,73880,312.74,,175.78
+MB-10776,Shattered Signal 22,Drama,AMC,USA,English,Returning Series,,2013-03-15,2,20,45.0,6.8,5538,276.95,4.28,149.88
+MB-10777,Eternal Vanguard 44,Drama,Netflix,USA,English,Ended,TV-MA,2013-11-23,1,16,48.0,6.1,17521,295.59,8.23,164.24
+MB-10778,Golden Syndicate 75,Documentary,Netflix,Canada,English,In Production,TV-G,2019-09-03,4,76,49.0,5.4,27706,222.56,3.48,128.88
+MB-10779,Silent Empire,Drama,Showtime,USA,English,Ended,TV-PG,2023-03-15,4,24,59.0,6.7,6153,204.49,1.16,114.62
+MB-10780,Wild Legacy 29,Romance,Apple TV+,USA,English,Returning Series,TV-14,2021-09-04,3,45,58.0,7.8,40448,284.43,2.79,155.91
+MB-10781,Last Kingdom 40,Crime,HBO,Spain,Spanish,Ended,TV-MA,2023-01-17,3,39,49.0,6.3,43610,275.46,4.31,156.16
+MB-10782,Infinite Odyssey,drama ,AMC,USA,English,Ended,TV-MA,2022-02-07,1,14,40.0,7.4,55968,284.45,2.58,136.87
+MB-10783,Crimson Frontier 16,Crime,Disney+,USA,English,Returning Series,TV-MA,2016-06-23,3,51,48.0,5.9,15395,254.91,4.76,162.39
+MB-10784,Velvet Syndicate 50,Action,BBC,USA,English,Returning Series,TV-PG,2025-03-23,1,6,38.0,7.1,220619,302.62,2.87,151.33
+MB-10785,Hidden Echoes 91,Documentary,Hulu,India,Hindi,In Production,TV-14,2012-11-30,1,16,43.0,6.2,3424,210.49,1.98,109.11
+MB-10786,Shadow City 42,Animation,Amazon Prime,USA,English,Ended,TV-MA,2021-11-01,6,54,83.0,,158532,293.78,1.4,139.26
+MB-10787,Hollow Pulse 46,Crime,AMC,USA,English,Ended,TV-14,2011-11-17,3,24,49.0,6.8,23757,259.96,2.28,123.2
+MB-10788,Midnight Drift 65,Action,Hulu,USA,English,Ended,R,2022-12-13,1,12,52.0,6.2,52920,282.83,3.47,157.56
+MB-10789,Neon Kingdom 47,Comedy,Apple TV+,USA,English,Ended,TV-MA,2011-06-23,1,6,36.0,6.7,5177,227.04,0.76,149.51
+MB-10790,Shadow Circuit 52,Crime,Showtime,USA,English,Canceled,TV-14,2013-08-28,6,84,60.0,6.4,26430,255.75,1.74,127.48
+MB-10791,Midnight Empire 19,Fantasy,Apple TV+,USA,English,Canceled,TV-14,2016-08-13,1,13,57.0,6.1,59740,279.71,0.74,148.34
+MB-10792,Broken Drift 97,Action,Apple TV+,USA,English,Canceled,TV-MA,2021-09-29,1,13,57.0,8.3,1768,231.23,1.95,131.6
+MB-10793,Shattered Empire 5,Crime,Hulu,USA,English,Ended,TV-14,2010-10-09,1,6,49.0,7.0,6447,258.64,6.95,149.39
+MB-10794,Wild Frontier 30,Sci-Fi,AMC,India,Hindi,Ended,TV-14,2014-05-09,1,16,60.0,5.2,404,156.68,1.31,112.73
+MB-10795,Last Pulse 74,Documentary,Hulu,USA,English,Returning Series,TV-MA,2015-08-23,1,6,64.0,6.7,6313,220.86,4.91,137.74
+MB-10796,Golden Circuit 45,Fantasy,FX,USA,English,Ended,TV-MA,2022-05-13,8,72,50.0,8.2,2585,244.41,22.07,131.72
+MB-10797,Dark Odyssey 66,Drama,FX,Germany,German,Returning Series,TV-G,2026-04-06,1,11,44.0,6.6,5974,241.78,8.31,134.95
+MB-10798,Electric City 37,Comedy,Amazon Prime,Germany,German,Ended,TV-MA,2020-05-21,2,30,59.0,8.7,485581,327.1,3.3,180.83
+MB-10799,Eternal Pulse 37,Thriller,Disney+,Japan,Japanese,Ended,TV-14,2018-08-01,3,33,33.0,6.5,89763,303.44,,155.81
+MB-10800,Hollow Pulse 40,Thriller,Hulu,USA,English,Canceled,TV-14,2015-09-09,2,34,36.0,7.8,1080,248.22,1.15,121.95
+MB-10801,Savage Harbor 56,Action,AMC,USA,English,Ended,TV-PG,2023-11-30,3,57,45.0,8.3,17642,266.19,1.0,135.1
+MB-10802,Crimson Pulse 59,Drama,Amazon Prime,USA,English,In Production,TV-PG,2011-10-25,3,48,22.0,7.7,24798,296.84,3.07,170.46
+MB-10803,Dark Pulse 89,Sci-Fi,Disney+,USA,English,Ended,TV-G,2012-03-09,2,12,58.0,6.0,5049,189.76,3.97,118.41
+MB-10804,Midnight Frontier 20,Action,FX,USA,English,Ended,TV-14,2013-05-27,3,48,33.0,6.4,10401,259.44,6.46,133.46
+MB-10805,Shadow Frontier 35,Action,HBO,South Korea,Korean,Ended,TV-14,2014-07-14,4,32,39.0,8.4,11925,256.89,2.02,143.93
+MB-10806,Frozen Frontier 47,Action,HBO,USA,English,Ended,TV-14,2017-10-22,3,54,43.0,6.5,1230,220.72,3.44,133.19
+MB-10807,Savage Legacy 14,Crime,FX,South Korea,Korean,Returning Series,TV-MA,2026-01-03,4,76,47.0,8.2,1912,220.0,3.36,103.15
+MB-10808,Shattered Kingdom 33,Action,Amazon Prime,USA,English,Ended,TV-14,2020-12-31,1,7,41.0,6.9,10314,248.12,2.74,127.0
+MB-10809,Frozen Horizon 65,Documentary,FX,USA,English,Returning Series,TV-MA,2016-06-27,3,21,45.0,7.4,9313,241.16,2.86,154.94
+MB-10810,Hollow Drift,Action,BBC,Canada,English,Canceled,TV-14,2013-07-30,3,45,45.0,6.0,3005,212.94,1.65,117.41
+MB-10811,Midnight Protocol 88,Thriller,Showtime,India,Hindi,Ended,TV-14,2020-12-19,1,8,40.0,6.7,2665,249.84,3.65,118.98
+MB-10812,Midnight Mirage 21,Action,BBC,USA,English,Ended,TV-MA,2014-04-13,5,95,35.0,6.5,7146,236.12,,127.16
+MB-10813,Electric Odyssey 93,Drama,Hulu,South Korea,Korean,Ended,TV-MA,2026-07-05,1,13,61.0,7.5,28018,305.99,2.21,172.45
+MB-10814,Last Odyssey 25,Comedy,Hulu,USA,English,Returning Series,TV-PG,2018-01-29,1,14,18.0,7.4,7280,243.09,4.79,101.03
+MB-10815,Eternal Drift 18,Thriller,Amazon Prime,USA,English,Returning Series,TV-14,2019-04-26,4,72,43.0,7.7,78576,317.67,6.17,168.17
+MB-10816,Crimson Harbor 28,Animation,Showtime,Japan,Japanese,Ended,TV-PG,2025-04-12,1,9,39.0,6.8,3059,201.69,4.83,106.69
+MB-10817,Velvet Horizon 29,Crime,FX,USA,English,Returning Series,TV-14,2015-03-02,2,26,52.0,6.4,10619,239.37,1.45,107.21
+MB-10818,Golden Legacy,Drama,HBO,UK,English,Returning Series,TV-G,2017-12-24,1,19,26.0,7.5,4934,235.03,3.22,129.25
+MB-10819,Frozen Line 90,Action,Netflix,UK,English,Ended,,2018-12-30,5,30,39.0,6.3,18456,275.48,1.59,141.23
+MB-10820,Hollow Signal 95,Comedy,Amazon Prime,USA,English,Ended,TV-MA,2014-08-02,2,16,45.0,8.3,2713,244.69,3.21,134.72
+MB-10821,Dark Vanguard 70,Crime,Netflix,USA,English,In Production,R,2010-12-04,3,24,61.0,7.2,120374,265.65,1.59,136.96
+MB-10822,Velvet Circuit 58,Animation,Disney+,USA,English,Ended,TV-MA,2014-10-19,4,40,51.0,7.0,760,183.77,7.34,91.44
+MB-10823,Shadow Pulse 26,Action,Showtime,France,French,Ended,TV-14,2011-11-26,2,14,29.0,7.7,89471,282.44,5.2,132.74
+MB-10824,Midnight Syndicate 8,Action,Apple TV+,South Korea,Korean,Ended,TV-PG,2021-06-05,6,48,39.0,7.2,9191,264.68,6.73,132.42
+MB-10825,Midnight Pulse 96,Comedy,Netflix,USA,English,Returning Series,TV-MA,2010-02-14,4,68,,5.7,17560,256.4,,142.79
+MB-10826,Dark Code 44,Sci-Fi,Apple TV+,USA,English,Ended,TV-14,2015-05-09,2,24,29.0,6.3,52488,266.72,2.49,141.72
+MB-10827,Frozen Vanguard 4,Animation,Amazon Prime,South Korea,Korean,Ended,TV-MA,2024-12-14,6,66,45.0,8.3,26923,274.99,2.23,147.82
+MB-10828,Dark Frontier 69,Crime,Hulu,USA,English,Ended,TV-MA,2019-08-14,2,22,46.0,7.4,2916,243.16,,119.14
+MB-10829,Last Circuit,Thriller,Netflix,UK,English,Returning Series,TV-MA,2021-05-09,1,19,41.0,5.7,18772,228.58,2.68,115.47
+MB-10830,Shadow Code 45,Sci-Fi,FX,Spain,Spanish,Ended,TV-MA,2021-04-22,1,12,84.0,7.6,110687,307.13,1.16,169.85
+MB-10831,Electric Line 84,Drama,Apple TV+,UK,English,Canceled,TV-MA,2015-01-17,2,24,40.0,6.8,2340,226.84,6.08,128.54
+MB-10832,Last City 33,Drama,Netflix,USA,English,Ended,TV-14,2020-09-10,1,18,52.0,6.5,157283,289.27,3.32,143.95
+MB-10833,Last Vanguard 70,Drama,AMC,USA,English,Ended,TV-14,2013-09-28,2,12,35.0,6.2,13905,252.09,8.62,100.7
+MB-10834,Infinite Frontier,Sci-Fi,Apple TV+,USA,English,In Production,TV-14,2020-09-30,1,12,53.0,8.2,4418,251.02,3.56,129.46
+MB-10835,Shadow Mirage,Romance,FX,UK,English,Canceled,TV-14,2021-07-21,2,32,58.0,5.4,2320,211.76,2.96,105.7
+MB-10836,Midnight Mirage 25,Thriller,AMC,India,Hindi,Ended,TV-MA,2024-10-25,1,13,38.0,6.5,5928,214.37,8.74,105.08
+MB-10837,Savage Line 94,Comedy,FX,USA,English,Canceled,TV-MA,2025-07-20,4,72,45.0,7.4,525,210.79,1.02,112.1
+MB-10838,Eternal City 83,Drama,Apple TV+,South Korea,Korean,Returning Series,TV-PG,2010-05-29,1,18,33.0,8.8,4531,272.54,1.99,158.84
+MB-10839,Eternal Circuit 4,Comedy,Netflix,Japan,Japanese,Ended,TV-Y7,2015-01-22,1,10,30.0,7.8,5608,253.79,1.61,137.16
+MB-10840,Hollow Circuit 76,Documentary,HBO,USA,English,Canceled,TV-14,2019-04-03,2,34,,6.5,1801,221.96,0.65,131.26
+MB-10841,Lost Odyssey,Sci-Fi,Apple TV+,USA,English,Returning Series,TV-MA,2015-06-10,2,18,,8.8,23086,284.8,5.54,136.46
+MB-10842,Crimson Chronicles 62,Documentary,Disney+,USA,English,Ended,TV-PG,2020-06-17,2,18,18.0,6.0,5965,241.86,2.03,123.18
+MB-10843,Infinite Drift 25,Documentary,FX,Japan,Japanese,Returning Series,TV-G,2024-06-12,2,38,71.0,7.6,3327,238.16,5.66,106.7
+MB-10844,Shadow Syndicate 63,Drama,Apple TV+,UK,English,Ended,TV-14,2014-05-13,1,6,35.0,7.8,5139,230.19,3.94,121.87
+MB-10845,Golden City 27,Action,Hulu,Japan,Japanese,Ended,TV-MA,2025-02-09,5,50,43.0,6.5,13322,261.25,4.6,124.51
+MB-10846,Infinite Empire 37,Fantasy,HBO,India,Hindi,In Production,TV-MA,2024-12-01,2,28,69.0,8.0,8978,235.34,2.18,145.28
+MB-10847,Savage Legacy 23,Sci-Fi,Disney+,Spain,Spanish,Returning Series,TV-14,2025-06-17,1,11,44.0,6.8,3037,230.18,1.76,128.9
+MB-10848,Frozen Mirage 30,Drama,FX,Australia,English,Returning Series,TV-Y7,2011-03-31,3,51,44.0,8.0,9662,255.41,3.2,151.11
+MB-10849,Last Empire,Romance,HBO,Spain,Spanish,Returning Series,TV-14,2014-12-16,3,27,29.0,5.6,7548,221.2,5.72,111.19
+MB-10850,Electric Code 2,Animation,Disney+,India,Hindi,Returning Series,TV-MA,2012-02-06,3,39,23.0,7.6,1644,227.08,2.9,112.75
+MB-10851,Silent City 46,Thriller,FX,Canada,English,Ended,TV-14,2012-01-14,2,14,44.0,6.9,5410,226.89,1.84,110.18
+MB-10852,Velvet Horizon 83,Thriller,BBC,Japan,Japanese,In Production,,2010-11-25,2,16,51.0,8.4,18235,285.08,1.3,156.67
+MB-10853,Lost Horizon 69,Comedy,FX,Canada,English,Returning Series,TV-14,2017-06-10,2,16,50.0,7.3,18052,264.87,3.47,162.81
+MB-10854,Velvet Syndicate 13,Documentary,BBC,France,French,Returning Series,TV-PG,2011-06-23,1,16,39.0,8.5,5873,248.95,2.04,142.48
+MB-10855,Crimson Code 45,thriller ,Hulu,UK,English,Returning Series,TV-14,2015-01-01,1,8,46.0,7.8,20900,292.73,2.86,150.63
+MB-10856,Wild Legacy 20,Drama,Hulu,South Korea,Korean,Ended,TV-MA,2026-08-06,9,135,20.0,,2055,226.79,2.54,121.39
+MB-10857,Eternal Echoes 4,Crime,Showtime,UK,English,Ended,TV-14,2024-12-12,3,30,52.0,8.0,2146,243.55,2.2,133.22
+MB-10858,Savage Frontier 62,Fantasy,HBO,India,Hindi,Ended,TV-14,2025-11-06,2,26,48.0,8.1,5700,274.12,3.69,171.97
+MB-10859,Last Line 30,Animation,BBC,UK,English,Ended,R,2010-08-15,1,18,,7.7,65946,313.14,,178.82
+MB-10860,Wild Syndicate 8,Comedy,HBO,Canada,English,Returning Series,TV-14,2021-03-06,3,54,46.0,5.1,10184,236.01,11.89,124.62
+MB-10861,Eternal Horizon,Drama,Amazon Prime,Canada,English,Canceled,TV-14,2020-09-20,1,6,33.0,6.4,5511,227.32,5.11,122.81
+MB-10862,Neon Odyssey,Romance,Disney+,France,French,Ended,TV-14,2012-03-31,1,16,45.0,8.6,70389,282.67,9.17,156.59
+MB-10863,Lost Legacy 48,Romance,AMC,USA,English,Ended,TV-14,2025-04-29,1,19,41.0,6.1,5422,231.07,1.69,128.21
+MB-10864,Last Signal,Thriller,Apple TV+,Japan,Japanese,Returning Series,TV-MA,2016-11-02,3,45,52.0,8.1,185095,331.93,0.98,168.71
+MB-10865,Frozen Chronicles 12,Action,Hulu,Spain,Spanish,Ended,TV-PG,2026-07-08,3,24,46.0,8.0,3961,250.44,2.97,126.57
+MB-10866,Hollow Mirage 57,Thriller,Amazon Prime,France,French,Canceled,TV-14,2011-12-06,1,15,28.0,6.6,1966,164.05,5.48,106.01
+MB-10867,Electric Echoes 43,Sci-Fi,AMC,Germany,German,Ended,TV-14,2020-12-29,1,14,23.0,5.4,6419,235.66,4.91,122.51
+MB-10868,Dark Empire 25,Drama,FX,South Korea,Korean,Ended,TV-14,2012-03-18,2,30,50.0,6.8,5717,251.3,7.01,144.87
+MB-10869,Dark Legacy 68,Drama,Showtime,South Korea,Korean,Ended,TV-MA,2026-01-24,2,24,65.0,9.3,2615,248.73,0.51,159.58
+MB-10870,Velvet Drift 2,Comedy,Amazon Prime,USA,English,Canceled,TV-14,2020-04-11,3,39,47.0,6.5,309516,320.4,7.22,169.93
+MB-10871,Wild Protocol 98,Animation,FX,Australia,English,Ended,TV-14,2011-04-13,1,15,57.0,6.5,12658,257.45,3.8,139.66
+MB-10872,Silent Vanguard 12,Drama,Netflix,USA,English,Returning Series,,2013-08-19,3,36,60.0,6.4,15521,240.22,1.02,165.7
+MB-10873,Broken Drift 72,Comedy,BBC,Japan,Japanese,Ended,TV-PG,2016-01-29,6,96,50.0,8.5,4244,271.43,4.99,150.13
+MB-10874,Crimson Circuit 33,Thriller,Apple TV+,Canada,English,Ended,TV-PG,2010-03-21,2,30,35.0,7.1,3609,213.63,3.38,104.35
+MB-10875,Midnight Legacy 46,Comedy,Showtime,UK,English,Canceled,TV-G,2010-02-23,1,10,49.0,6.7,34057,267.39,3.92,137.05
+MB-10876,Electric Frontier,Drama,FX,USA,English,Ended,TV-MA,2025-08-26,3,42,63.0,8.6,776,220.64,6.05,143.71
+MB-10877,Lost Kingdom 37,Action,Showtime,USA,English,Ended,TV-MA,2026-08-05,1,16,,7.9,1636,215.63,4.06,105.2
+MB-10878,Frozen Odyssey 36,Sci-Fi,Hulu,India,Hindi,Returning Series,TV-PG,2019-01-26,1,12,56.0,6.4,5732,237.13,1.07,116.88
+MB-10879,Midnight Odyssey 68,Action,Apple TV+,UK,English,Canceled,TV-14,2025-04-08,1,16,40.0,6.1,53716,288.9,2.72,161.58
+MB-10880,Shattered Line,Romance,FX,USA,English,Ended,TV-14,2021-01-30,5,35,43.0,8.4,4797,272.08,0.97,144.38
+MB-10881,Shattered Line 42,Drama,Netflix,Japan,Japanese,Ended,TV-14,2010-06-23,2,22,44.0,7.3,14510,270.94,4.73,142.5
+MB-10882,Hidden City 24,Romance,BBC,USA,English,In Production,TV-PG,2022-01-31,4,60,45.0,5.8,8424,206.86,7.99,123.37
+MB-10883,Hollow Pulse 79,Romance,Netflix,India,Hindi,Returning Series,TV-MA,2010-04-23,2,36,62.0,5.6,49750,241.83,1.26,117.02
+MB-10884,Electric Chronicles 23,Animation,FX,USA,English,Canceled,TV-14,2023-10-23,2,30,18.0,6.2,881,198.97,1.88,90.51
+MB-10885,Last Legacy 15,Action,Showtime,USA,English,Returning Series,TV-MA,2016-03-16,1,15,46.0,6.1,22705,253.23,1.62,115.59
+MB-10886,Neon Harbor 90,Action,AMC,USA,English,Returning Series,TV-14,2012-05-22,2,20,45.0,5.4,6134,214.32,2.19,119.63
+MB-10887,Broken City 16,Action,Hulu,UK,English,Ended,TV-14,2014-05-16,1,15,27.0,6.3,29580,289.49,4.01,152.28
+MB-10888,Midnight Vanguard 29,Crime,Amazon Prime,UK,English,Ended,TV-14,2021-07-23,2,20,55.0,6.4,2573,219.75,2.2,109.78
+MB-10889,Broken Vanguard 7,Drama,Showtime,Spain,Spanish,Returning Series,TV-MA,2024-04-28,1,6,36.0,6.9,8385,253.55,4.74,120.89
+MB-10890,Lost Protocol,Fantasy,BBC,UK,English,Returning Series,TV-G,2019-08-27,1,9,41.0,,7020,281.04,6.33,149.92
+MB-10891,Broken Frontier 84,Action,AMC,USA,English,In Production,TV-PG,2012-09-18,2,28,72.0,7.0,1991,221.57,6.5,134.1
+MB-10892,Velvet Kingdom 5,Documentary,FX,USA,English,Returning Series,TV-14,2025-03-23,1,19,60.0,7.1,1349,253.81,1.37,125.48
+MB-10893,Midnight Drift 74,sci-fi ,AMC,USA,English,Ended,R,2023-05-16,1,12,54.0,7.8,3595,226.87,7.93,117.54
+MB-10894,Shattered City,Drama,Disney+,Germany,German,Returning Series,TV-14,2016-12-06,9,162,51.0,7.1,9720,241.39,8.38,115.64
+MB-10895,Electric Protocol 16,Thriller,AMC,USA,English,Returning Series,TV-PG,2019-05-18,1,16,44.0,7.7,2808,221.19,8.91,118.23
+MB-10896,Broken Harbor 28,Thriller,AMC,Australia,English,Ended,TV-MA,2026-04-21,1,13,74.0,,5105,268.33,2.69,147.61
+MB-10897,Shattered Empire 54,Sci-Fi,Hulu,USA,English,Canceled,TV-MA,2016-05-20,1,17,57.0,7.4,578,215.33,1.77,144.48
+MB-10898,Infinite Mirage 6,Comedy,Apple TV+,USA,English,Returning Series,TV-MA,2010-06-09,1,11,36.0,9.6,4823,259.7,,148.28
+MB-10899,Broken Frontier 40,Comedy,BBC,USA,English,Ended,TV-MA,2012-06-19,3,36,26.0,8.2,33963,273.24,1.39,146.91
+MB-10900,Dark Pulse 58,Thriller,BBC,USA,English,Returning Series,TV-14,2020-02-26,1,16,54.0,6.3,21747,276.14,3.03,153.52
+MB-10901,Golden City 74,Sci-Fi,HBO,Canada,English,Returning Series,TV-MA,2026-11-15,2,28,45.0,7.7,7175,257.64,5.44,147.39
+MB-10902,Lost Vanguard,Fantasy,Netflix,UK,English,Canceled,TV-14,2022-07-07,3,39,26.0,6.5,11397,267.3,7.5,132.85
+MB-10903,Dark Odyssey 71,drama ,Netflix,USA,English,Ended,TV-MA,2020-06-14,1,12,52.0,7.7,2541,232.63,2.14,155.41
+MB-10904,Infinite City 37,Comedy,AMC,Japan,Japanese,Returning Series,TV-MA,2015-06-19,6,114,42.0,6.0,78764,282.61,2.92,144.88
+MB-10905,Savage Signal,Comedy,Apple TV+,South Korea,Korean,Returning Series,R,2017-06-07,8,48,53.0,6.2,146513,293.01,2.79,153.29
+MB-10906,Shadow Signal 64,Thriller,Hulu,France,French,Returning Series,TV-14,2010-08-26,1,6,52.0,7.6,10206,247.99,1.93,141.01
+MB-10907,Velvet Circuit 13,Thriller,FX,France,French,Ended,TV-Y7,2016-04-11,1,12,37.0,8.2,304663,323.52,5.03,174.33
+MB-10908,Velvet Kingdom 34,Action,HBO,Japan,Japanese,Canceled,TV-14,2020-07-18,1,6,55.0,7.8,3127,220.7,3.87,141.02
+MB-10909,Electric Echoes 19,Fantasy,HBO,Canada,English,Canceled,TV-MA,2025-04-26,1,10,39.0,,1406,235.1,3.32,123.02
+MB-10910,Silent Mirage,Comedy,Disney+,Canada,English,Returning Series,TV-14,2025-08-07,2,26,40.0,7.7,3000,247.94,3.86,144.07
+MB-10911,Broken Code 69,Crime,Showtime,UK,English,Returning Series,TV-14,2023-11-21,2,22,39.0,7.5,5959,261.32,4.62,142.07
+MB-10912,Wild Harbor 15,Drama,Netflix,Japan,Japanese,Ended,TV-MA,2010-05-13,2,16,62.0,6.8,206260,311.86,4.59,172.53
+MB-10913,Wild Drift 19,Comedy,HBO,USA,English,Returning Series,TV-G,2023-09-20,1,9,42.0,8.1,5466,250.19,1.67,134.31
+MB-10914,Savage Line 40,Thriller,Netflix,Spain,Spanish,Ended,TV-14,2013-09-12,1,14,65.0,8.3,2432,263.22,5.63,139.14
+MB-10915,Electric Harbor 94,Drama,Apple TV+,France,French,Returning Series,TV-PG,2020-06-03,10,190,71.0,7.2,2303,239.15,3.59,138.0
+MB-10916,Wild Circuit 86,Action,Showtime,USA,English,Ended,TV-14,2026-01-02,6,96,36.0,7.2,39976,297.96,2.22,159.98
+MB-10917,Infinite Echoes 61,Crime,AMC,Canada,English,Returning Series,TV-14,2025-01-06,1,13,18.0,8.8,32736,314.5,3.54,158.08
+MB-10918,Lost Chronicles 65,Crime,Apple TV+,France,French,Ended,TV-MA,2021-03-28,3,21,61.0,7.3,4107,235.49,3.82,144.02
+MB-10919,Eternal Legacy 26,Thriller,HBO,USA,English,Returning Series,R,2015-01-23,2,18,41.0,7.4,586,209.37,6.41,125.21
+MB-10920,Hollow Protocol 56,Action,Disney+,UK,English,Returning Series,TV-14,2018-10-23,3,36,34.0,7.8,1669,238.79,1.44,129.97
+MB-10921,Hollow Empire 39,Sci-Fi,BBC,Germany,German,Ended,TV-MA,2021-11-25,2,18,38.0,7.2,90196,274.54,7.59,139.52
+MB-10922,Shattered Code 70,Drama,Amazon Prime,France,French,Ended,TV-MA,2018-09-12,5,75,40.0,6.5,21255,240.45,3.05,132.07
+MB-10923,Infinite Protocol 53,Drama,FX,USA,English,Canceled,TV-14,2016-11-03,1,11,64.0,7.7,8881,236.56,2.11,137.48
+MB-10924,Silent Line 60,Action,Showtime,USA,English,Returning Series,R,2016-10-24,1,17,48.0,7.3,110898,295.07,2.06,135.55
+MB-10925,Hidden Chronicles 62,Fantasy,Amazon Prime,Japan,Japanese,Ended,TV-G,2020-02-24,9,81,64.0,9.1,125700,315.55,1.49,173.81
+MB-10926,Golden Legacy 42,Drama,Amazon Prime,USA,English,Ended,,2010-08-10,1,12,53.0,8.0,7705,235.56,0.89,137.83
+MB-10927,Golden Odyssey 12,Thriller,HBO,USA,English,Ended,R,2026-11-18,1,16,42.0,6.7,7906,244.2,4.83,101.76
+MB-10928,Shattered City 56,Documentary,FX,USA,English,Returning Series,TV-PG,2011-09-23,3,24,41.0,8.0,3587,241.9,12.02,135.21
+MB-10929,Electric Code 75,Animation,Apple TV+,USA,English,Returning Series,TV-MA,2026-08-26,3,48,54.0,7.6,5440,263.76,0.97,149.83
+MB-10930,Golden Horizon 52,Thriller,Amazon Prime,South Korea,Korean,Ended,,2010-08-07,3,42,57.0,8.5,1011,256.75,1.54,148.01
+MB-10931,Electric City 45,Action,Amazon Prime,South Korea,Korean,Returning Series,TV-MA,2018-09-02,3,45,60.0,6.8,1006,212.91,5.08,125.84
+MB-10932,Neon Syndicate 67,Crime,Netflix,South Korea,Korean,Returning Series,TV-MA,2017-01-23,3,36,42.0,7.5,727,198.18,2.91,107.75
+MB-10933,Shattered Kingdom 37,Animation,Apple TV+,Spain,Spanish,Returning Series,TV-14,2019-09-15,1,19,48.0,7.2,36978,285.43,5.39,137.56
+MB-10934,Silent Protocol 22,Drama,AMC,USA,English,Ended,TV-MA,2017-05-02,2,32,54.0,7.4,911,211.62,2.8,95.83
+MB-10935,Neon Harbor 77,Romance,Amazon Prime,USA,English,Ended,R,2025-03-05,3,24,41.0,,124237,285.54,2.0,161.1
+MB-10936,Shadow Odyssey 18,Drama,Netflix,USA,English,Ended,R,2010-04-13,4,52,30.0,7.8,2915,224.28,2.56,132.76
+MB-10937,Shattered Harbor 11,Animation,Apple TV+,USA,English,Ended,TV-MA,2026-09-02,1,18,35.0,7.7,92253,291.22,0.57,168.17
+MB-10938,Infinite Mirage 48,Drama,AMC,USA,English,Ended,TV-PG,2021-08-29,1,9,43.0,8.5,4861,252.14,1.35,130.26
+MB-10939,Shattered Line 48,Drama,Disney+,USA,English,Ended,TV-14,2023-03-03,3,39,55.0,7.3,904,222.2,5.83,131.54
+MB-10940,Broken City 22,Drama,Amazon Prime,USA,English,Ended,TV-MA,2012-05-13,1,16,64.0,6.9,48888,284.82,6.92,130.84
+MB-10941,Infinite Empire 46,Sci-Fi,HBO,USA,English,Returning Series,TV-MA,2011-02-07,1,9,27.0,8.0,57677,320.71,8.04,157.89
+MB-10942,Electric City 67,Comedy,FX,Japan,Japanese,Ended,TV-MA,2016-09-18,4,52,38.0,6.5,2279,227.29,4.09,123.29
+MB-10943,Silent Signal 88,Drama,Hulu,South Korea,Korean,Returning Series,,2015-06-16,2,26,41.0,8.3,5093,259.61,0.62,149.68
+MB-10944,Broken Frontier 22,Thriller,FX,France,French,Ended,TV-MA,2023-03-30,1,8,57.0,8.3,2280,234.19,1.93,150.43
+MB-10945,Crimson Frontier 52,Sci-Fi,BBC,Canada,English,Returning Series,TV-MA,2025-03-01,1,8,39.0,8.5,6845,245.4,7.59,133.05
+MB-10946,Electric Kingdom 15,Documentary,FX,South Korea,Korean,Ended,TV-MA,2017-03-25,1,13,40.0,7.7,9423,248.57,9.36,124.57
+MB-10947,Frozen Harbor 19,Romance,Disney+,USA,English,Canceled,TV-Y7,2022-12-30,4,32,26.0,6.8,4955,224.25,7.8,110.31
+MB-10948,Midnight City 36,Action,Netflix,South Korea,Korean,Returning Series,TV-MA,2011-01-03,2,38,53.0,7.4,635,166.58,2.55,88.91
+MB-10949,Lost Kingdom 52,Drama,Disney+,USA,English,Ended,TV-MA,2022-07-21,1,13,44.0,7.7,3593,224.64,1.2,150.84
+MB-10950,Hidden City 27,Comedy,FX,UK,English,Returning Series,TV-14,2011-09-06,1,15,37.0,6.8,21697,285.36,2.92,157.89
+MB-10951,Eternal Syndicate,Romance,AMC,USA,English,Ended,,2021-04-18,1,11,42.0,8.6,6048,265.47,3.04,158.61
+MB-10952,Savage Signal 79,Drama,Showtime,UK,English,Returning Series,TV-14,2016-06-18,1,10,62.0,7.9,5123,242.9,,130.14
+MB-10953,Last Protocol 92,Sci-Fi,Showtime,USA,English,Ended,TV-MA,2017-01-09,1,12,32.0,6.5,2202,222.53,3.52,119.62
+MB-10954,Frozen Kingdom 75,Romance,Amazon Prime,Japan,Japanese,Ended,TV-14,2014-09-04,2,30,34.0,9.1,3449,226.53,3.04,137.63
+MB-10955,Crimson Kingdom 13,Fantasy,Netflix,India,Hindi,Ended,TV-14,2016-10-26,1,11,64.0,,58252,290.54,3.16,146.87
+MB-10956,Infinite Syndicate 41,Sci-Fi,Amazon Prime,Spain,Spanish,Canceled,TV-14,2024-10-15,1,9,47.0,6.3,1643,228.05,3.97,118.03
+MB-10957,Crimson Echoes 84,Crime,Hulu,South Korea,Korean,Ended,TV-14,2023-09-06,2,16,55.0,6.5,22229,256.35,4.66,126.76
+MB-10958,Wild Odyssey 12,Thriller,Hulu,UK,English,Returning Series,TV-14,2015-10-04,2,26,52.0,8.7,8655,241.01,1.81,129.18
+MB-10959,Shattered Drift,Documentary,Netflix,USA,English,Ended,TV-MA,2014-12-20,1,15,46.0,9.0,11416,269.96,1.43,149.07
+MB-10960,Dark Horizon 98,Drama,HBO,Japan,Japanese,Ended,TV-MA,2018-08-11,1,13,41.0,8.3,2906,262.34,7.84,133.09
+MB-10961,Savage Protocol 22,Drama,BBC,UK,English,Ended,TV-14,2021-08-01,1,9,58.0,8.6,4952,260.22,0.95,146.33
+MB-10962,Savage Kingdom 33,Action,AMC,USA,English,Canceled,TV-MA,2013-01-31,1,9,62.0,8.5,8038,242.58,,138.08
+MB-10963,Infinite Line 10,Comedy,Showtime,USA,English,Canceled,TV-MA,2022-04-13,3,33,61.0,7.8,3909,278.0,0.79,146.35
+MB-10964,Neon Line 80,Crime, FX,France,French,Ended,TV-14,2026-01-17,1,10,29.0,7.6,12887,242.75,2.0,122.11
+MB-10965,Eternal Echoes 79,Sci-Fi,Amazon Prime,South Korea,Korean,Returning Series,TV-MA,2024-04-13,4,32,64.0,7.8,15374,263.49,5.93,143.23
+MB-10966,Wild City 50,Animation,Netflix,UK,English,Ended,TV-MA,2019-04-10,3,57,41.0,8.0,169700,297.19,3.0,151.68
+MB-10967,Dark Chronicles,Documentary,AMC,South Korea,Korean,Ended,,2015-05-30,1,10,35.0,6.6,11962,232.67,1.2,125.06
+MB-10968,Golden Circuit 94,Thriller,BBC,USA,English,Returning Series,TV-14,2015-06-22,1,9,44.0,8.0,557,203.06,4.05,128.55
+MB-10969,Hidden Mirage 40,Documentary,Showtime,UK,English,Ended,TV-PG,2022-07-19,1,14,58.0,8.7,41284,305.25,,148.43
+MB-10970,Velvet Empire 47,comedy ,BBC,USA,English,Ended,TV-Y7,2017-09-10,1,17,54.0,7.1,6091,261.42,,165.02
+MB-10971,Crimson Drift 33,Thriller,BBC,UK,English,Returning Series,R,2011-10-20,2,24,42.0,7.0,135496,290.91,1.94,151.04
+MB-10972,Lost Echoes 97,Drama,Disney+,Japan,Japanese,Ended,TV-14,2021-06-17,1,15,58.0,7.8,63532,277.52,2.93,153.23
+MB-10973,Crimson Odyssey 86,Animation,Netflix,USA,English,Canceled,TV-MA,2012-05-02,4,28,48.0,6.7,3994,236.85,2.0,117.65
+MB-10974,Silent Empire 58,Animation,Hulu,Canada,English,Returning Series,TV-14,2026-09-10,2,26,38.0,6.0,22263,259.81,16.51,148.62
+MB-10975,Hidden Drift,Romance,Hulu,USA,English,Canceled,TV-14,2017-01-21,3,18,36.0,8.4,3528,251.44,2.54,136.84
+MB-10976,Savage Frontier 43,Animation,HBO,Japan,Japanese,Returning Series,TV-14,2015-10-14,3,21,,6.9,8134,249.01,2.31,128.03
+MB-10977,Shattered Syndicate 38,Fantasy,FX,South Korea,Korean,Canceled,TV-MA,2010-12-08,2,28,45.0,7.3,20876,264.95,2.06,134.22
+MB-10978,Eternal Mirage 92,Comedy,Disney+,South Korea,Korean,Ended,TV-MA,2012-11-02,6,48,,6.7,38492,271.92,,139.24
+MB-10979,Hollow Code 76,Romance,Apple TV+,South Korea,Korean,Returning Series,TV-MA,2026-01-10,10,60,58.0,8.5,28376,283.84,0.95,158.25
+MB-10980,Midnight Legacy 45,Action,Hulu,France,French,Returning Series,TV-MA,2019-01-31,1,8,39.0,8.1,9000,277.15,3.86,151.09
+MB-10981,Wild Empire 39,Sci-Fi,Hulu,UK,English,Canceled,TV-MA,2025-04-03,1,16,68.0,7.1,262182,343.21,2.54,175.27
+MB-10982,Infinite Legacy 65,Action,HBO,Japan,Japanese,Ended,TV-Y7,2026-03-02,1,14,26.0,6.2,4861,229.9,1.11,113.52
+MB-10983,Hidden Empire 37,Sci-Fi,Disney+,Japan,Japanese,Returning Series,TV-MA,2010-10-30,1,11,43.0,7.0,854,205.42,1.69,104.21
+MB-10984,Midnight Circuit 35,Comedy,Hulu,USA,English,Returning Series,TV-14,2016-06-10,2,38,36.0,7.8,1118,223.8,3.75,118.58
+MB-10985,Broken Code 53,comedy ,Showtime,USA,English,Ended,TV-Y7,2024-03-06,1,11,32.0,7.5,63807,279.28,1.64,153.7
+MB-10986,Broken City 18,Drama,Netflix,UK,English,Canceled,TV-MA,2018-05-20,2,36,39.0,7.4,7279,260.35,3.6,147.3
+MB-10987,Dark Pulse 95,Thriller,Hulu,USA,English,Ended,TV-14,2018-08-10,3,30,71.0,7.5,10124,262.63,10.08,150.25
+MB-10988,Hidden Harbor,Animation,Apple TV+,USA,English,Ended,TV-14,2019-08-23,1,6,48.0,8.0,3791,238.02,3.39,131.09
+MB-10989,Lost Odyssey 56,Action,BBC,USA,English,Returning Series,TV-MA,2021-11-15,2,14,35.0,7.3,4299,251.73,,139.78
+MB-10990,Velvet Odyssey 53,Thriller,Netflix,South Korea,Korean,Ended,TV-14,2025-11-16,1,9,20.0,7.7,2692,234.86,1.66,126.77
+MB-10991,Golden Vanguard 82,Sci-Fi,AMC,USA,English,Ended,TV-PG,2024-12-31,4,32,22.0,6.4,15672,236.12,2.46,104.55
+MB-10992,Wild Line 19,Thriller,AMC,Canada,English,Ended,TV-PG,2020-07-28,2,16,38.0,9.6,7070,280.02,2.35,152.22
+MB-10993,Neon Horizon 66,Comedy,AMC,UK,English,Ended,TV-PG,2019-10-04,1,11,37.0,7.0,14898,260.52,3.34,133.73
+MB-10994,Wild Kingdom 65,Animation,FX,Japan,Japanese,Returning Series,R,2016-02-08,3,57,43.0,7.5,13033,274.96,3.74,133.76
+MB-10995,Eternal Mirage 40,Drama,Showtime,USA,English,Canceled,TV-MA,2011-12-20,1,8,18.0,7.8,4464,257.35,10.09,132.4
+MB-10996,Crimson Line 91,Crime,Hulu,UK,English,Returning Series,TV-PG,2021-12-28,3,27,45.0,6.9,1051,206.41,3.0,115.21
+MB-10997,Neon Circuit 2,Documentary, FX,USA,English,Ended,,2010-01-16,2,38,60.0,7.3,931,203.59,1.34,99.92
+MB-10998,Shadow Protocol 92,Action,Showtime,Japan,Japanese,Returning Series,TV-14,2021-10-22,2,16,69.0,7.3,560908,325.9,6.74,160.03
+MB-10999,Frozen Line 56,Animation,AMC,USA,English,Canceled,TV-PG,2018-05-28,3,51,19.0,6.4,64180,281.5,,164.45
+MB-11000,Broken Protocol 34,Comedy,AMC,France,French,Returning Series,TV-PG,2023-04-21,4,56,35.0,7.7,52905,295.43,3.53,136.81
+MB-11001,Hollow Echoes 84,Animation,BBC,USA,English,Ended,TV-G,2026-01-20,3,54,34.0,5.7,3151,217.93,2.53,112.97
+MB-11002,Lost Chronicles 21,Crime,FX,South Korea,Korean,Ended,TV-MA,2019-05-09,2,26,48.0,9.0,8212,268.88,,134.0
+MB-11003,Infinite Chronicles 2,Documentary,Netflix,USA,English,Canceled,TV-14,2019-09-08,3,42,29.0,8.1,2588,253.61,2.59,129.4
+MB-11004,Neon Odyssey 92,Crime,BBC,South Korea,Korean,Canceled,TV-MA,2018-03-30,2,18,70.0,7.9,1291,213.64,0.71,117.47
+MB-11005,Midnight Harbor 87,Animation,Apple TV+,UK,English,Ended,TV-14,2016-04-22,4,56,47.0,5.7,3554,252.76,4.46,118.99
+MB-11006,Wild Code 84,Fantasy, SHOWTIME,USA,English,Canceled,TV-PG,2011-07-03,4,60,44.0,6.5,51878,284.87,5.61,154.58
+MB-11007,Neon Kingdom 28,Sci-Fi,Netflix,USA,English,Ended,TV-PG,2010-07-11,1,19,68.0,8.6,26293,269.48,8.24,163.28
+MB-11008,Frozen Echoes 44,Documentary,AMC,USA,English,Ended,TV-14,2022-03-25,1,7,46.0,9.6,2084,255.54,1.8,153.89
+MB-11009,Velvet Horizon 50,Crime,HBO,USA,English,Returning Series,TV-14,2025-06-22,1,8,52.0,8.4,5215,266.46,3.52,157.4
+MB-11010,Lost Vanguard 25,Thriller,Hulu,Australia,English,Returning Series,TV-MA,2010-11-29,1,6,35.0,8.3,23127,275.24,3.57,132.2
+MB-11011,Wild Kingdom 95,Romance,Hulu,USA,English,Ended,TV-MA,2015-07-14,1,17,27.0,7.8,3643,218.79,3.19,118.94
+MB-11012,Velvet Harbor 84,Sci-Fi,Amazon Prime,USA,English,Canceled,TV-MA,2020-04-14,1,7,37.0,6.5,9058,226.42,3.26,127.0
+MB-11013,Electric Line 59,Action,Hulu,France,French,Canceled,TV-Y7,2021-12-02,2,36,77.0,8.2,14223,278.66,3.08,160.45
+MB-11014,Wild Harbor 58,Drama,Apple TV+,USA,English,Ended,TV-MA,2022-06-08,1,11,55.0,6.3,14007,221.13,3.48,139.45
+MB-11015,Hidden Horizon 11,Comedy,Showtime,USA,English,Returning Series,R,2021-09-28,1,10,50.0,6.1,11566,219.87,5.05,130.07
+MB-11016,Hidden Mirage 51,Animation,FX,Japan,Japanese,Returning Series,TV-MA,2011-06-03,3,57,32.0,6.1,3245,226.79,7.06,131.11
+MB-11017,Infinite Signal 56,Sci-Fi,Netflix,Germany,German,Returning Series,TV-PG,2014-04-18,1,16,59.0,8.2,3747,243.18,1.77,165.63
+MB-11018,Shadow Circuit 72,Sci-Fi,Amazon Prime,Japan,Japanese,In Production,TV-14,2017-12-08,2,26,27.0,7.2,1657,209.4,2.66,116.99
+MB-11019,Shadow Line 43,Comedy,Apple TV+,UK,English,Returning Series,TV-14,2011-01-29,4,72,24.0,7.4,911,204.06,2.23,110.56
+MB-11020,Eternal Code 14,Thriller,Amazon Prime,Australia,English,Ended,TV-14,2015-10-21,9,144,38.0,7.3,6901,224.65,2.02,125.12
+MB-11021,Savage Horizon 13,Documentary,HBO,USA,English,Ended,TV-PG,2016-07-06,2,28,73.0,6.2,25407,264.24,0.97,126.53
+MB-11022,Last Odyssey 23,Romance,Showtime,Australia,English,Canceled,TV-Y7,2026-07-17,1,10,73.0,6.7,1173,195.53,3.06,108.9
+MB-11023,Shattered Kingdom 29,Drama,Hulu,India,Hindi,In Production,TV-14,2015-05-13,1,19,40.0,6.7,11875,241.24,4.2,107.94
+MB-11024,Hollow City 72,Action,Apple TV+,Germany,German,Ended,TV-MA,2026-06-06,7,112,37.0,6.0,24306,258.98,2.7,128.19
+MB-11025,Last Kingdom 4,Thriller,Amazon Prime,USA,English,Ended,TV-MA,2021-11-04,3,57,23.0,6.8,619,193.49,2.99,106.09
+MB-11026,Eternal Vanguard 51,Action,HBO,USA,English,Returning Series,TV-PG,2021-09-16,3,57,47.0,6.3,5548,220.21,4.03,129.39
+MB-11027,Infinite Frontier 68,Sci-Fi,Showtime,Japan,Japanese,Ended,,2023-11-12,3,39,48.0,7.8,81202,267.24,8.07,156.99
+MB-11028,Neon Echoes 62,Sci-Fi,Disney+,UK,English,Ended,TV-14,2024-03-30,1,11,57.0,7.9,17548,276.22,2.24,136.44
+MB-11029,Frozen Horizon 38,thriller ,Netflix,UK,English,Canceled,TV-14,2013-10-06,2,38,59.0,6.1,591,189.29,1.32,128.39
+MB-11030,Velvet Syndicate 15,Action,Disney+,Germany,German,Canceled,TV-14,2017-02-12,4,76,43.0,7.0,20367,254.83,2.82,137.45
+MB-11031,Silent Empire 46,Thriller,Apple TV+,South Korea,Korean,Canceled,TV-PG,2018-12-07,4,28,54.0,9.1,2845,236.81,,136.75
+MB-11032,Wild Vanguard 92,Thriller,AMC,USA,English,Returning Series,TV-PG,2026-07-09,1,14,36.0,6.4,21329,256.41,1.33,115.17
+MB-11033,Lost Frontier 15,Documentary,Disney+,USA,English,Ended,TV-PG,2010-09-08,2,28,54.0,7.7,3084,244.22,4.74,125.56
+MB-11034,Neon Echoes 49,Crime,Showtime,USA,English,Canceled,TV-PG,2018-01-24,1,16,39.0,,7523,250.93,,147.72
+MB-11035,Midnight Echoes 11,Sci-Fi,AMC,USA,English,Ended,TV-G,2013-08-16,7,133,52.0,8.3,3818,272.63,0.57,149.62
+MB-11036,Dark Line 21,Documentary,Showtime,USA,English,Ended,TV-14,2013-07-01,1,9,51.0,7.6,8139,263.85,4.0,142.83
+MB-11037,Savage Signal 80,Animation,Disney+,Canada,English,Canceled,R,2022-11-19,3,57,47.0,6.9,3662,228.9,4.58,126.43
+MB-11038,Savage Circuit,Drama,AMC,Japan,Japanese,Returning Series,TV-MA,2013-06-01,1,15,57.0,,5926,256.25,2.49,120.19
+MB-11039,Lost Kingdom 58,Action,Disney+,UK,English,Canceled,TV-14,2023-06-02,2,14,24.0,7.4,1563,221.92,1.91,120.9
+MB-11040,Frozen Circuit 86,Comedy,AMC,USA,English,Ended,TV-PG,2026-10-23,3,39,31.0,7.2,16106,261.44,1.99,156.15
+MB-11041,Last Syndicate 36,Crime,FX,Japan,Japanese,In Production,TV-14,2023-02-17,1,7,42.0,,10357,257.86,2.39,147.08
+MB-11042,Savage Horizon 43,Comedy,Disney+,Canada,English,Returning Series,TV-MA,2012-11-15,4,76,26.0,8.5,843,209.82,2.43,118.42
+MB-11043,Hidden Protocol 21,Crime,Showtime,India,Hindi,Returning Series,TV-14,2012-05-29,5,80,40.0,8.3,32535,286.97,2.13,172.8
+MB-11044,Dark Code 98,comedy ,Hulu,UK,English,Canceled,,2017-05-24,4,72,41.0,6.3,6331,251.01,2.36,116.75
+MB-11045,Infinite Circuit 66,Thriller,Hulu,Canada,English,Ended,,2019-04-27,1,14,,7.0,10163,254.71,6.91,123.96
+MB-11046,Silent Signal 70,Romance,Amazon Prime,UK,English,Returning Series,TV-MA,2023-03-01,3,33,48.0,7.1,23633,260.93,1.28,161.08
+MB-11047,Dark City 52,Sci-Fi,FX,UK,English,Returning Series,TV-MA,2017-02-24,2,22,60.0,6.2,12830,219.08,,124.12
+MB-11048,Eternal Code 6,Animation,HBO,India,Hindi,Returning Series,TV-14,2012-10-28,2,38,50.0,5.5,41410,223.31,6.99,113.52
+MB-11049,Midnight Line 75,Fantasy,HBO,USA,English,Canceled,TV-14,2026-10-08,2,16,39.0,6.7,5374,266.15,,139.2
+MB-11050,Shattered Line 13,Animation,Showtime,USA,English,Returning Series,TV-MA,2025-04-19,2,36,48.0,7.0,34482,276.7,2.29,135.84
+MB-11051,Golden Kingdom 2,Drama,HBO,USA,English,Ended,TV-14,2021-01-23,1,11,56.0,5.9,9625,227.14,2.78,123.23
+MB-11052,Shattered Line 17,Documentary,Hulu,UK,English,Ended,TV-14,2021-10-05,2,28,63.0,7.5,16493,270.04,3.48,146.39
+MB-11053,Hollow Vanguard 8,Drama,Apple TV+,UK,English,In Production,TV-MA,2025-10-25,1,15,44.0,8.4,14258,258.76,2.08,141.88
+MB-11054,Eternal Harbor 57,sci-fi ,Disney+,Japan,Japanese,In Production,TV-14,2018-01-12,1,7,23.0,8.1,46029,285.5,4.28,138.86
+MB-11055,Hollow Code 78,Animation,Netflix,,English,In Production,TV-14,2012-06-16,1,8,22.0,7.2,22247,252.47,1.53,138.39
+MB-11056,Savage Circuit 8,Crime,AMC,USA,English,Ended,TV-PG,2020-04-01,1,8,41.0,5.6,4358,196.84,2.43,99.02
+MB-11057,Electric Circuit 30,Thriller,FX,India,Hindi,Ended,TV-MA,2017-08-17,3,48,18.0,8.0,3302,210.27,0.64,106.79
+MB-11058,Midnight Odyssey 20,Sci-Fi,Apple TV+,USA,English,Returning Series,TV-MA,2023-07-12,2,14,71.0,7.4,7558,225.58,6.82,138.91
+MB-11059,Dark Legacy 21,Documentary,Hulu,Germany,German,Returning Series,R,2023-01-19,1,14,54.0,7.7,2796,250.57,2.66,161.89
+MB-11060,Wild Echoes 11,Crime,Disney+,USA,English,Ended,TV-14,2017-12-22,4,28,37.0,9.1,1857,229.89,4.8,154.06
+MB-11061,Frozen Harbor 14,Thriller, BBC,South Korea,Korean,Returning Series,TV-MA,2016-03-22,5,80,30.0,6.5,412,194.45,4.19,114.8
+MB-11062,Hollow Vanguard 82,Romance,Amazon Prime,UK,English,Ended,TV-PG,2017-02-20,5,95,60.0,4.6,926,192.52,4.41,97.25
+MB-11063,Crimson Circuit 62,Comedy,BBC,Canada,English,Returning Series,TV-MA,2020-09-12,4,44,30.0,6.3,130557,287.88,2.99,147.6
+MB-11064,Shattered Code 93,Drama,HBO,USA,English,Ended,TV-PG,2020-10-09,10,80,32.0,7.8,3232,234.58,3.94,133.83
+MB-11065,Shadow Horizon 91,Action,Apple TV+,Germany,German,Ended,TV-PG,2018-08-27,2,24,35.0,,116407,299.56,1.53,151.66
+MB-11066,Velvet City 54,Fantasy,BBC,UK,English,Ended,,2018-12-30,7,105,48.0,6.1,14249,239.11,1.32,141.73
+MB-11067,Hidden Vanguard 95,Comedy,BBC,South Korea,Korean,Canceled,,2026-10-11,6,96,55.0,6.0,7558,250.81,2.8,106.44
+MB-11068,Last Signal 96,Comedy,Apple TV+,UK,English,Returning Series,TV-MA,2014-04-17,1,14,63.0,7.0,991,236.34,1.87,123.8
+MB-11069,Savage Pulse,Drama,AMC,USA,English,Canceled,TV-PG,2012-12-10,4,56,61.0,6.1,8156,257.07,8.15,143.59
+MB-11070,Velvet Chronicles 46,Animation,BBC,UK,English,Returning Series,TV-MA,2023-07-08,4,56,46.0,7.8,114583,271.01,3.91,135.21
+MB-11071,Infinite Harbor 39,Comedy,Amazon Prime,USA,English,Ended,TV-14,2025-10-26,3,27,60.0,6.9,71732,277.5,1.82,142.69
+MB-11072,Golden Code,Thriller,Amazon Prime,USA,English,Ended,TV-14,2020-04-17,5,40,37.0,6.7,11896,249.38,2.48,139.44
+MB-11073,Electric Code 13,Fantasy,AMC,South Korea,Korean,Returning Series,TV-MA,2016-10-16,1,19,21.0,6.6,1623,219.21,3.3,136.66
+MB-11074,Broken Pulse 9,Drama,Showtime,UK,English,Ended,TV-MA,2015-11-23,2,28,37.0,7.5,2122,201.98,2.86,97.86
+MB-11075,Neon Odyssey 72,Thriller,FX,USA,English,Returning Series,TV-MA,2017-11-30,3,54,35.0,7.3,2456,201.97,3.63,96.37
+MB-11076,Savage Echoes 92,Thriller, AMC,USA,English,Canceled,TV-MA,2010-11-21,3,42,37.0,7.5,48505,303.81,,147.86
+MB-11077,Shattered Syndicate 10,Documentary,Showtime,USA,English,Canceled,TV-MA,2018-12-10,5,60,33.0,7.5,79571,284.73,1.13,132.18
+MB-11078,Silent City 17,Sci-Fi,Hulu,USA,English,Ended,TV-Y7,2014-07-24,5,65,40.0,7.2,10660,231.03,0.67,107.97
+MB-11079,Last Signal 29,Sci-Fi,BBC,South Korea,Korean,Returning Series,TV-14,2014-06-28,3,45,55.0,6.3,5301,213.41,2.31,103.26
+MB-11080,Wild Mirage 23,Drama,HBO,USA,English,Ended,TV-PG,2019-06-24,7,56,70.0,6.6,70841,286.08,4.45,163.34
+MB-11081,Hidden Vanguard 66,Crime,AMC,India,Hindi,Ended,TV-PG,2026-04-19,1,12,22.0,6.9,2059,207.81,2.33,110.47
+MB-11082,Eternal Harbor 96,Documentary,AMC,USA,English,Returning Series,TV-PG,2013-06-25,6,96,28.0,9.3,8713,278.53,7.14,153.62
+MB-11083,Silent Signal 56,Drama,Amazon Prime,USA,English,Returning Series,TV-14,2025-06-01,1,7,35.0,6.0,15493,230.99,2.91,110.48
+MB-11084,Silent Code 16,Sci-Fi,Hulu,India,Hindi,Returning Series,TV-G,2018-10-14,2,14,57.0,6.9,2421,196.9,7.77,116.91
+MB-11085,Eternal Kingdom 16,Romance,Hulu,USA,English,Ended,TV-PG,2016-06-18,1,8,43.0,7.4,3327,256.15,,159.98
+MB-11086,Electric Horizon 57,Drama,Disney+,UK,English,In Production,TV-PG,2026-11-10,2,28,36.0,7.0,2983,233.99,6.27,115.64
+MB-11087,Hidden Line 27,comedy ,Apple TV+,France,French,In Production,TV-Y7,2021-02-28,1,9,56.0,8.3,58889,292.3,1.29,177.13
+MB-11088,Dark Drift 62,Thriller,HBO,France,French,Returning Series,TV-14,2021-04-30,1,12,59.0,7.0,118198,286.42,3.04,154.26
+MB-11089,Velvet Signal 51,Comedy,HBO,Japan,Japanese,Canceled,TV-14,2019-07-12,3,21,46.0,7.1,9516,272.07,,143.93
+MB-11090,Shattered Harbor 61,Comedy,Amazon Prime,USA,English,Ended,,2017-08-22,3,27,35.0,8.1,5566,261.32,,146.7
+MB-11091,Frozen Harbor 62,Thriller,Disney+,South Korea,Korean,Returning Series,TV-14,2018-11-18,1,6,50.0,9.0,3499,272.09,4.43,154.13
+MB-11092,Eternal Horizon 35,Drama,Amazon Prime,Australia,English,Canceled,TV-PG,2024-05-21,3,51,43.0,8.6,8123,256.49,1.14,163.51
+MB-11093,Crimson Kingdom 47,Thriller,HBO,France,French,Canceled,TV-MA,2023-05-27,1,12,43.0,,3751,235.3,11.51,133.73
+MB-11094,Lost Frontier 44,crime ,Apple TV+,USA,English,Canceled,TV-MA,2010-05-28,1,8,39.0,7.3,7074,253.19,1.73,142.33
+MB-11095,Shadow Line 84,Action,AMC,USA,English,Returning Series,TV-14,2021-09-30,1,13,59.0,7.3,14451,251.76,0.74,130.13
+MB-11096,Hidden City 76,Drama,Disney+,,English,Canceled,TV-MA,2024-02-11,2,38,49.0,7.4,4594,239.16,2.35,139.89
+MB-11097,Crimson Vanguard 43,Animation,BBC,USA,English,Returning Series,R,2022-08-02,3,51,60.0,6.5,6214,226.47,0.54,109.93
+MB-11098,Electric Syndicate,Drama,Amazon Prime,Japan,Japanese,Ended,TV-MA,2018-05-30,2,36,65.0,8.2,6250,261.71,,143.68
+MB-11099,Midnight Echoes 65,Documentary,FX,USA,English,Ended,TV-PG,2015-09-04,4,44,,7.5,5195,224.18,18.01,157.98
+MB-11100,Electric Drift 17,sci-fi ,AMC,USA,English,Returning Series,TV-MA,2021-05-21,2,22,39.0,7.3,4368,247.06,2.3,103.03
+MB-11101,Savage Mirage 24,Documentary,Showtime,USA,English,Returning Series,R,2021-03-23,4,40,61.0,6.1,23555,259.07,1.11,137.68
+MB-11102,Velvet Pulse 89,Comedy,Netflix,UK,English,Returning Series,TV-14,2016-04-29,8,80,53.0,7.4,679,203.15,3.06,116.88
+MB-11103,Electric Pulse 92,Drama,Hulu,USA,English,Canceled,TV-MA,2016-11-15,1,18,82.0,5.5,73423,274.41,1.6,137.25
+MB-11104,Velvet Echoes 81,Thriller,Disney+,UK,English,Returning Series,TV-MA,2016-03-26,1,7,50.0,6.7,9796,240.34,5.5,125.8
+MB-11105,Crimson Empire 50,drama ,Netflix,USA,English,Ended,TV-14,2010-10-05,1,17,56.0,6.8,19035,248.92,1.61,133.51
+MB-11106,Dark Vanguard 5,Comedy,AMC,France,French,Ended,R,2010-07-15,2,36,50.0,7.6,22362,279.63,3.63,145.61
+MB-11107,Dark Line 44,Crime,HBO,USA,English,Returning Series,R,2011-05-29,2,34,45.0,9.1,3007,262.17,1.35,147.94
+MB-11108,Golden Circuit 11,Animation,HBO,UK,English,Returning Series,TV-MA,2017-03-02,1,14,42.0,7.8,2253,224.96,18.53,118.78
+MB-11109,Infinite Vanguard 48,Drama, SHOWTIME,USA,English,Returning Series,TV-14,2018-08-19,5,85,50.0,8.7,1910,231.5,4.27,154.54
+MB-11110,Eternal Frontier 96,Animation,Amazon Prime,USA,English,Returning Series,TV-MA,2016-11-27,7,42,53.0,7.9,5734,247.83,2.71,132.2
+MB-11111,Broken Pulse 59,Documentary,BBC,USA,English,Returning Series,TV-14,2026-02-26,1,17,62.0,8.4,21566,272.14,2.45,154.5
+MB-11112,Lost Signal 71,Animation,Amazon Prime,USA,English,Returning Series,TV-14,2013-10-20,1,13,50.0,9.1,3579,279.37,,144.99
+MB-11113,Shadow Syndicate 6,Crime,HBO,USA,English,Canceled,TV-MA,2016-08-24,1,19,40.0,6.6,18979,261.27,,148.57
+MB-11114,Neon Circuit 3,Crime,Netflix,UK,English,Ended,TV-14,2014-03-08,1,7,41.0,6.5,294,180.58,1.73,109.56
+MB-11115,Infinite Chronicles 88,Thriller,Netflix,South Korea,Korean,Returning Series,TV-G,2015-01-26,4,76,27.0,7.9,4723,233.1,9.73,133.63
+MB-11116,Golden Chronicles 71,Action,Apple TV+,USA,English,Returning Series,TV-MA,2019-11-18,2,28,69.0,7.3,41523,290.1,,140.12
+MB-11117,Broken Mirage 81,Romance,Apple TV+,UK,English,Ended,TV-MA,2015-03-30,1,7,38.0,7.5,6378,238.52,0.68,120.81
+MB-11118,Hollow Syndicate 74,Drama,Netflix,South Korea,Korean,Returning Series,TV-MA,2015-05-17,2,26,60.0,7.1,2538,216.52,1.33,138.97
+MB-11119,Velvet Line 43,Comedy,Disney+,USA,English,Returning Series,TV-MA,2021-05-06,1,6,50.0,6.7,3231,237.44,5.75,117.79
+MB-11120,Infinite Syndicate 20,Drama,Amazon Prime,USA,English,Returning Series,TV-MA,2024-01-16,2,14,50.0,8.8,150,201.72,2.52,124.86
+MB-11121,Last Odyssey 63,romance ,BBC,USA,English,Canceled,TV-14,2013-08-06,2,26,44.0,6.3,1965,174.56,2.74,86.12
+MB-11122,Midnight City 44,Sci-Fi,Showtime,USA,English,Ended,TV-MA,2011-11-20,3,51,35.0,8.0,35601,282.28,6.81,163.13
+MB-11123,Frozen Odyssey 67,Crime,AMC,UK,English,Ended,TV-PG,2014-01-19,2,14,32.0,7.8,3584,242.8,1.74,124.42
+MB-11124,Eternal Circuit 70,Animation,Showtime,Australia,English,Ended,TV-G,2019-10-09,5,45,70.0,5.8,4229,214.81,4.68,102.51
+MB-11125,Hidden Empire 43,Fantasy,HBO,Australia,English,Ended,TV-Y7,2026-03-25,1,11,48.0,6.5,310,183.72,1.88,93.63
+MB-11126,Shadow Mirage 37,Drama,Amazon Prime,Australia,English,Returning Series,TV-14,2012-09-15,3,39,62.0,6.7,826,174.18,4.5,91.84
+MB-11127,Dark Protocol 73,Documentary,FX,UK,English,Canceled,TV-MA,2010-09-22,1,6,65.0,7.8,42876,243.12,2.28,137.66
+MB-11128,Infinite Chronicles 53,Animation,Disney+,,English,Returning Series,TV-MA,2018-12-07,1,14,40.0,7.0,19230,246.92,2.54,132.95
+MB-11129,Lost Empire 74,Drama,Hulu,USA,English,Ended,TV-MA,2026-10-04,5,60,52.0,7.2,1318,219.96,5.33,107.44
+MB-11130,Midnight Horizon 39,Documentary,Apple TV+,USA,English,Ended,R,2019-05-07,3,57,47.0,5.9,3352,168.54,5.07,93.21
+MB-11131,Electric Code 62,Sci-Fi,Amazon Prime,USA,English,Ended,R,2025-08-20,1,10,30.0,9.5,7779,262.61,2.68,132.95
+MB-11132,Crimson Pulse 23,Action,Hulu,USA,English,Returning Series,TV-14,2020-11-11,2,24,43.0,7.4,1518,191.82,2.16,116.24
+MB-11133,Last Pulse 28,Thriller,BBC,UK,English,Ended,TV-MA,2010-07-15,3,21,54.0,7.8,490,201.5,9.2,124.0
+MB-11134,Neon Horizon 11,Comedy,Hulu,USA,English,Returning Series,TV-14,2017-03-25,6,108,39.0,6.8,6484,268.96,4.54,141.14
+MB-11135,Wild Mirage 16,Drama,Apple TV+,USA,English,Canceled,TV-MA,2023-01-09,2,34,41.0,6.7,18064,253.57,2.28,137.47
+MB-11136,Golden Echoes 40,Drama,HBO,Japan,Japanese,Returning Series,R,2018-08-14,1,10,44.0,9.1,18557,284.5,1.9,176.35
+MB-11137,Golden City 53,Drama,AMC,,English,Ended,TV-MA,2013-04-18,2,24,76.0,5.5,27593,262.64,6.16,132.8
+MB-11138,Electric Harbor 72,Action,HBO,India,Hindi,Ended,TV-MA,2013-01-22,1,18,20.0,7.6,921,214.4,3.26,107.95
+MB-11139,Velvet Echoes 70,Sci-Fi,AMC,USA,English,Returning Series,TV-14,2021-03-22,1,10,53.0,6.1,8787,233.44,2.68,130.3
+MB-11140,Shattered Echoes 74,Comedy,Apple TV+,UK,English,Returning Series,TV-MA,2017-10-31,2,18,42.0,6.9,5565,251.94,3.26,120.48
+MB-11141,Hidden Odyssey 48,Crime,FX,USA,English,Ended,,2019-09-17,3,27,37.0,6.7,7172,247.28,3.81,128.85
+MB-11142,Shattered Horizon 39,Crime,Hulu,UK,English,Canceled,TV-G,2016-04-23,1,15,42.0,6.4,6024,237.8,2.89,119.02
+MB-11143,Golden Signal 31,Thriller,Apple TV+,USA,English,Returning Series,TV-MA,2015-09-26,3,24,55.0,7.3,3214,230.88,6.98,117.37
+MB-11144,Hidden Horizon 70,Romance,Hulu,USA,English,Returning Series,TV-14,2021-04-07,3,21,56.0,4.9,150,143.92,7.25,76.46
+MB-11145,Neon Mirage,Sci-Fi,HBO,South Korea,Korean,Ended,TV-14,2010-02-17,3,24,49.0,7.0,41215,289.04,4.36,161.87
+MB-11146,Hollow Horizon 8,Animation,HBO,USA,English,Ended,TV-MA,2017-05-09,1,19,61.0,7.2,12861,251.67,7.86,148.12
+MB-11147,Savage Chronicles 25,Drama,Showtime,USA,English,Ended,TV-MA,2016-04-08,1,18,64.0,6.0,1014,215.08,3.02,125.9
+MB-11148,Velvet Empire 74,Crime,BBC,Germany,German,Ended,TV-MA,2023-03-07,1,19,57.0,8.7,15715,262.62,4.87,148.32
+MB-11149,Crimson Mirage 21,Fantasy,Apple TV+,USA,English,Returning Series,TV-MA,2022-04-27,1,9,38.0,6.7,4332,252.64,6.07,130.7
+MB-11150,Savage Frontier 81,Animation,HBO,South Korea,Korean,Returning Series,TV-MA,2017-03-16,1,12,53.0,7.1,4507,243.73,6.13,102.68
+MB-11151,Golden Signal 34,Action,Amazon Prime,UK,English,Canceled,TV-PG,2014-06-11,1,12,53.0,6.7,2763,208.51,5.7,118.34
+MB-11152,Hidden Echoes 19,Action,AMC,USA,English,In Production,,2013-12-27,1,13,35.0,7.2,17183,269.57,4.67,115.55
+MB-11153,Lost Chronicles 35,Sci-Fi,Hulu,UK,English,Ended,TV-Y7,2013-07-28,1,6,24.0,8.5,2645,234.1,11.82,107.76
+MB-11154,Hidden Pulse,Crime,Showtime,USA,English,Ended,TV-14,2014-08-18,5,70,18.0,9.6,1745,250.07,2.06,139.39
+MB-11155,Lost Line 74,Documentary,Apple TV+,Japan,Japanese,Returning Series,TV-PG,2022-11-12,3,18,47.0,8.0,39515,279.22,2.69,152.82
+MB-11156,Electric City 19,fantasy ,Apple TV+,USA,English,In Production,TV-14,2010-10-07,1,9,50.0,8.3,6308,255.1,2.59,134.28
+MB-11157,Golden Code 14,Thriller,HBO,USA,English,Canceled,TV-MA,2010-06-11,6,60,29.0,8.9,6591,279.21,2.32,170.77
+MB-11158,Silent Frontier 69,drama ,Netflix,USA,English,Ended,TV-MA,2019-02-18,1,15,61.0,7.5,21364,277.23,0.75,152.8
+MB-11159,Midnight Harbor 37,Action,Apple TV+,Germany,German,Ended,TV-14,2013-10-12,2,36,48.0,8.8,3182,233.9,7.86,128.66
+MB-11160,Eternal Signal 54,Drama,BBC,Canada,English,Ended,TV-PG,2024-01-20,4,60,65.0,8.1,4207,231.38,1.46,145.06
+MB-11161,Velvet Kingdom 92,Comedy,HBO,France,French,Canceled,TV-14,2022-09-21,2,24,51.0,7.4,12432,262.57,3.38,159.14
+MB-11162,Hidden Chronicles 62,Comedy,Apple TV+,South Korea,Korean,Returning Series,TV-MA,2023-01-03,1,13,31.0,7.6,936,219.52,1.11,127.73
+MB-11163,Shadow Protocol 86,Crime,AMC,,Japanese,Returning Series,R,2017-09-24,1,13,52.0,,11043,224.66,4.64,108.59
+MB-11164,Shadow Circuit 47,Drama,Hulu,UK,English,Returning Series,,2017-05-28,2,16,55.0,7.6,2813,258.03,1.73,132.31
+MB-11165,Shadow Frontier 88,Drama,Showtime,Germany,German,Ended,R,2017-03-13,2,38,38.0,5.8,26840,265.36,1.36,119.45
+MB-11166,Shattered Line 50,Drama,Disney+,UK,English,Returning Series,TV-PG,2013-04-26,2,36,26.0,,17419,235.99,3.44,123.09
+MB-11167,Velvet Code 46,Animation,Disney+,USA,English,Ended,TV-PG,2019-08-06,2,18,47.0,,14478,251.61,1.84,123.12
+MB-11168,Velvet Kingdom 70,Crime,Hulu,South Korea,Korean,Returning Series,TV-PG,2024-08-08,1,7,32.0,6.2,854,192.5,2.01,101.28
+MB-11169,Silent Empire 48,Drama,AMC,UK,English,Returning Series,TV-MA,2014-05-05,2,16,62.0,7.3,7011,242.02,3.39,133.94
+MB-11170,Infinite Chronicles 49,Drama,Amazon Prime,USA,English,Returning Series,TV-14,2010-12-17,1,14,40.0,7.4,1559,239.99,5.26,106.39
+MB-11171,Savage Chronicles 57,Thriller,AMC,USA,English,Ended,TV-PG,2019-07-21,4,24,70.0,7.5,7695,265.84,1.69,126.96
+MB-11172,Velvet Empire 64,Comedy,HBO,USA,English,Canceled,TV-PG,2016-10-01,3,21,18.0,6.4,317,181.04,1.5,94.59
+MB-11173,Shattered Circuit 12,Action,Apple TV+,India,Hindi,Returning Series,TV-MA,2023-06-27,2,30,48.0,8.2,937,231.76,3.05,128.26
+MB-11174,Hollow Signal 21,Sci-Fi,Disney+,USA,English,Ended,TV-MA,2024-06-27,3,24,66.0,7.2,42815,290.71,,146.49
+MB-11175,Velvet Kingdom 84,Romance,Showtime,Canada,English,Ended,TV-MA,2026-01-29,1,6,34.0,7.7,13584,264.57,8.36,138.91
+MB-11176,Velvet Circuit 66,Comedy,Netflix,UK,English,Returning Series,TV-14,2016-08-25,1,6,44.0,6.2,4938,233.53,1.42,115.21
+MB-11177,Last Horizon 88,Crime,Hulu,Spain,Spanish,Ended,TV-14,2025-04-02,2,30,40.0,7.1,2271,233.22,2.4,108.86
+MB-11178,Electric City 14,Drama,Amazon Prime,USA,English,Ended,TV-PG,2011-12-30,2,22,36.0,8.3,1776,241.6,,127.2
+MB-11179,Savage Pulse 28,Fantasy,Netflix,Germany,German,Ended,TV-PG,2016-04-21,3,27,49.0,8.2,10724,253.76,11.96,136.23
+MB-11180,Shattered Syndicate 63,Fantasy,AMC,UK,English,Ended,TV-14,2014-07-01,7,98,28.0,6.5,5009,221.18,1.5,115.31
+MB-11181,Eternal Frontier 35,Crime,AMC,USA,English,Returning Series,TV-MA,2025-08-11,1,8,44.0,6.8,70637,278.25,1.79,146.95
+MB-11182,Wild Empire 61,Thriller,HBO,USA,English,Returning Series,TV-14,2020-02-24,1,13,53.0,6.4,6256,223.55,3.92,124.82
+MB-11183,Golden Signal 18,Comedy,Netflix,,English,Ended,TV-MA,2016-03-09,2,24,43.0,6.7,8797,221.78,2.0,128.08
+MB-11184,Lost Echoes 74,Documentary,HBO,USA,English,Returning Series,TV-MA,2012-07-28,1,15,32.0,6.0,1160,209.17,1.77,104.52
+MB-11185,Broken Syndicate 94,Crime,Apple TV+,Japan,Japanese,Ended,TV-MA,2023-03-30,1,14,60.0,7.2,4890,244.51,3.56,112.72
+MB-11186,Velvet Frontier 7,Comedy,HBO,France,French,Ended,TV-MA,2021-01-28,7,105,56.0,7.9,10382,241.17,8.89,147.49
+MB-11187,Shattered Protocol 68,Thriller,FX,Japan,Japanese,Ended,TV-MA,2024-06-04,4,32,31.0,6.6,4808,228.19,1.2,127.11
+MB-11188,Frozen Echoes 73,Thriller,Netflix,UK,English,Returning Series,TV-14,2017-05-30,7,49,28.0,7.2,4106,233.4,8.57,115.17
+MB-11189,Electric Signal 80,Animation,FX,UK,English,In Production,TV-MA,2012-07-14,1,13,33.0,7.1,12806,258.17,2.01,140.81
+MB-11190,Wild Legacy 91,Crime,Hulu,Canada,English,Returning Series,TV-MA,2015-08-28,1,6,54.0,8.3,67559,283.55,3.83,165.31
+MB-11191,Eternal Odyssey 15,Action,FX,India,Hindi,Ended,TV-MA,2020-06-27,2,24,50.0,6.7,9926,225.74,9.15,142.43
+MB-11192,Golden Drift,Action,Showtime,USA,English,Ended,TV-14,2014-01-28,6,84,57.0,6.8,40210,280.23,3.77,149.51
+MB-11193,Wild Mirage 42,Comedy,Showtime,France,French,Ended,TV-14,2011-03-13,1,17,41.0,6.5,19346,232.66,2.44,136.91
+MB-11194,Lost Circuit 28,Sci-Fi,Netflix,USA,English,Canceled,TV-MA,2023-12-04,1,15,33.0,6.2,36979,260.24,4.97,121.19
+MB-11195,Midnight Circuit 56,Drama,Disney+,Canada,English,Ended,TV-MA,2018-12-22,1,19,59.0,7.8,3451,235.35,2.66,128.88
+MB-11196,Golden Protocol 43,Documentary,FX,France,French,In Production,R,2016-09-16,3,39,38.0,7.2,6065,241.34,4.33,126.18
+MB-11197,Wild Frontier 69,Sci-Fi,Disney+,Japan,Japanese,Returning Series,TV-14,2019-05-08,4,48,49.0,7.4,6100,249.48,2.6,138.58
+MB-11198,Golden Odyssey 77,Sci-Fi,FX,USA,English,Returning Series,TV-14,2022-06-28,3,27,24.0,,17410,301.75,5.49,180.62
+MB-11199,Shadow Odyssey 58,Comedy,FX,South Korea,Korean,Canceled,TV-14,2010-01-09,1,15,,8.6,24572,261.18,1.13,146.33
+MB-11200,Hidden Pulse 83,Comedy,Showtime,USA,English,Ended,TV-PG,2017-06-13,3,51,60.0,5.7,9654,246.7,1.48,116.86
+MB-11201,Shattered Signal 67,Action,Disney+,Spain,Spanish,Returning Series,TV-G,2014-04-20,2,20,36.0,7.9,27650,241.21,,117.08
+MB-11202,Silent Empire 57,Comedy,Disney+,USA,English,Ended,TV-14,2011-07-22,1,7,57.0,7.5,3682,258.71,2.89,158.67
+MB-11203,Hidden Circuit 87,Drama,Netflix,,Japanese,Canceled,TV-14,2010-08-11,1,6,18.0,6.9,27988,236.47,1.03,133.28
+MB-11204,Silent Signal 22,Documentary,Amazon Prime,Germany,German,Returning Series,TV-MA,2017-06-14,2,28,38.0,7.6,33595,315.34,1.85,170.08
+MB-11205,Last Vanguard 72,Sci-Fi,Amazon Prime,USA,English,Ended,TV-14,2019-03-15,1,15,44.0,5.7,20921,241.63,1.38,121.71
+MB-11206,Shattered Odyssey 10,Sci-Fi,Apple TV+,USA,English,Canceled,TV-14,2018-08-02,7,49,70.0,8.7,9777,289.14,8.46,159.43
+MB-11207,Crimson Code 34,Sci-Fi,Apple TV+,South Korea,Korean,Ended,TV-MA,2023-03-30,2,12,30.0,7.8,21997,289.84,1.5,141.98
+MB-11208,Hollow Echoes 38,Documentary,Hulu,USA,English,Ended,,2017-09-29,1,15,55.0,6.5,2318,210.93,1.22,119.06
+MB-11209,Lost Echoes 18,Comedy,FX,USA,English,Canceled,TV-G,2019-12-23,3,33,61.0,6.7,10697,242.0,3.57,114.9
+MB-11210,Electric Empire 41,Documentary,FX,USA,English,Returning Series,TV-MA,2023-10-21,3,33,36.0,5.7,12341,225.42,9.78,114.23
+MB-11211,Savage Chronicles 73,Romance,Netflix,USA,English,Canceled,,2021-02-12,1,9,41.0,7.0,1260,224.32,,114.23
+MB-11212,Last Vanguard 64,Crime,Apple TV+,South Korea,Korean,Returning Series,TV-MA,2025-05-28,2,32,48.0,6.8,15747,249.21,2.92,93.46
+MB-11213,Hollow Drift 15,Sci-Fi,FX,South Korea,Korean,Returning Series,TV-14,2013-09-30,1,16,25.0,6.0,1410,190.25,7.42,99.45
+MB-11214,Wild Echoes 41,Crime,Amazon Prime,USA,English,Ended,TV-G,2023-04-22,1,6,40.0,8.0,4451,255.28,5.56,128.09
+MB-11215,Frozen Frontier 25,Thriller,Apple TV+,UK,English,Ended,TV-MA,2021-10-13,3,21,64.0,8.5,8567,251.55,4.05,136.17
+MB-11216,Eternal Kingdom 25,Sci-Fi,FX,USA,English,In Production,TV-14,2019-11-09,2,26,53.0,7.3,2913,226.26,2.0,123.74
+MB-11217,Wild Pulse 10,Thriller,FX,USA,English,Ended,TV-14,2010-01-24,1,14,44.0,7.0,9096,249.69,4.13,154.58
+MB-11218,Velvet Circuit 11,Comedy,Hulu,Japan,Japanese,Returning Series,TV-MA,2019-02-27,1,8,48.0,7.7,8894,246.44,1.16,137.65
+MB-11219,Savage Chronicles 14,Drama,Apple TV+,USA,English,Ended,TV-14,2024-07-08,2,16,54.0,7.3,2570,221.56,1.94,125.61
+MB-11220,Lost Echoes 19,Sci-Fi,Disney+,UK,English,Ended,TV-MA,2020-11-25,1,15,57.0,6.3,17947,274.94,8.18,148.57
+MB-10543,Shattered Vanguard 98,Action,Hulu,USA,English,Ended,TV-PG,2019-09-26,3,45,45.0,7.4,545,200.39,5.97,115.78
+MB-10260,Velvet Syndicate 64,Action,BBC,USA,English,Ended,TV-14,2012-08-07,4,44,49.0,7.1,1623,196.79,1.24,116.12
+MB-10044,Savage Mirage,Action,FX,Germany,German,Ended,TV-14,2024-08-10,2,22,21.0,8.9,4442,254.36,2.41,173.28
+MB-11011,Wild Kingdom 95,Romance,Hulu,USA,English,Ended,TV-MA,2015-07-14,1,17,27.0,7.8,3643,218.79,3.19,118.94
+MB-10755,Crimson Echoes,Thriller, DISNEY+,France,French,Ended,TV-G,2018-01-31,1,6,,6.4,4777,197.76,2.99,97.06
+MB-10311,Eternal Mirage,Fantasy,AMC,USA,English,Ended,TV-MA,2016-03-25,3,57,46.0,7.4,15237,276.16,3.22,142.34
+MB-10756,Wild Kingdom,Action,Disney+,South Korea,Korean,Ended,TV-MA,2022-02-11,2,28,39.0,8.4,9382,275.0,,164.78
+MB-10468,Velvet Syndicate 7,Drama,Hulu,USA,English,Ended,TV-14,2025-08-26,1,19,41.0,7.6,9308,253.35,2.39,119.61
+MB-10211,Infinite Syndicate,Fantasy,Amazon Prime,Germany,German,Returning Series,TV-MA,2019-08-16,1,7,,7.4,6026,258.2,3.3,123.89
+MB-10156,Eternal Legacy,Action,Hulu,USA,English,Ended,TV-Y7,2026-07-24,3,18,47.0,5.9,4239,226.56,3.31,111.4
+MB-11109,Infinite Vanguard 48,Drama, SHOWTIME,USA,English,Returning Series,TV-14,2018-08-19,5,85,50.0,8.7,1910,231.5,4.27,154.54
+MB-10712,Silent Chronicles 10,Thriller,Netflix,Canada,English,Ended,TV-14,2022-11-22,2,30,21.0,6.7,1080,224.92,2.05,110.71
+MB-10410,Hidden Empire 59,Comedy,AMC,Japan,Japanese,Canceled,TV-14,2019-04-01,1,6,63.0,9.0,3358,260.97,1.7,129.52
+MB-10495,Eternal Vanguard,Animation,Disney+,Japan,Japanese,Returning Series,TV-MA,2011-01-23,11,187,23.0,9.6,2973,266.02,13.94,155.98
+MB-10701,Midnight Echoes,Drama,Netflix,Canada,English,Ended,TV-MA,2014-06-21,1,19,18.0,7.2,37299,294.82,1.9,153.59
+MB-10524,Hidden Protocol,Comedy,FX,UK,English,Ended,TV-G,2020-03-18,1,11,24.0,8.1,2556,237.48,1.64,127.26
+MB-10810,Hollow Drift,Action,BBC,Canada,English,Canceled,TV-14,2013-07-30,3,45,45.0,6.0,3005,212.94,1.65,117.41
+MB-10553,Broken Code 21,Thriller,FX,Spain,Spanish,Ended,TV-PG,2011-08-11,3,57,52.0,7.0,4241,227.34,2.73,123.67
+MB-10754,Hidden Horizon 36,Drama,Apple TV+,USA,English,Returning Series,TV-MA,2021-10-23,3,42,36.0,5.7,39013,293.65,4.03,144.07
+MB-10424,Hidden Chronicles,Comedy,Apple TV+,USA,English,Ended,TV-MA,2018-01-23,3,18,48.0,6.5,459,202.09,3.12,112.75
+MB-10381,Silent Signal 87,Sci-Fi,Hulu,UK,English,Ended,TV-PG,2012-10-26,2,20,29.0,6.0,18599,255.35,1.62,142.15
+MB-10962,Savage Kingdom 33,Action,AMC,USA,English,Canceled,TV-MA,2013-01-31,1,9,62.0,8.5,8038,242.58,,138.08
+MB-11151,Golden Signal 34,Action,Amazon Prime,UK,English,Canceled,TV-PG,2014-06-11,1,12,53.0,6.7,2763,208.51,5.7,118.34
+MB-10353,Lost Signal 45,Comedy,FX,USA,English,Canceled,TV-PG,2014-09-26,1,13,55.0,7.4,602,222.53,3.5,116.52
+MB-10299,Broken Legacy,Drama,FX,Japan,Japanese,Ended,TV-14,2025-10-08,3,21,45.0,6.9,7928,239.73,4.44,143.53
+MB-11032,Wild Vanguard 92,Thriller,AMC,USA,English,Returning Series,TV-PG,2026-07-09,1,14,36.0,6.4,21329,256.41,1.33,115.17
+MB-10425,Silent Horizon 7,Thriller,HBO,UK,English,Returning Series,TV-PG,2019-07-09,2,24,49.0,6.9,6666,244.38,0.89,118.08
+MB-10989,Lost Odyssey 56,Action,BBC,USA,English,Returning Series,TV-MA,2021-11-15,2,14,35.0,7.3,4299,251.73,,139.78
+MB-10332,Shattered Circuit,Thriller,Disney+,UK,English,Ended,TV-Y7,2022-09-15,9,126,80.0,7.8,3992,217.13,1.24,126.51
+MB-11212,Last Vanguard 64,Crime,Apple TV+,South Korea,Korean,Returning Series,TV-MA,2025-05-28,2,32,48.0,6.8,15747,249.21,2.92,93.46
