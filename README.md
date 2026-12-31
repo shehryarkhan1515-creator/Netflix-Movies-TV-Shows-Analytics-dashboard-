@@ -1,12 +1,6 @@
-# Moviebox Series & TV Shows Dashboard
+# Netflix Movies & TV Shows Dashboard
 
 An interactive **Python + Streamlit** data visualization dashboard built for the **Exploratory Data Analysis** course project. It loads, cleans, and visualizes a Moviebox Series & TV Shows dataset across **10 required chart types** with **6 linked interactive filters**.
-
-## Course & Submission Details
-- **Course:** Exploratory Data Analysis
-- **Instructor:** Ali Hassan Sherazi
-- **Submission Date:** 31 December 2026
-- **Submission Mode:** Portal Submission
 
 ## Dataset Information
 - **File:** `data/moviebox_series_tv_shows.csv`
@@ -38,7 +32,7 @@ An interactive **Python + Streamlit** data visualization dashboard built for the
 ```text
 dashboard_project/
 ├── data/
-│   └── moviebox_series_tv_shows.csv
+│   └── Netflix Movies &_tv_shows.csv
 ├── notebooks/
 │   └── analysis.ipynb
 ├── app.py
