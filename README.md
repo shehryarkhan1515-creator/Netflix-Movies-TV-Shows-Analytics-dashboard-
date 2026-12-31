@@ -3,7 +3,7 @@
 An interactive **Python + Streamlit** data visualization dashboard built for the **Exploratory Data Analysis** course project. It loads, cleans, and visualizes a Moviebox Series & TV Shows dataset across **10 required chart types** with **6 linked interactive filters**.
 
 ## Dataset Information
-- **File:** `data/moviebox_series_tv_shows.csv`
+- **File:** `data/Netflix movies &_tv_shows.csv`
 - **Size:** 1,250 raw rows (1,220 unique after deduplication), 17 columns
 - **License:** Open-source sample dataset created for educational EDA demonstration (replace with your downloaded Kaggle/TMDB TV Shows CSV in `data/` if desired — `filters.py` handles extra columns automatically).
 - **Columns:** `show_id`, `title`, `genre`, `network`, `country`, `language`, `status`, `content_rating`, `release_date`, `seasons`, `episodes`, `runtime_min`, `rating`, `vote_count`, `popularity_score`, `budget_per_ep_m`, `views_millions`
